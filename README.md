@@ -32,6 +32,13 @@ number.
   as a cause
 - Makes a report you can share as a PDF
 
+## Why is it paid in the App Store?
+
+The App Store version has a free trial and then a paid plan. That pays for
+the work of keeping Telltale going. The code here is the same app and is free
+to use: you can build it yourself. Without a plan, people can still open,
+search, export and back up everything they wrote.
+
 ## Run it
 
 You need [Flutter](https://docs.flutter.dev/get-started/install) 3.44.x.
