@@ -1,0 +1,986 @@
+[
+ {
+  "text": "cant sleep for toffee again, been staring at the ceiling since 3am 😩",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "knackered but wide awake, brain wont switch off at night",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [
+   "fatigue"
+  ],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "bunged up proper, nose is like a tap and my head's mush 🤧",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "think ive caught the lurgy, throat's on fire and im hanging",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "my head is absolutely splitting today, feels like someone's hammering it 💀",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "migraine kicking off again, cant look at screens rn",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "room keeps spinning when i stand up, proper woozy 😵",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "feel light headed and a bit wobbly on the stairs",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "been on the bog all morning, the runs are doing my head in 🙃",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "got the dry heaves and me belly's in bits since last night",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "rolled my ankle at five-a-side and its swelling up like a balloon ⚽",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "bashed my shin on the coffee table lol, massive lump now",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "lower back's killing me from sitting at the desk all week",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "neck's so stiff i cant turn my head, no idea why tbh",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "so tired by 2pm i could just nod off at my desk 😴",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "running on empty today, zero energy, everything feels like a chore",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "work's doing my head in, feel like im about to lose it 😤",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "anxiety's through the roof this week, cant stop overthinking everything",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "did a 10k this morning, legs are wrecked but felt proper good 🏃",
+  "lang": "en",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "booked my dentist for next tues, need a filling checked",
+  "lang": "en",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik lig al uren te draaien, slaap wil echt niet komen 😩",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "heb vannacht geen oog dichtgedaan, slapen lukt gewoon niet 🫠",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [
+   "fatigue"
+  ],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik ben zot verkouden, neus loopt als een kraan en ik hoest me kapot 🤧",
+  "lang": "nl",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik heb da zware griep te pakken, keel brandt en ik lig in mn nest 🤒",
+  "lang": "nl",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "mn kop knalt al de hele ochtend, kan niet naar een scherm kijken 💀",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "da hoofdpijn gaat maar niet weg, voel me echt brak 😣",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "duizelig als ik opsta, de kamer draait rond 😵",
+  "lang": "nl",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik zie sterretjes en ben wankel op mn benen",
+  "lang": "nl",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik ben al de hele dag aan het spugen, mn buik is gesloopt 🤢",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik ben kotsmisselijk en mn buik is kapot sinds gisteren",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik heb mn enkel verzwikt bij het voetballen, hij zwelt op als een ballon ⚽",
+  "lang": "nl",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik heb mn scheenbeen gestoten aan de salontafel, grote bult nu 😖",
+  "lang": "nl",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "mn rug is gesloopt van al dat zitten achter de pc, au au 😫",
+  "lang": "nl",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik heb zo een stijve nek, kan mn kop niet draaien zonder pijn",
+  "lang": "nl",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik ben om 14u al zot moe, kan zo in slaap vallen op mn bureau 😴",
+  "lang": "nl",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik ben kapot, geen energie meer, alles voelt als een opdracht 🥱",
+  "lang": "nl",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "op werk ben ik helemaal gestresseerd, ik ga er echt aan onderdoor 😤",
+  "lang": "nl",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "ik maak me constant zorgen, mn hoofd staat nooit stil en ik voel me down 😔",
+  "lang": "nl",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "net 5k gelopen in de regen, benen zijn kapot maar wat een kick 🏃",
+  "lang": "nl",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "afspraak bij de tandarts vrijdag, moet ook een nieuwe tandenborstel kopen 🦷",
+  "lang": "nl",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true,
+  "by": "haiku"
+ },
+ {
+  "text": "Wide awake at 4am again, cannae get ma heid doon at all",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [
+   "fatigue"
+  ],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Only got three hours between night shifts, head's wrecked altogether",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [
+   "fatigue"
+  ],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Ma nose is runnin like a tap and ah'm sneezin ma heid aff",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Got the man flu bad, proper snotty and chesty mate",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Heid's pounding like a drum, ah cannae see straight",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Got a banging head on me bruv, think it's them energy drinks",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Stood up too fast and the room went spinnin, felt proper wobbly",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Feeling woozy as anything on shift, had to sit down for a minute",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [
+   "fatigue"
+  ],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Me stomach's in bits, been on the lav all morning",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Gut's gone mad after that dodgy kebab, bare cramps fam",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Rolled me ankle playing five-a-side, swelled up like a balloon",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Took a proper knock to the knee at footy, it's gone massive",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Me back's killin me, been like it for weeks now",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Me hips are creakin something awful, auld age eh",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Absolutely shattered all day, couldnae keep me eyes open at the lecture",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Running on empty, knackered by lunchtime every day this week",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Doing me head in, so much uni work I'm about to lose it",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Feeling proper overwhelmed, can't switch off me brain and I'm on edge",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [
+   "sleep"
+  ],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Smashed a 5k this morning, felt class",
+  "lang": "en",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Got a spot the size of Everest on me chin, dentist at three as well",
+  "lang": "en",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Ik lig al drie nachten te draaien, kan gewoon de slaap niet vatten",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "De kleine was weer de hele nacht wakker, ik heb amper een oog toegedaan",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [
+   "fatigue"
+  ],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Ik zit helemaal verkouden, neus zit potdicht en ik hoest me suf",
+  "lang": "nl",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Mijn kop barst bijna, zo'n pestkop van een hoofdpijn sinds vanmorgen",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Heb echt een mega koppijn van gisteren, kan niet eens naar mn laptop kijken",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Ik werd ineens helemaal draaierig toen ik opstond, moest me vasthouden aan de kast",
+  "lang": "nl",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Ik heb de hele dag buikkrampen en moet constant naar de plee, wat een gedoe",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "M'n maag zit helemaal in de knoop na die frikandel, ik ga bijna over m'n nek",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Ik heb mn duim geklemd tussen twee balken, helemaal blauw en dik",
+  "lang": "nl",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Onze zoon is gevallen met zijn fiets, zijn knie is helemaal opgezwollen",
+  "lang": "nl",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "M'n knieën zijn gewoon op, elke trap is een straf",
+  "lang": "nl",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Mijn nek zit potdicht, voel me net een oude man met die schouderpijn",
+  "lang": "nl",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Ben echt zo moe de hele dag, can't even keep my eyes open bij college",
+  "lang": "nl",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Ik ben de hele middag gesloopt, ik val bijna van mijn stoel",
+  "lang": "nl",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Super gestrest voor mn tentamens, voel me opgebrand en zit constant te piekeren",
+  "lang": "nl",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Ik ben het even helemaal zat, werkdruk is te gek en ik slaap er slecht van",
+  "lang": "nl",
+  "label": "stress",
+  "also_ok": [
+   "sleep"
+  ],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Net lekker tien kilometer gerend langs de Maas",
+  "lang": "nl",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Gym gedaan, legday was echt next level, nu even recoveren",
+  "lang": "nl",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Morgen moet ik naar de tandarts voor die vulling, ik heb er geen zin in",
+  "lang": "nl",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "Ik ben twee kilo kwijt sinds vorige maand, goed bezig zeg",
+  "lang": "nl",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true,
+  "by": "sonnet"
+ },
+ {
+  "text": "bruv I was up till 4 just starin at the ceiling, man's eyes wouldn't shut fam 😩",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "Ah lad, been lyin there wide awake all night me, tossin an turnin till the birds started",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "nose runnin like a tap and my throat's like sandpaper, man's proper bunged up innit",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "eyes streamin an sneezin me heed off every time they cut the grass, howay man",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "me heed's absolutely bangin, feels like someone's drillin behind me eyes like",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "skull's pounding fr fr, cant even look at my phone screen 💀🔨",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "stood up dead quick an the whole room went on a spin, had to grab the wall la",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "everything goes round when I turn my head, like I'm on a boat innit fam",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "Been on the bog all mornin, belly's been churnin since that dodgy kebab, tidy mess it is",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "ngl my tummy is doing backflips rn and I keep running to the loo 🤢🚽",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "rolled me ankle playin five-a-side, it's come up like a balloon lad",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "tweaked something in my hammy on deadlift PR day bro, can't even straighten my leg 😤",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [
+   "exercise"
+  ],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "my lower back's been killin me for weeks innit, can't even bend down to tie my creps",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "knees are creakin somethin awful, mun, every step on the stairs is murder",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "runnin on fumes all day I am, was noddin off at my desk by eleven, isn't it",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "lowkey everything's on top of me rn, chest goes tight every time I open my emails 😮‍💨",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "man's been proper moody, can't be arsed with no one, just feelin dead inside fam",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "smashed push day, chest absolutely pumped, new bench PB lets gooo 💪",
+  "lang": "en",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "did me 10k along the Tyne this mornin, felt mint like",
+  "lang": "en",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "got a massive spot on me chin right before the night out, gutted la",
+  "lang": "en",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "wollah ik lig elke nacht tot 3u te draaien, krijg m'n ogen gewoon niet dicht",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "'k Heb heel den nacht liggen woelen, ik heb geen oog toegedaan, allez",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "neus loopt als een kraan en m'n keel is rauw, ben de hele dag aan het snotteren bro",
+  "lang": "nl",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "'k Zit hier te niezen en te snuiten zodra ik buiten kom, mijn ogen jeuken ook, amai",
+  "lang": "nl",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "mijn kop barst echt bro, voelt alsof iemand met een hamer op m'n slapen slaat",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "Mijne kop bonkt al heel de dag, 'k kan nie tegen 't licht, 't is ne miserie",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "Alles draait voor m'n ogen as ik opsta, moest me aan de kast vasthouwe, jonguh",
+  "lang": "nl",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "buik is aan het rommelen sinds die shoarma, zit al de hele ochtend op de wc wallah",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "Ik voel me zo beroerd in m'n maag, ik kan niks binnenhouwe, wa is da toch",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "bro ik ging door m'n enkel bij zaalvoetbal, nu is ie dik als een tennisbal",
+  "lang": "nl",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "na padel gisteren is mijn schouder echt fucked, ik krijg m'n arm niet omhoog, so annoying",
+  "lang": "nl",
+  "label": "injury",
+  "also_ok": [
+   "pain"
+  ],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "Mijn rug doe al weken zeer van niks, ik kan me amper bukke, jonguh",
+  "lang": "nl",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "mijn nek zit echt vast, like ik kan mijn hoofd niet eens draaien, super stiff vibe",
+  "lang": "nl",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "ben zo kapot overdag, sta om 2 uur 's middags al te gapen achter m'n bureau, echt cooked",
+  "lang": "nl",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "'k Zit om drie uur 's middags al met mijn ogen toe te vallen, 'k heb gene fut meer",
+  "lang": "nl",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "ik zit echt vast in m'n hoofd bro, alles is te veel, kan niet stoppen met piekeren",
+  "lang": "nl",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "heb nergens meer zin in, werk eet me helemaal op, voel me zo empty lately",
+  "lang": "nl",
+  "label": "stress",
+  "also_ok": [
+   "fatigue"
+  ],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "Effe 5 kilometer gerend langs de Maas, lekker gezweet, ik voel me top, wa een weer",
+  "lang": "nl",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "moet morgen naar de tandarts bro, die kies doet al weken raar, ik zie er echt tegenop",
+  "lang": "nl",
+  "label": "none",
+  "also_ok": [
+   "stress"
+  ],
+  "indirect": true,
+  "by": "opus"
+ },
+ {
+  "text": "Ben weer twee kilo bijgekomen, die frietjes van de frituur zijn mijne ondergang, haha",
+  "lang": "nl",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true,
+  "by": "opus"
+ }
+]

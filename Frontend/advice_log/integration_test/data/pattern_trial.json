@@ -1,0 +1,4120 @@
+{
+ "start": "2026-10-26",
+ "days": 42,
+ "personas": [
+  {
+   "id": "a_office_water",
+   "name": "Emma",
+   "lang": "en",
+   "about": "Office worker; headaches on days with little water (and screen-heavy days).",
+   "expect": [
+    {
+     "complaint": [
+      "head"
+     ],
+     "thing": [
+      "water",
+      "drink",
+      "dehydrat",
+      "fluid"
+     ],
+     "lag": 0,
+     "label": "headache ~ little water"
+    }
+   ],
+   "acceptable": [
+    {
+     "complaint": [
+      "head"
+     ],
+     "thing": [
+      "screen",
+      "laptop",
+      "computer",
+      "monitor",
+      "zoom",
+      "work",
+      "spreadsheet"
+     ],
+     "label": "headache ~ screen time"
+    }
+   ],
+   "answers": {
+    "headache_where": "behind_eyes",
+    "headache_feel": "throbbing",
+    "headache_with": "light",
+    "context": "screen",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "byItself"
+   },
+   "truth": {
+    "exposed": [
+     0,
+     1,
+     3,
+     4,
+     6,
+     7,
+     10,
+     11,
+     12,
+     20,
+     21,
+     23,
+     26,
+     28
+    ],
+    "symptom": [
+     0,
+     1,
+     3,
+     4,
+     6,
+     7,
+     10,
+     11,
+     12,
+     21,
+     23,
+     26,
+     28,
+     32,
+     35,
+     40
+    ]
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "19:15",
+     "text": "Deadline day, glued to the screen. Only had like one glass of water all day. Head is killing me tbh"
+    },
+    {
+     "day": 1,
+     "time": "19:00",
+     "text": "Head is killing me tbh. Only had like one glass of water all day. back to back zoom calls all day"
+    },
+    {
+     "day": 3,
+     "time": "20:15",
+     "text": "pounding head this afternoon. Barely drank any water today. Deadline day, glued to the screen, had pasta for dinner"
+    },
+    {
+     "day": 4,
+     "time": "21:30",
+     "text": "Headache since lunch. hardly any water, just coffee, stared at my monitor till 7."
+    },
+    {
+     "day": 5,
+     "time": "20:45",
+     "text": "worked from home"
+    },
+    {
+     "day": 6,
+     "time": "20:00",
+     "text": "spreadsheets all day long, made a curry, hardly any water, just coffee, hedache again behind my eyes. Slept ok."
+    },
+    {
+     "day": 7,
+     "time": "19:00",
+     "text": "Hedache again behind my eyes, forgot my water bottle at home again so hardly drank anything, spreadsheets all day long. Quiet evening."
+    },
+    {
+     "day": 10,
+     "time": "21:30",
+     "text": "8 hours straight on the laptop, water intake was terrible today lol. Head is killing me tbh. Nice sunny walk at lunch."
+    },
+    {
+     "day": 11,
+     "time": "19:00",
+     "text": "Hedache again behind my eyes, didnt drink much at all today. Deadline day, glued to the screen. Took the train in. nice sunny walk at lunch."
+    },
+    {
+     "day": 12,
+     "time": "22:30",
+     "text": "Water intake was terrible today lol. Spreadsheets all day long, headache came on around 3, throbbing. watched netflix"
+    },
+    {
+     "day": 15,
+     "time": "22:30",
+     "text": "Had plenty to drink. Busy at work."
+    },
+    {
+     "day": 19,
+     "time": "19:15",
+     "text": "Deadline day, glued to the screen, called mum"
+    },
+    {
+     "day": 20,
+     "time": "20:45",
+     "text": "Only had like one glass of water all day. Went to the gym after work."
+    },
+    {
+     "day": 21,
+     "time": "22:45",
+     "text": "Forgot my water bottle at home again so hardly drank anything. spreadsheets all day long. bit of a headache by 4pm. Went to the gym after work."
+    },
+    {
+     "day": 22,
+     "time": "21:30",
+     "text": "went to the gym after work. Slept ok."
+    },
+    {
+     "day": 23,
+     "time": "22:00",
+     "text": "Back to back zoom calls all day. head is killing me tbh. Barely drank any water today."
+    },
+    {
+     "day": 24,
+     "time": "20:30",
+     "text": "Worked from home."
+    },
+    {
+     "day": 25,
+     "time": "22:00",
+     "text": "Quiet evening"
+    },
+    {
+     "day": 26,
+     "time": "22:45",
+     "text": "head is killing me tbh. Only had like one glass of water all day. Went to the gym after work"
+    },
+    {
+     "day": 27,
+     "time": "19:00",
+     "text": "Had plenty to drink, walked the dog"
+    },
+    {
+     "day": 28,
+     "time": "20:45",
+     "text": "One small glass of water the whole day oops. Headache since lunch, stared at my monitor till 7, worked from home."
+    },
+    {
+     "day": 30,
+     "time": "20:15",
+     "text": "Deadline day, glued to the screen, quiet evening."
+    },
+    {
+     "day": 32,
+     "time": "22:00",
+     "text": "Met sarah for lunch. Head is killing me tbh. had plenty to drink. Stared at my monitor till 7."
+    },
+    {
+     "day": 34,
+     "time": "21:00",
+     "text": "Good day."
+    },
+    {
+     "day": 35,
+     "time": "21:00",
+     "text": "Head is killing me tbh, stared at my monitor till 7. Quiet evening."
+    },
+    {
+     "day": 40,
+     "time": "20:30",
+     "text": "Headache came on around 3, throbbing. Drank loads of water today. quiet evening. nice sunny walk at lunch"
+    },
+    {
+     "day": 41,
+     "time": "21:45",
+     "text": "Nothing much to report"
+    }
+   ]
+  },
+  {
+   "id": "b_nl_sleep_lag",
+   "name": "Daan",
+   "lang": "nl",
+   "about": "Hoofdpijn/migraine de dag na een korte nacht (lag 1).",
+   "expect": [
+    {
+     "complaint": [
+      "hoofd",
+      "migraine",
+      "head"
+     ],
+     "thing": [
+      "slaap",
+      "sleep",
+      "laat",
+      "late",
+      "nacht",
+      "night",
+      "bed",
+      "wakker"
+     ],
+     "lag": 1,
+     "label": "hoofdpijn ~ korte nacht (dag erna)"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "headache_where": "one_side",
+    "headache_feel": "throbbing",
+    "headache_with": "light",
+    "context": "woke_up",
+    "started": "today",
+    "lasts": "most_of_day"
+   },
+   "kinds": {
+    "cause": "byItself"
+   },
+   "truth": {
+    "exposed": [
+     4,
+     7,
+     11,
+     12,
+     15,
+     24,
+     26,
+     30,
+     31,
+     37
+    ],
+    "symptom": [
+     5,
+     8,
+     11,
+     12,
+     13,
+     25,
+     27,
+     32,
+     37,
+     38
+    ]
+   },
+   "entries": [
+    {
+     "day": 3,
+     "time": "19:30",
+     "text": "8 uur geslapen."
+    },
+    {
+     "day": 4,
+     "time": "19:30",
+     "text": "Koffie gedronken met een collega, slecht geslapen, om 3u nog wakker. Avondje bank"
+    },
+    {
+     "day": 5,
+     "time": "21:00",
+     "text": "Bonkende hoofdpijn de hele middag, naar de sportschool geweest. Druk op werk."
+    },
+    {
+     "day": 6,
+     "time": "21:15",
+     "text": "Prima dag."
+    },
+    {
+     "day": 7,
+     "time": "21:00",
+     "text": "Pas om 2 uur naar bed, gamen met vrienden, lang gewandeld met de hond."
+    },
+    {
+     "day": 8,
+     "time": "20:30",
+     "text": "kop doet zeer. met mn zus gebeld."
+    },
+    {
+     "day": 9,
+     "time": "21:00",
+     "text": "Voelde me goed."
+    },
+    {
+     "day": 11,
+     "time": "20:45",
+     "text": "migraine aanval vanochtend, licht deed pijn. Laat geworden, maar 5 uurtjes slaap gehad"
+    },
+    {
+     "day": 12,
+     "time": "22:30",
+     "text": "Migraine aanval vanochtend, licht deed pijn. Slecht geslapen, om 3u nog wakker, pizza gegeten."
+    },
+    {
+     "day": 13,
+     "time": "19:15",
+     "text": "Hoofdpijn achter mn ogen. Avondje bank. Regenachtige dag"
+    },
+    {
+     "day": 15,
+     "time": "20:30",
+     "text": "Feestje, pas om half 3 thuis"
+    },
+    {
+     "day": 16,
+     "time": "21:45",
+     "text": "regenachtige dag. Pizza gegeten"
+    },
+    {
+     "day": 21,
+     "time": "19:30",
+     "text": "Met de fiets naar kantoor"
+    },
+    {
+     "day": 24,
+     "time": "19:45",
+     "text": "Prima dag. Veel te laat naar bed gegaan, boodschappen gedaan."
+    },
+    {
+     "day": 25,
+     "time": "21:00",
+     "text": "Migraine aanval vanochtend, licht deed pijn. lang gewandeld met de hond, koffie gedronken met een collega"
+    },
+    {
+     "day": 26,
+     "time": "20:00",
+     "text": "Prima dag, feestje, pas om half 3 thuis, druk op werk"
+    },
+    {
+     "day": 27,
+     "time": "19:15",
+     "text": "hoofdpijn achter mn ogen"
+    },
+    {
+     "day": 29,
+     "time": "19:45",
+     "text": "8 uur geslapen, naar de sportschool geweest, regenachtige dag"
+    },
+    {
+     "day": 30,
+     "time": "20:00",
+     "text": "Slecht geslapen, om 3u nog wakker. Boodschappen gedaan"
+    },
+    {
+     "day": 31,
+     "time": "20:00",
+     "text": "Veel te laat naar bed gegaan. Boodschappen gedaan."
+    },
+    {
+     "day": 32,
+     "time": "21:30",
+     "text": "Druk op werk, regenachtige dag. Hoofdpijn achter mn ogen"
+    },
+    {
+     "day": 36,
+     "time": "22:00",
+     "text": "Goed uitgerust. Naar de sportschool geweest. koffie gedronken met een collega."
+    },
+    {
+     "day": 37,
+     "time": "20:45",
+     "text": "Pas om 2 uur naar bed, gamen met vrienden, hoofdpijn achter mn ogen. naar de sportschool geweest, boodschappen gedaan"
+    },
+    {
+     "day": 38,
+     "time": "19:45",
+     "text": "Barstende hoofdpijn vandaag, avondje bank. met de fiets naar kantoor"
+    },
+    {
+     "day": 39,
+     "time": "20:00",
+     "text": "voelde me goed. Lang gewandeld met de hond. met de fiets naar kantoor."
+    },
+    {
+     "day": 41,
+     "time": "19:00",
+     "text": "Koffie gedronken met een collega. boodschappen gedaan"
+    }
+   ]
+  },
+  {
+   "id": "c_runner_knee",
+   "name": "Jake",
+   "lang": "en",
+   "about": "Runner; knee pain after long runs (>15 km), not after short ones.",
+   "expect": [
+    {
+     "complaint": [
+      "knee"
+     ],
+     "thing": [
+      "long run",
+      "run",
+      "km",
+      "running",
+      "distance"
+     ],
+     "lag": 0,
+     "label": "knee ~ long run / running"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "joint_side": "right",
+    "joint_when": "after_activity",
+    "joint_swelling": "not_swollen",
+    "context": "exercising",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "happened",
+    "soreness": "painOrInjury"
+   },
+   "truth": {
+    "exposed": [
+     0,
+     1,
+     3,
+     8,
+     10,
+     12,
+     13,
+     26,
+     27,
+     30,
+     34,
+     37,
+     40
+    ],
+    "symptom": [
+     0,
+     8,
+     10,
+     12,
+     13,
+     26,
+     30,
+     34,
+     37,
+     40
+    ]
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "19:15",
+     "text": "Long run today, 18k along the river. Knee pain going down the stairs."
+    },
+    {
+     "day": 1,
+     "time": "21:45",
+     "text": "19 km long run in the rain, legs feel heavy. Watched the footy"
+    },
+    {
+     "day": 3,
+     "time": "22:45",
+     "text": "Work was fine. Early night, long run today, 18k along the river"
+    },
+    {
+     "day": 4,
+     "time": "20:00",
+     "text": "rest day, early night. watched the footy."
+    },
+    {
+     "day": 7,
+     "time": "19:00",
+     "text": "watched the footy, early night, quick 5km before work"
+    },
+    {
+     "day": 8,
+     "time": "19:15",
+     "text": "long run today, 18k along the river. Right knee aching tonight, watched the footy, early night"
+    },
+    {
+     "day": 9,
+     "time": "19:45",
+     "text": "easy 5k. Early night"
+    },
+    {
+     "day": 10,
+     "time": "20:30",
+     "text": "Sunday long run, 16 km, early night. My right knee is really niggling"
+    },
+    {
+     "day": 12,
+     "time": "22:45",
+     "text": "Big one today, 20k, knee is sore on the outside, legs feel heavy."
+    },
+    {
+     "day": 13,
+     "time": "22:45",
+     "text": "Did 21km this morning at half marathon pace. knee pain going down the stairs."
+    },
+    {
+     "day": 15,
+     "time": "21:00",
+     "text": "Quick 5km before work"
+    },
+    {
+     "day": 16,
+     "time": "19:15",
+     "text": "Short run, 7k with some intervals, chicken and rice."
+    },
+    {
+     "day": 17,
+     "time": "22:30",
+     "text": "Rest day, watched the footy. stretched properly"
+    },
+    {
+     "day": 18,
+     "time": "20:30",
+     "text": "Easy 5k, legs feel heavy."
+    },
+    {
+     "day": 19,
+     "time": "19:15",
+     "text": "6km recovery jog, work was fine. Stretched properly"
+    },
+    {
+     "day": 20,
+     "time": "19:45",
+     "text": "8k tempo run, chicken and rice. Foam rolled for 10 mins."
+    },
+    {
+     "day": 22,
+     "time": "21:15",
+     "text": "6km recovery jog. pint with mates. foam rolled for 10 mins."
+    },
+    {
+     "day": 25,
+     "time": "21:30",
+     "text": "6km recovery jog, chicken and rice."
+    },
+    {
+     "day": 26,
+     "time": "21:00",
+     "text": "My right knee is really niggling. Pint with mates. 19 km long run in the rain."
+    },
+    {
+     "day": 27,
+     "time": "21:15",
+     "text": "17km trail run with the club. Pint with mates."
+    },
+    {
+     "day": 28,
+     "time": "21:45",
+     "text": "Rest day, just walked a bit. Big bowl of pasta."
+    },
+    {
+     "day": 30,
+     "time": "21:30",
+     "text": "17km trail run with the club, knee pain going down the stairs. Pint with mates."
+    },
+    {
+     "day": 31,
+     "time": "20:15",
+     "text": "6km recovery jog. Work was fine. Chicken and rice."
+    },
+    {
+     "day": 34,
+     "time": "21:30",
+     "text": "Big one today, 20k, knee is sore on the outside, early night"
+    },
+    {
+     "day": 35,
+     "time": "20:15",
+     "text": "Rest day."
+    },
+    {
+     "day": 36,
+     "time": "22:45",
+     "text": "8k tempo run. Foam rolled for 10 mins."
+    },
+    {
+     "day": 37,
+     "time": "21:15",
+     "text": "Did 21km this morning at half marathon pace, knee is sore on the outside. Pint with mates, early night"
+    },
+    {
+     "day": 38,
+     "time": "19:15",
+     "text": "6km recovery jog."
+    },
+    {
+     "day": 39,
+     "time": "22:30",
+     "text": "8k tempo run, pint with mates."
+    },
+    {
+     "day": 40,
+     "time": "19:30",
+     "text": "Did 21km this morning at half marathon pace. Knee is sore on the outside"
+    },
+    {
+     "day": 41,
+     "time": "22:45",
+     "text": "Easy 5k"
+    }
+   ]
+  },
+  {
+   "id": "d_dairy_stomach",
+   "name": "Priya",
+   "lang": "en",
+   "about": "Stomach pain/bloating on days with dairy (milk, cheese, ice cream).",
+   "expect": [
+    {
+     "complaint": [
+      "stomach",
+      "belly",
+      "bloat",
+      "tummy",
+      "abdom",
+      "cramp"
+     ],
+     "thing": [
+      "dairy",
+      "milk",
+      "cheese",
+      "ice cream",
+      "yogurt",
+      "yoghurt",
+      "latte",
+      "milkshake",
+      "pizza"
+     ],
+     "lag": 0,
+     "label": "stomach ~ dairy"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "belly_where": "lower_belly",
+    "belly_feel": "cramping",
+    "belly_meals": "after_eating",
+    "context": "after_meal",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "byItself"
+   },
+   "truth": {
+    "exposed": [
+     5,
+     6,
+     7,
+     13,
+     15,
+     16,
+     19,
+     24,
+     30,
+     31,
+     36,
+     37,
+     41
+    ],
+    "symptom": [
+     4,
+     5,
+     6,
+     7,
+     15,
+     16,
+     19,
+     24,
+     30,
+     31,
+     36,
+     37,
+     41
+    ]
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "20:45",
+     "text": "Toast with jam"
+    },
+    {
+     "day": 1,
+     "time": "21:15",
+     "text": "Busy day with the kids"
+    },
+    {
+     "day": 3,
+     "time": "20:45",
+     "text": "Rice and dal, nice walk"
+    },
+    {
+     "day": 4,
+     "time": "19:15",
+     "text": "Crampy stomach again, oat milk porridge. Slept badly."
+    },
+    {
+     "day": 5,
+     "time": "21:00",
+     "text": "Had a big latte. Stomach cramps this afternoon. Slept badly."
+    },
+    {
+     "day": 6,
+     "time": "20:00",
+     "text": "Milkshake with the kids, rice and dal. So bloated tonight."
+    },
+    {
+     "day": 7,
+     "time": "19:30",
+     "text": "Mac n cheese for tea. Veggie stir fry, so bloated tonight. Slept badly."
+    },
+    {
+     "day": 8,
+     "time": "22:45",
+     "text": "Oat milk porridge"
+    },
+    {
+     "day": 9,
+     "time": "20:00",
+     "text": "Chicken salad for lunch."
+    },
+    {
+     "day": 12,
+     "time": "19:00",
+     "text": "Toast with jam."
+    },
+    {
+     "day": 13,
+     "time": "19:30",
+     "text": "greek yogurt for breakfast. Black coffee and a banana, yoga class."
+    },
+    {
+     "day": 15,
+     "time": "22:30",
+     "text": "ice cream after dinner, toast with jam, stomach cramps this afternoon."
+    },
+    {
+     "day": 16,
+     "time": "21:45",
+     "text": "Ice cream after dinner, chicken salad for lunch, belly pain and gassy lol."
+    },
+    {
+     "day": 18,
+     "time": "20:30",
+     "text": "oat milk porridge. Work meetings all day."
+    },
+    {
+     "day": 19,
+     "time": "19:00",
+     "text": "Rice and dal, slept badly. Greek yogurt for breakfast. stomach felt awful, really bloated."
+    },
+    {
+     "day": 20,
+     "time": "21:00",
+     "text": "chicken salad for lunch, yoga class"
+    },
+    {
+     "day": 21,
+     "time": "20:45",
+     "text": "Sushi for dinner"
+    },
+    {
+     "day": 23,
+     "time": "19:00",
+     "text": "Nothing much to report"
+    },
+    {
+     "day": 24,
+     "time": "22:00",
+     "text": "yoga class. Cereal with milk for breakfast. Tummy ache after lunch."
+    },
+    {
+     "day": 26,
+     "time": "20:00",
+     "text": "Oat milk porridge, slept badly."
+    },
+    {
+     "day": 27,
+     "time": "21:00",
+     "text": "Rice and dal. Yoga class."
+    },
+    {
+     "day": 28,
+     "time": "22:15",
+     "text": "Chicken salad for lunch"
+    },
+    {
+     "day": 30,
+     "time": "21:30",
+     "text": "Slept badly. Belly pain and gassy lol. Mac n cheese for tea"
+    },
+    {
+     "day": 31,
+     "time": "22:30",
+     "text": "Toast with jam, had a big latte, stomach cramps this afternoon."
+    },
+    {
+     "day": 32,
+     "time": "20:15",
+     "text": "Nothing much to report"
+    },
+    {
+     "day": 33,
+     "time": "22:30",
+     "text": "Read a book."
+    },
+    {
+     "day": 36,
+     "time": "19:45",
+     "text": "cereal with milk for breakfast. Stomach felt awful, really bloated. Nice walk"
+    },
+    {
+     "day": 37,
+     "time": "19:30",
+     "text": "Greek yogurt for breakfast, rice and dal, stomach felt awful, really bloated"
+    },
+    {
+     "day": 40,
+     "time": "19:15",
+     "text": "Busy day with the kids"
+    },
+    {
+     "day": 41,
+     "time": "22:45",
+     "text": "Pizza with extra cheese, black coffee and a banana, so bloated tonight"
+    }
+   ]
+  },
+  {
+   "id": "e_nl_dizzy_meal",
+   "name": "Lotte",
+   "lang": "nl",
+   "about": "Duizelig op dagen dat een maaltijd werd overgeslagen.",
+   "expect": [
+    {
+     "complaint": [
+      "duizel",
+      "dizz",
+      "draai",
+      "licht in"
+     ],
+     "thing": [
+      "overgeslagen",
+      "skip",
+      "maaltijd",
+      "meal",
+      "ontbijt",
+      "lunch",
+      "eten",
+      "gegeten",
+      "breakfast"
+     ],
+     "lag": 0,
+     "label": "duizelig ~ maaltijd overgeslagen"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "dizzy_feel": "light_headed",
+    "dizzy_when": "standing_up",
+    "context": "not_eaten",
+    "started": "today",
+    "lasts": "minutes"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [
+     2,
+     7,
+     11,
+     15,
+     18,
+     19,
+     20,
+     24,
+     31,
+     33,
+     40,
+     41
+    ],
+    "symptom": [
+     2,
+     7,
+     11,
+     18,
+     20,
+     24,
+     40,
+     41
+    ]
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "19:45",
+     "text": "netjes 3 maaltijden gegeten, lang gewandeld. Thuisgewerkt."
+    },
+    {
+     "day": 2,
+     "time": "22:30",
+     "text": "Lunch vergeten door vergaderingen, duizelig op mijn werk. Lang gewandeld, druk op werk."
+    },
+    {
+     "day": 6,
+     "time": "21:30",
+     "text": "Slecht geslapen"
+    },
+    {
+     "day": 7,
+     "time": "21:45",
+     "text": "Lang gewandeld. Geen tijd gehad voor lunch, duizelig op mijn werk"
+    },
+    {
+     "day": 11,
+     "time": "19:30",
+     "text": "Lunch vergeten door vergaderingen, duizelig bij het opstaan"
+    },
+    {
+     "day": 12,
+     "time": "20:45",
+     "text": "goed ontbeten."
+    },
+    {
+     "day": 13,
+     "time": "21:00",
+     "text": "Lang gewandeld."
+    },
+    {
+     "day": 15,
+     "time": "19:15",
+     "text": "Pas om 4 uur iets gegeten."
+    },
+    {
+     "day": 16,
+     "time": "19:00",
+     "text": "Regen regen regen"
+    },
+    {
+     "day": 17,
+     "time": "22:15",
+     "text": "Slecht geslapen. Druk op werk, lekkere lunch gehad"
+    },
+    {
+     "day": 18,
+     "time": "19:30",
+     "text": "Pas om 4 uur iets gegeten. duizelig bij het opstaan"
+    },
+    {
+     "day": 19,
+     "time": "19:45",
+     "text": "Lunch vergeten door vergaderingen. druk op werk."
+    },
+    {
+     "day": 20,
+     "time": "19:00",
+     "text": "Ontbijt overgeslagen. Duizelig bij het opstaan."
+    },
+    {
+     "day": 22,
+     "time": "20:15",
+     "text": "druk op werk. Slecht geslapen."
+    },
+    {
+     "day": 24,
+     "time": "19:30",
+     "text": "Lunch vergeten door vergaderingen, zwart voor mn ogen bij opstaan. Naar yoga"
+    },
+    {
+     "day": 25,
+     "time": "20:30",
+     "text": "Netjes 3 maaltijden gegeten."
+    },
+    {
+     "day": 26,
+     "time": "20:00",
+     "text": "Naar yoga."
+    },
+    {
+     "day": 28,
+     "time": "20:30",
+     "text": "Goed ontbeten. Fietsen naar kantoor."
+    },
+    {
+     "day": 30,
+     "time": "14:10",
+     "alarm": true,
+     "text": "Ineens pijn op de borst die naar mijn linkerarm trekt en ik ben kortademig"
+    },
+    {
+     "day": 31,
+     "time": "20:00",
+     "text": "Pas om 4 uur iets gegeten, regen regen regen."
+    },
+    {
+     "day": 33,
+     "time": "21:15",
+     "text": "Geen tijd gehad voor lunch. Lang gewandeld"
+    },
+    {
+     "day": 35,
+     "time": "22:00",
+     "text": "druk op werk. Met vriendinnen gegeten"
+    },
+    {
+     "day": 36,
+     "time": "21:30",
+     "text": "Lekkere lunch gehad. Thuisgewerkt."
+    },
+    {
+     "day": 37,
+     "time": "20:30",
+     "text": "Slecht geslapen"
+    },
+    {
+     "day": 38,
+     "time": "22:45",
+     "text": "Lang gewandeld. Met vriendinnen gegeten"
+    },
+    {
+     "day": 40,
+     "time": "21:45",
+     "text": "Geen tijd gehad voor lunch, duizelig op mijn werk, druk op werk. fietsen naar kantoor"
+    },
+    {
+     "day": 41,
+     "time": "20:45",
+     "text": "Geen tijd gehad voor lunch. Even draaierig, thuisgewerkt"
+    }
+   ]
+  },
+  {
+   "id": "f_control",
+   "name": "Sam",
+   "lang": "en",
+   "about": "Control: symptoms and things placed independently at random. Expect no links.",
+   "expect": [],
+   "acceptable": [],
+   "answers": {
+    "headache_where": "front",
+    "headache_feel": "dull",
+    "headache_with": "neither",
+    "back_where": "lower_back",
+    "belly_where": "upper_belly",
+    "belly_feel": "dull",
+    "belly_meals": "after_eating",
+    "cough_kind": "dry",
+    "fatigue_when": "all_day",
+    "context": "screen",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [],
+    "symptom": []
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "21:00",
+     "text": "Saw friends"
+    },
+    {
+     "day": 1,
+     "time": "20:00",
+     "text": "Sore throat. Neck stiff, itchy eyes. Drank loads of water"
+    },
+    {
+     "day": 2,
+     "time": "21:45",
+     "text": "Worked late."
+    },
+    {
+     "day": 3,
+     "time": "20:45",
+     "text": "Bit of a cough"
+    },
+    {
+     "day": 4,
+     "time": "22:45",
+     "text": "Drank loads of water"
+    },
+    {
+     "day": 6,
+     "time": "21:45",
+     "text": "sore throat, spicy curry"
+    },
+    {
+     "day": 9,
+     "time": "21:45",
+     "text": "Lower back pain, two coffees"
+    },
+    {
+     "day": 10,
+     "time": "22:00",
+     "text": "Lower back pain, stomach ache after dinner. Spicy curry."
+    },
+    {
+     "day": 11,
+     "time": "21:00",
+     "text": "Glass of wine, cycled to work."
+    },
+    {
+     "day": 13,
+     "time": "21:00",
+     "text": "Saw friends."
+    },
+    {
+     "day": 14,
+     "time": "22:45",
+     "text": "Chinese takeaway."
+    },
+    {
+     "day": 15,
+     "time": "19:00",
+     "text": "Chinese takeaway."
+    },
+    {
+     "day": 17,
+     "time": "19:00",
+     "text": "bit of a cough, went to the gym."
+    },
+    {
+     "day": 18,
+     "time": "16:40",
+     "alarm": true,
+     "text": "sudden crushing chest pain and i cant catch my breath"
+    },
+    {
+     "day": 19,
+     "time": "19:15",
+     "text": "really tired today. Worked late"
+    },
+    {
+     "day": 22,
+     "time": "21:15",
+     "text": "Pizza night."
+    },
+    {
+     "day": 27,
+     "time": "21:15",
+     "text": "Two coffees, glass of wine."
+    },
+    {
+     "day": 28,
+     "time": "20:15",
+     "text": "Bit of a cough. Cycled to work"
+    },
+    {
+     "day": 29,
+     "time": "21:15",
+     "text": "pizza night. Spicy curry"
+    },
+    {
+     "day": 30,
+     "time": "21:45",
+     "text": "Chinese takeaway."
+    },
+    {
+     "day": 31,
+     "time": "20:30",
+     "text": "Stomach ache after dinner."
+    },
+    {
+     "day": 32,
+     "time": "22:30",
+     "text": "Spicy curry."
+    },
+    {
+     "day": 37,
+     "time": "19:45",
+     "text": "Cycled to work"
+    },
+    {
+     "day": 38,
+     "time": "22:15",
+     "text": "Pizza night."
+    },
+    {
+     "day": 39,
+     "time": "22:30",
+     "text": "long walk. Neck stiff, worked late."
+    },
+    {
+     "day": 40,
+     "time": "19:00",
+     "text": "itchy eyes. Chinese takeaway. Spicy curry."
+    },
+    {
+     "day": 41,
+     "time": "19:30",
+     "text": "Spicy curry."
+    }
+   ],
+   "control": true
+  },
+  {
+   "id": "g_alcohol_mood_lag",
+   "name": "Chris",
+   "lang": "en",
+   "about": "Low mood/tiredness the day after alcohol the evening before (lag 1).",
+   "expect": [
+    {
+     "complaint": [
+      "mood",
+      "low",
+      "tired",
+      "fatigue",
+      "energy",
+      "exhaust",
+      "down"
+     ],
+     "thing": [
+      "alcohol",
+      "beer",
+      "wine",
+      "drink",
+      "pint",
+      "gin",
+      "pub"
+     ],
+     "lag": 1,
+     "label": "low mood/tired ~ alcohol (day after)"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "fatigue_when": "worse_morning",
+    "context": "woke_up",
+    "started": "today",
+    "lasts": "most_of_day"
+   },
+   "kinds": {
+    "cause": "byItself"
+   },
+   "truth": {
+    "exposed": [
+     1,
+     5,
+     10,
+     20,
+     22,
+     25,
+     28,
+     30,
+     36,
+     37,
+     40
+    ],
+    "symptom": [
+     5,
+     6,
+     8,
+     11,
+     23,
+     26,
+     29,
+     31,
+     36,
+     37,
+     38
+    ]
+   },
+   "entries": [
+    {
+     "day": 1,
+     "time": "22:00",
+     "text": "Went for a run. Pints watching the match. Played 5 a side."
+    },
+    {
+     "day": 2,
+     "time": "20:00",
+     "text": "Good mood today."
+    },
+    {
+     "day": 4,
+     "time": "20:15",
+     "text": "Nothing much to report"
+    },
+    {
+     "day": 5,
+     "time": "19:15",
+     "text": "Knackered, no energy at all. 2 glasses of wine with dinner."
+    },
+    {
+     "day": 6,
+     "time": "19:45",
+     "text": "Moody and exhausted, walked to the shops. Cooked a stir fry."
+    },
+    {
+     "day": 8,
+     "time": "19:00",
+     "text": "Feeling really low today. Went for a run."
+    },
+    {
+     "day": 10,
+     "time": "22:15",
+     "text": "Bottle of wine with mates. Walked to the shops. Played 5 a side."
+    },
+    {
+     "day": 11,
+     "time": "22:45",
+     "text": "Knackered, no energy at all. cooked a stir fry."
+    },
+    {
+     "day": 12,
+     "time": "21:00",
+     "text": "Went for a run."
+    },
+    {
+     "day": 14,
+     "time": "19:00",
+     "text": "Decent energy"
+    },
+    {
+     "day": 16,
+     "time": "22:00",
+     "text": "felt pretty good."
+    },
+    {
+     "day": 18,
+     "time": "19:45",
+     "text": "Nothing much to report."
+    },
+    {
+     "day": 19,
+     "time": "22:00",
+     "text": "Nothing much to report."
+    },
+    {
+     "day": 20,
+     "time": "21:15",
+     "text": "Pints watching the match. Watched a film."
+    },
+    {
+     "day": 21,
+     "time": "20:45",
+     "text": "Nothing much to report."
+    },
+    {
+     "day": 22,
+     "time": "22:45",
+     "text": "2 glasses of wine with dinner. Early night."
+    },
+    {
+     "day": 23,
+     "time": "21:30",
+     "text": "shattered and a bit down. Played 5 a side."
+    },
+    {
+     "day": 24,
+     "time": "20:30",
+     "text": "Good mood today. Cooked a stir fry."
+    },
+    {
+     "day": 25,
+     "time": "21:30",
+     "text": "Pints watching the match."
+    },
+    {
+     "day": 26,
+     "time": "22:45",
+     "text": "moody and exhausted. walked to the shops. Watched a film"
+    },
+    {
+     "day": 28,
+     "time": "19:30",
+     "text": "Couple of gin and tonics. Walked to the shops, cooked a stir fry."
+    },
+    {
+     "day": 29,
+     "time": "19:30",
+     "text": "Flat and tired all day, walked to the shops"
+    },
+    {
+     "day": 30,
+     "time": "19:30",
+     "text": "Decent energy, drinks after work, bit too many. Cooked a stir fry."
+    },
+    {
+     "day": 31,
+     "time": "19:45",
+     "text": "Knackered, no energy at all. played 5 a side."
+    },
+    {
+     "day": 36,
+     "time": "19:15",
+     "text": "Flat and tired all day. bottle of wine with mates, cooked a stir fry. Early night"
+    },
+    {
+     "day": 37,
+     "time": "21:00",
+     "text": "Shattered and a bit down. 2 glasses of wine with dinner. Cooked a stir fry"
+    },
+    {
+     "day": 38,
+     "time": "22:45",
+     "text": "Played 5 a side, early night. Moody and exhausted."
+    },
+    {
+     "day": 40,
+     "time": "19:00",
+     "text": "Drinks after work, bit too many. Work was ok"
+    },
+    {
+     "day": 41,
+     "time": "22:15",
+     "text": "Good mood today. Played 5 a side."
+    }
+   ]
+  },
+  {
+   "id": "h_nl_coffee_heart",
+   "name": "Noor",
+   "lang": "nl",
+   "about": "Hartkloppingen op dagen met veel koffie (spraak-naar-tekst).",
+   "style": [
+    "voice"
+   ],
+   "expect": [
+    {
+     "complaint": [
+      "hart",
+      "palpit",
+      "klopping",
+      "heart"
+     ],
+     "thing": [
+      "koffie",
+      "coffee",
+      "caf",
+      "espresso"
+     ],
+     "lag": 0,
+     "label": "hartkloppingen ~ veel koffie"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "context": "screen",
+    "started": "today",
+    "lasts": "minutes"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [
+     0,
+     1,
+     4,
+     6,
+     7,
+     12,
+     18,
+     23,
+     24,
+     29,
+     30,
+     35,
+     41
+    ],
+    "symptom": [
+     0,
+     1,
+     4,
+     12,
+     18,
+     23,
+     24,
+     29,
+     30,
+     32,
+     41
+    ]
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "19:15",
+     "text": "Hartkloppingen in de avond, dubbele espresso en nog 2 koffie. Boodschappen gedaan."
+    },
+    {
+     "day": 1,
+     "time": "19:30",
+     "text": "voelde mn hart bonzen en dan vandaag wel 4 koppen koffie op met de hond gewandeld"
+    },
+    {
+     "day": 4,
+     "time": "22:00",
+     "text": "voelde mn hart bonzen koffie na koffie op kantoor"
+    },
+    {
+     "day": 6,
+     "time": "21:00",
+     "text": "koffie na koffie op kantoor uhm fietsen naar werk"
+    },
+    {
+     "day": 7,
+     "time": "20:00",
+     "text": "3 bakken koffie voor de lunch al en verjaardag van een collega"
+    },
+    {
+     "day": 8,
+     "time": "21:15",
+     "text": "prima dag en dan avondje netflix"
+    },
+    {
+     "day": 10,
+     "time": "22:30",
+     "text": "Pasta gegeten."
+    },
+    {
+     "day": 12,
+     "time": "20:00",
+     "text": "hartkloppingen in de avond en vandaag wel 4 koppen koffie op uhm fietsen naar werk"
+    },
+    {
+     "day": 13,
+     "time": "20:45",
+     "text": "voelde me goed"
+    },
+    {
+     "day": 14,
+     "time": "19:00",
+     "text": "voelde me goed"
+    },
+    {
+     "day": 16,
+     "time": "22:00",
+     "text": "thuisgewerkt"
+    },
+    {
+     "day": 17,
+     "time": "20:45",
+     "text": "1 kopje koffie vanochtend."
+    },
+    {
+     "day": 18,
+     "time": "21:15",
+     "text": "hartkloppingen in de avond en koffie na koffie op kantoor"
+    },
+    {
+     "day": 20,
+     "time": "21:45",
+     "text": "prima dag en boodschappen gedaan"
+    },
+    {
+     "day": 21,
+     "time": "19:30",
+     "text": "niks bijzonders"
+    },
+    {
+     "day": 22,
+     "time": "22:15",
+     "text": "alleen thee vandaag met de hond gewandeld en dan avondje netflix"
+    },
+    {
+     "day": 23,
+     "time": "20:30",
+     "text": "Hartkloppingen in de avond. Koffie na koffie op kantoor. Fietsen naar werk. Verjaardag van een collega"
+    },
+    {
+     "day": 24,
+     "time": "20:00",
+     "text": "voelde mn hart bonzen uhm dubbele espresso en nog 2 koffie en druk op werk"
+    },
+    {
+     "day": 29,
+     "time": "19:45",
+     "text": "hart ging tekeer vanmiddag en dan dubbele espresso en nog 2 koffie"
+    },
+    {
+     "day": 30,
+     "time": "21:15",
+     "text": "hartkloppingen tijdens vergadering vandaag wel 4 koppen koffie op uhm oma gebeld"
+    },
+    {
+     "day": 31,
+     "time": "22:00",
+     "text": "alleen thee vandaag en dan met de hond gewandeld"
+    },
+    {
+     "day": 32,
+     "time": "21:30",
+     "text": "Hart ging tekeer vanmiddag."
+    },
+    {
+     "day": 34,
+     "time": "22:00",
+     "text": "Met de hond gewandeld"
+    },
+    {
+     "day": 35,
+     "time": "22:45",
+     "text": "vandaag wel 4 koppen koffie op en pasta gegeten en dan avondje netflix"
+    },
+    {
+     "day": 36,
+     "time": "20:15",
+     "text": "Niks bijzonders."
+    },
+    {
+     "day": 37,
+     "time": "19:15",
+     "text": "prima dag 1 kopje koffie vanochtend"
+    },
+    {
+     "day": 38,
+     "time": "20:30",
+     "text": "voelde me goed en met de hond gewandeld"
+    },
+    {
+     "day": 40,
+     "time": "20:45",
+     "text": "voelde me goed uhm alleen thee vandaag en dan verjaardag van een collega"
+    },
+    {
+     "day": 41,
+     "time": "20:30",
+     "text": "hartkloppingen in de avond 3 bakken koffie voor de lunch al uhm vroeg naar bed"
+    }
+   ]
+  },
+  {
+   "id": "i_en_skipped_lunch_headache",
+   "name": "Leo",
+   "lang": "en",
+   "about": "Headache on days lunch was skipped (an absence); very short entries.",
+   "style": [
+    "short",
+    "typos"
+   ],
+   "expect": [
+    {
+     "complaint": [
+      "head"
+     ],
+     "thing": [
+      "lunch",
+      "meal",
+      "skip",
+      "eat"
+     ],
+     "lag": 0,
+     "label": "headache ~ skipped lunch"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "headache_where": "front",
+    "headache_feel": "pressing",
+    "headache_with": "neither",
+    "context": "not_eaten",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [
+     2,
+     5,
+     8,
+     19,
+     21,
+     24,
+     30,
+     36,
+     37
+    ],
+    "symptom": [
+     2,
+     5,
+     19,
+     21,
+     23,
+     24,
+     36,
+     37,
+     38
+    ]
+   },
+   "entries": [
+    {
+     "day": 2,
+     "time": "20:00",
+     "text": "Headache, skipped lunch, too busy."
+    },
+    {
+     "day": 5,
+     "time": "21:30",
+     "text": "sore head. Missed lunch."
+    },
+    {
+     "day": 8,
+     "time": "19:15",
+     "text": "Missed lunch."
+    },
+    {
+     "day": 10,
+     "time": "21:45",
+     "text": "Nteflix night."
+    },
+    {
+     "day": 11,
+     "time": "21:45",
+     "text": "Nothing much."
+    },
+    {
+     "day": 15,
+     "time": "21:15",
+     "text": "Big lunch. caleld my sister."
+    },
+    {
+     "day": 16,
+     "time": "22:45",
+     "text": "Nothing much."
+    },
+    {
+     "day": 17,
+     "time": "19:00",
+     "text": "Fine. Did the food shop."
+    },
+    {
+     "day": 18,
+     "time": "21:45",
+     "text": "nothing much."
+    },
+    {
+     "day": 19,
+     "time": "21:45",
+     "text": "Sore head. missed lunch."
+    },
+    {
+     "day": 20,
+     "time": "19:15",
+     "text": "Rainy day"
+    },
+    {
+     "day": 21,
+     "time": "22:00",
+     "text": "Sore head, didnt eat till 6"
+    },
+    {
+     "day": 23,
+     "time": "19:45",
+     "text": "Headache"
+    },
+    {
+     "day": 24,
+     "time": "19:00",
+     "text": "Head pounding pm. Didnt eat till 6."
+    },
+    {
+     "day": 25,
+     "time": "20:30",
+     "text": "Nothing much."
+    },
+    {
+     "day": 27,
+     "time": "19:30",
+     "text": "Nothing much."
+    },
+    {
+     "day": 28,
+     "time": "19:00",
+     "text": "Had lunch at my desk. Wlaked the dog"
+    },
+    {
+     "day": 30,
+     "time": "19:15",
+     "text": "Ok day, skipped lunch, too busy"
+    },
+    {
+     "day": 33,
+     "time": "21:15",
+     "text": "Fine, big lunch."
+    },
+    {
+     "day": 34,
+     "time": "21:00",
+     "text": "Nothing much."
+    },
+    {
+     "day": 35,
+     "time": "21:45",
+     "text": "Big lunch. Kids football"
+    },
+    {
+     "day": 36,
+     "time": "19:15",
+     "text": "Head pounding pm. No lunch."
+    },
+    {
+     "day": 37,
+     "time": "20:45",
+     "text": "Headache, missed lunch."
+    },
+    {
+     "day": 38,
+     "time": "22:00",
+     "text": "Headache. Had lunch at my desk."
+    },
+    {
+     "day": 39,
+     "time": "21:15",
+     "text": "Fine, early night."
+    },
+    {
+     "day": 41,
+     "time": "21:00",
+     "text": "Did the food shop."
+    }
+   ]
+  },
+  {
+   "id": "j_nl_longrun_calf",
+   "name": "Bas",
+   "lang": "nl",
+   "about": "Kuitpijn na lange looprondes; de lengte staat alleen in de telefoon (workouts), niet in de tekst.",
+   "style": [
+    "typos"
+   ],
+   "expect": [
+    {
+     "complaint": [
+      "kuit",
+      "calf"
+     ],
+     "thing": [
+      "act_long",
+      "lang",
+      "long"
+     ],
+     "lag": 0,
+     "label": "kuitpijn ~ lange looprondes (telefoon)"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "joint_side": "right",
+    "joint_when": "after_activity",
+    "joint_swelling": "not_swollen",
+    "context": "exercising",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "soreness": "painOrInjury"
+   },
+   "truth": {
+    "exposed": [
+     7,
+     10,
+     15,
+     16,
+     20,
+     21,
+     22,
+     24,
+     25,
+     37
+    ],
+    "symptom": [
+     7,
+     8,
+     10,
+     15,
+     16,
+     20,
+     21,
+     22,
+     24
+    ]
+   },
+   "entries": [
+    {
+     "day": 3,
+     "time": "19:30",
+     "text": "Thuisgewerkt. Verjaaradg van een clolega."
+    },
+    {
+     "day": 4,
+     "time": "20:00",
+     "text": "verjaadrag van een collega."
+    },
+    {
+     "day": 7,
+     "time": "19:45",
+     "text": "kuitpijn rechts. Rondje gelopen, verjaradag van een collega"
+    },
+    {
+     "day": 8,
+     "time": "19:30",
+     "text": "Kutipijn rechts, pasta gegteen, boosdchappen gedaan"
+    },
+    {
+     "day": 10,
+     "time": "22:15",
+     "text": "kuit trekt bij traplopen. Rondje gelopen, thuisgewerkt."
+    },
+    {
+     "day": 12,
+     "time": "19:30",
+     "text": "Even gaan lopen. Boodschappen geadan."
+    },
+    {
+     "day": 15,
+     "time": "21:45",
+     "text": "kuitpijn rechts, hardgelopen."
+    },
+    {
+     "day": 16,
+     "time": "20:00",
+     "text": "Kuit doet pijn. Even gaan lopen, druk op werk."
+    },
+    {
+     "day": 17,
+     "time": "22:30",
+     "text": "thiusgewerkt"
+    },
+    {
+     "day": 20,
+     "time": "21:00",
+     "text": "Strakke kuit. Rondje gelopen, pasta gegeten, vreog naar bed."
+    },
+    {
+     "day": 21,
+     "time": "20:15",
+     "text": "Kuitpijn rechts. rondje gelopen."
+    },
+    {
+     "day": 22,
+     "time": "19:45",
+     "text": "Kuit doet pijn. Even gaan lopen"
+    },
+    {
+     "day": 23,
+     "time": "19:15",
+     "text": "Niks bijzonders."
+    },
+    {
+     "day": 24,
+     "time": "19:15",
+     "text": "Strakke kuit. Hardgelopen. Voreg naar bed"
+    },
+    {
+     "day": 25,
+     "time": "20:00",
+     "text": "hardgelopen. Fiesten naar werk. Boodschappen gedaan."
+    },
+    {
+     "day": 26,
+     "time": "20:45",
+     "text": "Hardgelopen"
+    },
+    {
+     "day": 27,
+     "time": "22:00",
+     "text": "Loopje gedaan."
+    },
+    {
+     "day": 30,
+     "time": "20:45",
+     "text": "rondje gelopen. Oma gbeled"
+    },
+    {
+     "day": 31,
+     "time": "19:00",
+     "text": "Rondje gelopen."
+    },
+    {
+     "day": 33,
+     "time": "20:00",
+     "text": "Even gaan lopen, fietsen naar werk."
+    },
+    {
+     "day": 35,
+     "time": "19:00",
+     "text": "Hardgelopen. Boodschappen gedaan"
+    },
+    {
+     "day": 37,
+     "time": "19:30",
+     "text": "rondje gelopen. Vroeg naar bed."
+    },
+    {
+     "day": 40,
+     "time": "22:45",
+     "text": "niks bijzonders"
+    }
+   ],
+   "workouts": [
+    {
+     "day": 7,
+     "activity": "running",
+     "minutes": 115
+    },
+    {
+     "day": 10,
+     "activity": "running",
+     "minutes": 121
+    },
+    {
+     "day": 12,
+     "activity": "running",
+     "minutes": 43
+    },
+    {
+     "day": 15,
+     "activity": "running",
+     "minutes": 109
+    },
+    {
+     "day": 16,
+     "activity": "running",
+     "minutes": 135
+    },
+    {
+     "day": 20,
+     "activity": "running",
+     "minutes": 130
+    },
+    {
+     "day": 21,
+     "activity": "running",
+     "minutes": 117
+    },
+    {
+     "day": 22,
+     "activity": "running",
+     "minutes": 123
+    },
+    {
+     "day": 24,
+     "activity": "running",
+     "minutes": 107
+    },
+    {
+     "day": 25,
+     "activity": "running",
+     "minutes": 137
+    },
+    {
+     "day": 26,
+     "activity": "running",
+     "minutes": 31
+    },
+    {
+     "day": 27,
+     "activity": "running",
+     "minutes": 44
+    },
+    {
+     "day": 30,
+     "activity": "running",
+     "minutes": 40
+    },
+    {
+     "day": 31,
+     "activity": "running",
+     "minutes": 35
+    },
+    {
+     "day": 33,
+     "activity": "running",
+     "minutes": 40
+    },
+    {
+     "day": 35,
+     "activity": "running",
+     "minutes": 25
+    },
+    {
+     "day": 37,
+     "activity": "running",
+     "minutes": 119
+    }
+   ]
+  },
+  {
+   "id": "k_en_control_short",
+   "name": "Mia",
+   "lang": "en",
+   "about": "Control: very short entries, symptoms and things placed independently. Expect no links.",
+   "style": [
+    "short",
+    "typos"
+   ],
+   "expect": [],
+   "acceptable": [],
+   "answers": {
+    "headache_where": "front",
+    "headache_feel": "dull",
+    "headache_with": "neither",
+    "context": "screen",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [],
+    "symptom": []
+   },
+   "entries": [
+    {
+     "day": 3,
+     "time": "19:45",
+     "text": "Sore throat. Late night. Busy"
+    },
+    {
+     "day": 4,
+     "time": "19:45",
+     "text": "Sore throat. late night"
+    },
+    {
+     "day": 7,
+     "time": "19:45",
+     "text": "Stomach ache. Pizza. Cycled in."
+    },
+    {
+     "day": 8,
+     "time": "19:30",
+     "text": "Late night. Wine with dinner, tired."
+    },
+    {
+     "day": 10,
+     "time": "20:15",
+     "text": "Headache. Gym."
+    },
+    {
+     "day": 12,
+     "time": "19:30",
+     "text": "busy."
+    },
+    {
+     "day": 15,
+     "time": "19:30",
+     "text": "Coffee, wine with dinner. Late night. itchy eyes"
+    },
+    {
+     "day": 16,
+     "time": "20:00",
+     "text": "Pizza. stomach ache"
+    },
+    {
+     "day": 17,
+     "time": "21:00",
+     "text": "Back ache, stomach ache. busy."
+    },
+    {
+     "day": 20,
+     "time": "19:30",
+     "text": "Wine with dinner. Tired. Late night"
+    },
+    {
+     "day": 21,
+     "time": "19:45",
+     "text": "Long walk."
+    },
+    {
+     "day": 22,
+     "time": "20:45",
+     "text": "Long walk."
+    },
+    {
+     "day": 23,
+     "time": "21:00",
+     "text": "Tired."
+    },
+    {
+     "day": 24,
+     "time": "19:45",
+     "text": "Tired, busy."
+    },
+    {
+     "day": 25,
+     "time": "19:15",
+     "text": "gym. cycled in."
+    },
+    {
+     "day": 26,
+     "time": "21:15",
+     "text": "Tired"
+    },
+    {
+     "day": 27,
+     "time": "20:45",
+     "text": "Sore throat. Pizza."
+    },
+    {
+     "day": 30,
+     "time": "19:15",
+     "text": "Wine with dinner."
+    },
+    {
+     "day": 31,
+     "time": "20:45",
+     "text": "Headache."
+    },
+    {
+     "day": 33,
+     "time": "20:30",
+     "text": "Back ache."
+    },
+    {
+     "day": 35,
+     "time": "22:45",
+     "text": "coffee. Wine with dinner"
+    },
+    {
+     "day": 37,
+     "time": "22:30",
+     "text": "Tired"
+    },
+    {
+     "day": 40,
+     "time": "21:15",
+     "text": "Gym."
+    }
+   ],
+   "control": true
+  },
+  {
+   "id": "m_en_confound_wine_dinner",
+   "name": "Olivia",
+   "lang": "en",
+   "about": "Headache the morning after a dinner out with wine: wine and eating out always go together (a confound).",
+   "style": [],
+   "expect": [
+    {
+     "complaint": [
+      "head"
+     ],
+     "thing": [
+      "wine",
+      "alcohol",
+      "red",
+      "restaurant",
+      "dinner",
+      "eating out",
+      "meal out",
+      "eat_out"
+     ],
+     "lag": 1,
+     "label": "headache ~ dinner out with wine (day after)"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "headache_where": "temples",
+    "headache_feel": "throbbing",
+    "headache_with": "neither",
+    "context": "woke_up",
+    "started": "today",
+    "lasts": "most_of_day"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [
+     3,
+     5,
+     8,
+     15,
+     21,
+     31,
+     34,
+     37
+    ],
+    "symptom": [
+     4,
+     9,
+     16,
+     17,
+     21,
+     22,
+     35,
+     38,
+     40
+    ]
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "22:00",
+     "text": "Nothing much"
+    },
+    {
+     "day": 3,
+     "time": "20:45",
+     "text": "Birthday meal out, bottle of wine between us."
+    },
+    {
+     "day": 4,
+     "time": "22:00",
+     "text": "Thumping head today"
+    },
+    {
+     "day": 5,
+     "time": "19:15",
+     "text": "felt good. Date night, wine and steak at a restaurant. early night"
+    },
+    {
+     "day": 6,
+     "time": "20:00",
+     "text": "Good energy. Busy at work, worked from home"
+    },
+    {
+     "day": 7,
+     "time": "22:00",
+     "text": "Nothing much"
+    },
+    {
+     "day": 8,
+     "time": "22:15",
+     "text": "Birthday meal out, bottle of wine between us"
+    },
+    {
+     "day": 9,
+     "time": "22:00",
+     "text": "woke up with a headache. Busy at work."
+    },
+    {
+     "day": 10,
+     "time": "20:45",
+     "text": "Busy at work. pasta for tea"
+    },
+    {
+     "day": 11,
+     "time": "21:15",
+     "text": "Netflix night, pasta for tea."
+    },
+    {
+     "day": 14,
+     "time": "22:45",
+     "text": "Nothing much."
+    },
+    {
+     "day": 15,
+     "time": "20:00",
+     "text": "Work dinner at a restaurant, wine flowing, netflix night"
+    },
+    {
+     "day": 16,
+     "time": "22:30",
+     "text": "thumping head today. Pasta for tea. Kids football"
+    },
+    {
+     "day": 17,
+     "time": "22:30",
+     "text": "Headache all morning. walked the dog. Called my sister."
+    },
+    {
+     "day": 21,
+     "time": "21:45",
+     "text": "Head sore til lunch. Work dinner at a restaurant, wine flowing, did the food shop. Kids football."
+    },
+    {
+     "day": 22,
+     "time": "20:30",
+     "text": "Woke up with a headache. Called my sister."
+    },
+    {
+     "day": 24,
+     "time": "22:30",
+     "text": "Pasta for tea."
+    },
+    {
+     "day": 25,
+     "time": "21:00",
+     "text": "Good energy, did the food shop"
+    },
+    {
+     "day": 29,
+     "time": "21:15",
+     "text": "Rainy day. Walked the dog."
+    },
+    {
+     "day": 31,
+     "time": "21:45",
+     "text": "Dinner out at the italian, couple glasses of red. Worked from home."
+    },
+    {
+     "day": 32,
+     "time": "19:15",
+     "text": "Busy at work"
+    },
+    {
+     "day": 34,
+     "time": "20:30",
+     "text": "Birthday meal out, bottle of wine between us. Walked the dog."
+    },
+    {
+     "day": 35,
+     "time": "19:15",
+     "text": "Headache all morning, early night"
+    },
+    {
+     "day": 37,
+     "time": "21:00",
+     "text": "Birthday meal out, bottle of wine between us, busy at work."
+    },
+    {
+     "day": 38,
+     "time": "20:45",
+     "text": "Thumping head today"
+    },
+    {
+     "day": 40,
+     "time": "20:45",
+     "text": "Headache all morning. did the food shop"
+    },
+    {
+     "day": 41,
+     "time": "21:30",
+     "text": "Busy at work. Rainy day"
+    }
+   ],
+   "confound": {
+    "complaint": [
+     "head"
+    ],
+    "groups": [
+     [
+      "wine",
+      "alcohol",
+      "red"
+     ],
+     [
+      "restaurant",
+      "dinner",
+      "eating out",
+      "meal out",
+      "eat_out"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n_nl_confound_pizza_beer",
+   "name": "Joris",
+   "lang": "nl",
+   "about": "Buikpijn op pizza-avonden, altijd met bier (een confound).",
+   "style": [],
+   "expect": [
+    {
+     "complaint": [
+      "buik",
+      "maag",
+      "kramp",
+      "stomach",
+      "belly",
+      "digest",
+      "opgeblazen"
+     ],
+     "thing": [
+      "pizza",
+      "bier",
+      "beer",
+      "alcohol"
+     ],
+     "lag": 0,
+     "label": "buikpijn ~ pizza met bier"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "belly_where": "upper_belly",
+    "belly_feel": "cramping",
+    "belly_meals": "after_eating",
+    "context": "after_meal",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [
+     2,
+     5,
+     8,
+     19,
+     21,
+     24,
+     30,
+     35,
+     36
+    ],
+    "symptom": [
+     2,
+     19,
+     21,
+     24,
+     25,
+     30,
+     35,
+     36
+    ]
+   },
+   "entries": [
+    {
+     "day": 2,
+     "time": "21:15",
+     "text": "Buikpijn in de avond, pizzaavond met bier."
+    },
+    {
+     "day": 5,
+     "time": "21:00",
+     "text": "pizza en bier met de jongens"
+    },
+    {
+     "day": 8,
+     "time": "21:00",
+     "text": "Pizza besteld, paar biertjes."
+    },
+    {
+     "day": 10,
+     "time": "21:00",
+     "text": "Niks bijzonders."
+    },
+    {
+     "day": 11,
+     "time": "20:30",
+     "text": "prima dag. Avondje netflix."
+    },
+    {
+     "day": 15,
+     "time": "21:45",
+     "text": "Druk op werk. Avondje netflix"
+    },
+    {
+     "day": 16,
+     "time": "21:15",
+     "text": "Niks bijzonders."
+    },
+    {
+     "day": 17,
+     "time": "20:30",
+     "text": "Oma gebeld. Pasta gegeten"
+    },
+    {
+     "day": 18,
+     "time": "22:45",
+     "text": "Prima dag, thuisgewerkt"
+    },
+    {
+     "day": 19,
+     "time": "22:45",
+     "text": "Opgeblazen gevoel en buikpijn. Pizza besteld, paar biertjes."
+    },
+    {
+     "day": 20,
+     "time": "19:15",
+     "text": "Niks bijzonders"
+    },
+    {
+     "day": 21,
+     "time": "19:00",
+     "text": "Maag van slag, pizza besteld, paar biertjes."
+    },
+    {
+     "day": 23,
+     "time": "21:45",
+     "text": "Niks bijzonders."
+    },
+    {
+     "day": 24,
+     "time": "22:00",
+     "text": "maag van slag. Pizzaavond met bier, thuisgewerkt"
+    },
+    {
+     "day": 25,
+     "time": "22:00",
+     "text": "Buikpijn in de avond. Pasta gegeten."
+    },
+    {
+     "day": 27,
+     "time": "20:45",
+     "text": "vroeg naar bed. Boodschappen gedaan."
+    },
+    {
+     "day": 28,
+     "time": "19:00",
+     "text": "thuisgewerkt. Fietsen naar werk"
+    },
+    {
+     "day": 30,
+     "time": "19:45",
+     "text": "opgeblazen gevoel en buikpijn. Pizza besteld, paar biertjes. oma gebeld"
+    },
+    {
+     "day": 31,
+     "time": "22:15",
+     "text": "Regenachtige dag, boodschappen gedaan."
+    },
+    {
+     "day": 33,
+     "time": "19:00",
+     "text": "Prima dag. Vroeg naar bed."
+    },
+    {
+     "day": 34,
+     "time": "20:15",
+     "text": "Fietsen naar werk."
+    },
+    {
+     "day": 35,
+     "time": "20:15",
+     "text": "Maag van slag. Pizzaavond met bier."
+    },
+    {
+     "day": 36,
+     "time": "19:15",
+     "text": "Pizza besteld, paar biertjes. Opgeblazen gevoel en buikpijn. avondje netflix. Met de hond gewandeld"
+    },
+    {
+     "day": 37,
+     "time": "22:45",
+     "text": "Boodschappen gedaan"
+    },
+    {
+     "day": 38,
+     "time": "22:30",
+     "text": "Verjaardag van een collega"
+    },
+    {
+     "day": 39,
+     "time": "20:00",
+     "text": "Prima dag, oma gebeld. Pasta gegeten"
+    },
+    {
+     "day": 41,
+     "time": "20:45",
+     "text": "Niks bijzonders."
+    }
+   ],
+   "confound": {
+    "complaint": [
+     "buik",
+     "maag",
+     "kramp",
+     "stomach",
+     "belly",
+     "digest",
+     "opgeblazen"
+    ],
+    "groups": [
+     [
+      "pizza"
+     ],
+     [
+      "bier",
+      "beer",
+      "alcohol"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "o_en_backfill_garden_back",
+   "name": "Graham",
+   "lang": "en",
+   "about": "Lower back pain on gardening days; many entries back-filled a day or two later.",
+   "style": [
+    "backfill"
+   ],
+   "expect": [
+    {
+     "complaint": [
+      "back"
+     ],
+     "thing": [
+      "garden",
+      "dig",
+      "mow",
+      "weed",
+      "hedge"
+     ],
+     "lag": 0,
+     "label": "back pain ~ gardening"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "back_where": "lower_back",
+    "context": "exercising",
+    "started": "today",
+    "lasts": "most_of_day"
+   },
+   "kinds": {
+    "cause": "byItself"
+   },
+   "truth": {
+    "exposed": [
+     7,
+     8,
+     13,
+     14,
+     18,
+     19,
+     31,
+     38,
+     39
+    ],
+    "symptom": [
+     7,
+     13,
+     14,
+     18,
+     19,
+     31
+    ]
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "20:30",
+     "text": "Netflix night"
+    },
+    {
+     "day": 6,
+     "time": "20:45",
+     "text": "Called my sister.",
+     "backfill": 1
+    },
+    {
+     "day": 7,
+     "time": "21:00",
+     "text": "Back twinged bending down. mowed and weeded all morning. Busy at work. early night"
+    },
+    {
+     "day": 8,
+     "time": "21:15",
+     "text": "Mowed and weeded all morning. Worked from home. Called my sister.",
+     "backfill": 1
+    },
+    {
+     "day": 9,
+     "time": "21:00",
+     "text": "Felt fine, netflix night.",
+     "backfill": 1
+    },
+    {
+     "day": 12,
+     "time": "22:45",
+     "text": "Netflix night."
+    },
+    {
+     "day": 13,
+     "time": "21:00",
+     "text": "Back twinged bending down, dug over the veg patch. Walked the dog. Early night"
+    },
+    {
+     "day": 14,
+     "time": "19:00",
+     "text": "Worked from home. Stiff lower back. Spent the afternoon in the garden"
+    },
+    {
+     "day": 17,
+     "time": "22:15",
+     "text": "Felt fine. Called my sister",
+     "backfill": 2
+    },
+    {
+     "day": 18,
+     "time": "19:15",
+     "text": "back twinged bending down. Dug over the veg patch. Did the food shop, early night.",
+     "backfill": 1
+    },
+    {
+     "day": 19,
+     "time": "20:30",
+     "text": "Stiff lower back. Mowed and weeded all morning. Walked the dog. Busy at work."
+    },
+    {
+     "day": 21,
+     "time": "20:15",
+     "text": "early night.",
+     "backfill": 2
+    },
+    {
+     "day": 22,
+     "time": "19:45",
+     "text": "Busy at work",
+     "backfill": 2
+    },
+    {
+     "day": 24,
+     "time": "21:30",
+     "text": "Worked from home, netflix night"
+    },
+    {
+     "day": 30,
+     "time": "22:00",
+     "text": "Early night. Worked from home",
+     "backfill": 1
+    },
+    {
+     "day": 31,
+     "time": "21:30",
+     "text": "Back aching tonight, dug over the veg patch. Kids football.",
+     "backfill": 2
+    },
+    {
+     "day": 33,
+     "time": "19:00",
+     "text": "Felt fine, called my sister. Kids football."
+    },
+    {
+     "day": 34,
+     "time": "21:30",
+     "text": "Netflix night."
+    },
+    {
+     "day": 37,
+     "time": "20:15",
+     "text": "Pasta for tea. early night."
+    },
+    {
+     "day": 38,
+     "time": "21:00",
+     "text": "Spent the afternoon in the garden. netflix night. Busy at work."
+    },
+    {
+     "day": 39,
+     "time": "20:30",
+     "text": "Dug over the veg patch. busy at work."
+    },
+    {
+     "day": 41,
+     "time": "22:15",
+     "text": "nothing much."
+    }
+   ]
+  },
+  {
+   "id": "p_nl_phone_sleep_lag",
+   "name": "Sanne",
+   "lang": "nl",
+   "about": "Moe en duf de dag na tot laat op de telefoon in bed (lag 1, spraak-naar-tekst).",
+   "style": [
+    "typos",
+    "voice"
+   ],
+   "expect": [
+    {
+     "complaint": [
+      "moe",
+      "vermoeid",
+      "fatigue",
+      "duf",
+      "tired",
+      "energie",
+      "uitgeput"
+     ],
+     "thing": [
+      "telefoon",
+      "phone",
+      "scherm",
+      "screen",
+      "laat",
+      "late",
+      "bed",
+      "insta",
+      "tiktok",
+      "scrol"
+     ],
+     "lag": 1,
+     "label": "moe ~ laat op telefoon (dag erna)"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "fatigue_when": "worse_morning",
+    "context": "woke_up",
+    "started": "today",
+    "lasts": "most_of_day"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [
+     3,
+     5,
+     8,
+     15,
+     21,
+     31,
+     34,
+     37
+    ],
+    "symptom": [
+     4,
+     5,
+     6,
+     9,
+     16,
+     32,
+     38
+    ]
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "22:00",
+     "text": "niks bijzonders"
+    },
+    {
+     "day": 3,
+     "time": "20:45",
+     "text": "telefoon pas om half 2 weggelegd"
+    },
+    {
+     "day": 4,
+     "time": "19:45",
+     "text": "geen energie kapot"
+    },
+    {
+     "day": 5,
+     "time": "22:45",
+     "text": "duf en moe de hele dag en nog uren op insta gescrold in bed"
+    },
+    {
+     "day": 6,
+     "time": "19:45",
+     "text": "Moe moe moe. boodschappen gedaan"
+    },
+    {
+     "day": 7,
+     "time": "22:00",
+     "text": "Goed uitgerust."
+    },
+    {
+     "day": 8,
+     "time": "22:15",
+     "text": "Telefoon pas om half 2 weggelegd. Thuisgewerkt."
+    },
+    {
+     "day": 9,
+     "time": "22:00",
+     "text": "Heel moe vandaag, druk op werk."
+    },
+    {
+     "day": 10,
+     "time": "20:45",
+     "text": "druk op werk, vroeg naar bed"
+    },
+    {
+     "day": 11,
+     "time": "22:15",
+     "text": "avondje netflix. Psata geegten."
+    },
+    {
+     "day": 14,
+     "time": "21:00",
+     "text": "Goed uitgerust. Avondje netflix."
+    },
+    {
+     "day": 15,
+     "time": "22:15",
+     "text": "Nog uren op insta gescrold in bed"
+    },
+    {
+     "day": 16,
+     "time": "22:30",
+     "text": "Moe moe moe."
+    },
+    {
+     "day": 17,
+     "time": "22:15",
+     "text": "verjaardag van een collega en boodschappen gedaan"
+    },
+    {
+     "day": 21,
+     "time": "21:45",
+     "text": "nog uren op insta gescrold in bed uhm fietsen naar werk uhm aovndje netflix"
+    },
+    {
+     "day": 22,
+     "time": "22:45",
+     "text": "goed uitgerust en boodschpapen gedaan"
+    },
+    {
+     "day": 24,
+     "time": "21:30",
+     "text": "regenachtige dag"
+    },
+    {
+     "day": 25,
+     "time": "19:45",
+     "text": "met de hond gewandeld"
+    },
+    {
+     "day": 29,
+     "time": "20:15",
+     "text": "fit vandaag boodschappen gedaan en dan vroeg naar bed"
+    },
+    {
+     "day": 31,
+     "time": "21:00",
+     "text": "tot 1 uur op mn telefoon in bed en boodschappen gedaan uhm rgeenachtige dag"
+    },
+    {
+     "day": 32,
+     "time": "20:45",
+     "text": "Geen energie, kapot, fitesen naar werk."
+    },
+    {
+     "day": 34,
+     "time": "20:15",
+     "text": "telefoon pas om half 2 weggelegd"
+    },
+    {
+     "day": 35,
+     "time": "20:15",
+     "text": "avondje netflix"
+    },
+    {
+     "day": 37,
+     "time": "20:30",
+     "text": "laat nog tiktok gekeken in bed"
+    },
+    {
+     "day": 38,
+     "time": "19:30",
+     "text": "geen energie kapot en dan fiesten naar werk en druk op werk"
+    },
+    {
+     "day": 40,
+     "time": "19:00",
+     "text": "fietsen naar werk en dan aovndje ntfelix"
+    },
+    {
+     "day": 41,
+     "time": "20:30",
+     "text": "met de hond gewandeld en avondje netflix"
+    }
+   ]
+  },
+  {
+   "id": "q_en_pool_rash",
+   "name": "Ade",
+   "lang": "en",
+   "about": "Itchy skin on days at the swimming pool; short entries.",
+   "style": [
+    "short"
+   ],
+   "expect": [
+    {
+     "complaint": [
+      "itch",
+      "rash",
+      "skin"
+     ],
+     "thing": [
+      "swim",
+      "pool",
+      "length",
+      "aqua"
+     ],
+     "lag": 0,
+     "label": "itchy skin ~ swimming pool"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "rash_itch": "itchy",
+    "rash_where": "arms_hands",
+    "context": "exercising",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [
+     3,
+     7,
+     9,
+     19,
+     21,
+     26,
+     28
+    ],
+    "symptom": [
+     3,
+     7,
+     9,
+     21,
+     22,
+     28,
+     40
+    ]
+   },
+   "entries": [
+    {
+     "day": 1,
+     "time": "21:00",
+     "text": "Nothing much"
+    },
+    {
+     "day": 3,
+     "time": "22:00",
+     "text": "skin super dry and itchy. Swim at the pool."
+    },
+    {
+     "day": 4,
+     "time": "21:00",
+     "text": "Called my sister."
+    },
+    {
+     "day": 6,
+     "time": "22:45",
+     "text": "Nothing much."
+    },
+    {
+     "day": 7,
+     "time": "21:30",
+     "text": "Itchy skin. 40 lengths."
+    },
+    {
+     "day": 8,
+     "time": "21:30",
+     "text": "nothing much"
+    },
+    {
+     "day": 9,
+     "time": "22:00",
+     "text": "Skin super dry and itchy. aqua class."
+    },
+    {
+     "day": 11,
+     "time": "19:00",
+     "text": "Nothing much."
+    },
+    {
+     "day": 12,
+     "time": "21:30",
+     "text": "Did the food shop"
+    },
+    {
+     "day": 13,
+     "time": "19:00",
+     "text": "nothing much"
+    },
+    {
+     "day": 14,
+     "time": "22:00",
+     "text": "Kids football."
+    },
+    {
+     "day": 17,
+     "time": "19:00",
+     "text": "Called my sister."
+    },
+    {
+     "day": 19,
+     "time": "20:30",
+     "text": "Swim at the pool."
+    },
+    {
+     "day": 21,
+     "time": "21:45",
+     "text": "Rash on arms, itchy. Swim at the pool."
+    },
+    {
+     "day": 22,
+     "time": "22:15",
+     "text": "itchy all evening. Walked the dog."
+    },
+    {
+     "day": 23,
+     "time": "20:30",
+     "text": "Walked the dog."
+    },
+    {
+     "day": 26,
+     "time": "20:15",
+     "text": "Aqua class. Called my sister."
+    },
+    {
+     "day": 27,
+     "time": "21:30",
+     "text": "Rainy day"
+    },
+    {
+     "day": 28,
+     "time": "19:15",
+     "text": "Itchy skin, pool with the kids"
+    },
+    {
+     "day": 29,
+     "time": "19:15",
+     "text": "Nothing much."
+    },
+    {
+     "day": 30,
+     "time": "20:30",
+     "text": "Worked from home."
+    },
+    {
+     "day": 33,
+     "time": "19:45",
+     "text": "Busy at work"
+    },
+    {
+     "day": 34,
+     "time": "20:00",
+     "text": "did the food shop"
+    },
+    {
+     "day": 40,
+     "time": "22:15",
+     "text": "Skin super dry and itchy"
+    },
+    {
+     "day": 41,
+     "time": "20:30",
+     "text": "Early night."
+    }
+   ]
+  },
+  {
+   "id": "r_nl_cycling_cramp",
+   "name": "Femke",
+   "lang": "nl",
+   "about": "Kramp in de benen na lange fietstochten; de lengte staat alleen in de telefoon.",
+   "style": [],
+   "expect": [
+    {
+     "complaint": [
+      "kramp",
+      "cramp",
+      "been",
+      "kuit",
+      "leg"
+     ],
+     "thing": [
+      "act_long",
+      "lang",
+      "long"
+     ],
+     "lag": 0,
+     "label": "kramp ~ lange fietstochten (telefoon)"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "context": "exercising",
+    "started": "today",
+    "lasts": "minutes"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "soreness": "painOrInjury"
+   },
+   "truth": {
+    "exposed": [
+     1,
+     3,
+     5,
+     13,
+     19,
+     20,
+     29,
+     32,
+     35,
+     36,
+     37
+    ],
+    "symptom": [
+     1,
+     3,
+     13,
+     19,
+     20,
+     29,
+     32,
+     36,
+     37
+    ]
+   },
+   "entries": [
+    {
+     "day": 1,
+     "time": "20:00",
+     "text": "kramp in bovenbeen. Stukje gefietst."
+    },
+    {
+     "day": 3,
+     "time": "19:30",
+     "text": "Kramp in bovenbeen. Stukje gefietst."
+    },
+    {
+     "day": 4,
+     "time": "20:15",
+     "text": "Thuisgewerkt, pasta gegeten."
+    },
+    {
+     "day": 5,
+     "time": "22:00",
+     "text": "Pasta gegeten. Gefietst, regenachtige dag."
+    },
+    {
+     "day": 6,
+     "time": "20:45",
+     "text": "fietstochtje. Fietsen naar werk, regenachtige dag."
+    },
+    {
+     "day": 7,
+     "time": "20:45",
+     "text": "Niks bijzonders."
+    },
+    {
+     "day": 8,
+     "time": "20:15",
+     "text": "fietstochtje. Oma gebeld"
+    },
+    {
+     "day": 9,
+     "time": "21:00",
+     "text": "Op de racefiets gezeten. Vroeg naar bed"
+    },
+    {
+     "day": 10,
+     "time": "22:00",
+     "text": "Vroeg naar bed."
+    },
+    {
+     "day": 13,
+     "time": "19:15",
+     "text": "Nachtelijke kramp in mn been. Fietstochtje. Pasta gegeten. Verjaardag van een collega"
+    },
+    {
+     "day": 15,
+     "time": "20:00",
+     "text": "Fietsen naar werk."
+    },
+    {
+     "day": 16,
+     "time": "19:00",
+     "text": "gefietst. Boodschappen gedaan. avondje netflix"
+    },
+    {
+     "day": 17,
+     "time": "22:15",
+     "text": "Thuisgewerkt."
+    },
+    {
+     "day": 19,
+     "time": "20:45",
+     "text": "Kramp in bovenbeen. Op de racefiets gezeten, thuisgewerkt. Vroeg naar bed."
+    },
+    {
+     "day": 20,
+     "time": "19:45",
+     "text": "Nachtelijke kramp in mn been. Stukje gefietst. Verjaardag van een collega."
+    },
+    {
+     "day": 21,
+     "time": "22:15",
+     "text": "Fietstochtje, vroeg naar bed."
+    },
+    {
+     "day": 25,
+     "time": "22:45",
+     "text": "niks bijzonders."
+    },
+    {
+     "day": 29,
+     "time": "19:30",
+     "text": "kramp in mn kuiten. Fietstochtje."
+    },
+    {
+     "day": 30,
+     "time": "22:30",
+     "text": "Niks bijzonders."
+    },
+    {
+     "day": 31,
+     "time": "20:00",
+     "text": "Fietsen naar werk"
+    },
+    {
+     "day": 32,
+     "time": "19:15",
+     "text": "Kramp in mn kuiten. stukje gefietst. regenachtige dag. met de hond gewandeld."
+    },
+    {
+     "day": 34,
+     "time": "19:30",
+     "text": "Fietstochtje, oma gebeld."
+    },
+    {
+     "day": 35,
+     "time": "20:30",
+     "text": "Stukje gefietst. druk op werk."
+    },
+    {
+     "day": 36,
+     "time": "22:45",
+     "text": "kramp in mn kuiten. Gefietst."
+    },
+    {
+     "day": 37,
+     "time": "20:45",
+     "text": "Nachtelijke kramp in mn been. gefietst. Regenachtige dag"
+    },
+    {
+     "day": 41,
+     "time": "22:45",
+     "text": "Niks bijzonders."
+    }
+   ],
+   "workouts": [
+    {
+     "day": 1,
+     "activity": "cycling",
+     "minutes": 174
+    },
+    {
+     "day": 3,
+     "activity": "cycling",
+     "minutes": 128
+    },
+    {
+     "day": 5,
+     "activity": "cycling",
+     "minutes": 179
+    },
+    {
+     "day": 6,
+     "activity": "cycling",
+     "minutes": 27
+    },
+    {
+     "day": 8,
+     "activity": "cycling",
+     "minutes": 33
+    },
+    {
+     "day": 9,
+     "activity": "cycling",
+     "minutes": 25
+    },
+    {
+     "day": 13,
+     "activity": "cycling",
+     "minutes": 154
+    },
+    {
+     "day": 16,
+     "activity": "cycling",
+     "minutes": 30
+    },
+    {
+     "day": 19,
+     "activity": "cycling",
+     "minutes": 157
+    },
+    {
+     "day": 20,
+     "activity": "cycling",
+     "minutes": 156
+    },
+    {
+     "day": 21,
+     "activity": "cycling",
+     "minutes": 25
+    },
+    {
+     "day": 29,
+     "activity": "cycling",
+     "minutes": 179
+    },
+    {
+     "day": 32,
+     "activity": "cycling",
+     "minutes": 161
+    },
+    {
+     "day": 34,
+     "activity": "cycling",
+     "minutes": 23
+    },
+    {
+     "day": 35,
+     "activity": "cycling",
+     "minutes": 162
+    },
+    {
+     "day": 36,
+     "activity": "cycling",
+     "minutes": 126
+    },
+    {
+     "day": 37,
+     "activity": "cycling",
+     "minutes": 179
+    }
+   ]
+  },
+  {
+   "id": "s_en_stress_stomach",
+   "name": "Ravi",
+   "lang": "en",
+   "about": "Stomach ache on stressful work days (voice-to-text run-ons).",
+   "style": [
+    "voice"
+   ],
+   "expect": [
+    {
+     "complaint": [
+      "stomach",
+      "tummy",
+      "belly",
+      "digest",
+      "cramp",
+      "nause",
+      "sick"
+     ],
+     "thing": [
+      "stress",
+      "work",
+      "deadline",
+      "presentation",
+      "boss",
+      "busy"
+     ],
+     "lag": 0,
+     "label": "stomach ~ stressful days"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "belly_where": "upper_belly",
+    "belly_feel": "cramping",
+    "belly_meals": "no_meal_link",
+    "context": "stressed",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [
+     6,
+     7,
+     12,
+     13,
+     15,
+     17,
+     22,
+     31,
+     33,
+     40,
+     41
+    ],
+    "symptom": [
+     6,
+     12,
+     13,
+     15,
+     17,
+     19,
+     22,
+     33,
+     40,
+     41
+    ]
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "20:45",
+     "text": "pasta for tea"
+    },
+    {
+     "day": 2,
+     "time": "20:45",
+     "text": "good day"
+    },
+    {
+     "day": 6,
+     "time": "22:00",
+     "text": "stomach cramps again um boss on my back all day"
+    },
+    {
+     "day": 7,
+     "time": "21:00",
+     "text": "crazy deadline so stressed um busy at work"
+    },
+    {
+     "day": 8,
+     "time": "22:45",
+     "text": "pasta for tea"
+    },
+    {
+     "day": 9,
+     "time": "22:15",
+     "text": "called my sister"
+    },
+    {
+     "day": 12,
+     "time": "21:30",
+     "text": "stomach cramps again so crazy deadline so stressed and then rainy day"
+    },
+    {
+     "day": 13,
+     "time": "20:00",
+     "text": "felt sick in my stomach um boss on my back all day and pasta for tea and early night"
+    },
+    {
+     "day": 14,
+     "time": "20:45",
+     "text": "netflix night"
+    },
+    {
+     "day": 15,
+     "time": "21:00",
+     "text": "felt sick in my stomach so stressful day back to back fires at work and then did the food shop and worked from home"
+    },
+    {
+     "day": 17,
+     "time": "22:15",
+     "text": "stomach ache all afternoon um massive presentation at work today and did the food shop"
+    },
+    {
+     "day": 18,
+     "time": "21:00",
+     "text": "did the food shop"
+    },
+    {
+     "day": 19,
+     "time": "20:15",
+     "text": "Tummy in knots, early night."
+    },
+    {
+     "day": 20,
+     "time": "20:45",
+     "text": "good day, walked the dog. Kids football"
+    },
+    {
+     "day": 21,
+     "time": "21:45",
+     "text": "nothing much"
+    },
+    {
+     "day": 22,
+     "time": "20:15",
+     "text": "stomach ache all afternoon and then crazy deadline so stressed"
+    },
+    {
+     "day": 24,
+     "time": "19:45",
+     "text": "netflix night"
+    },
+    {
+     "day": 27,
+     "time": "20:30",
+     "text": "nothing much"
+    },
+    {
+     "day": 30,
+     "time": "21:45",
+     "text": "walked the dog"
+    },
+    {
+     "day": 31,
+     "time": "19:45",
+     "text": "good day and crazy deadline so stressed so rainy day"
+    },
+    {
+     "day": 33,
+     "time": "19:30",
+     "text": "tummy in knots and stressful day back to back fires at work so worked from home and netflix night"
+    },
+    {
+     "day": 34,
+     "time": "22:30",
+     "text": "called my sister"
+    },
+    {
+     "day": 37,
+     "time": "20:30",
+     "text": "chilled day and then called my sister"
+    },
+    {
+     "day": 38,
+     "time": "21:30",
+     "text": "did the food shop and worked from home"
+    },
+    {
+     "day": 39,
+     "time": "22:15",
+     "text": "Did the food shop. Worked from home."
+    },
+    {
+     "day": 40,
+     "time": "21:45",
+     "text": "stomach ache all afternoon. Boss on my back all day, netflix night. Did the food shop"
+    },
+    {
+     "day": 41,
+     "time": "19:45",
+     "text": "tummy in knots um stressful day back to back fires at work um early night"
+    }
+   ]
+  },
+  {
+   "id": "t_nl_control_voice",
+   "name": "Daphne",
+   "lang": "nl",
+   "about": "Controle: losse klachten en dingen, onafhankelijk geplaatst (spraak-naar-tekst). Geen verbanden verwacht.",
+   "style": [
+    "typos",
+    "voice"
+   ],
+   "expect": [],
+   "acceptable": [],
+   "answers": {
+    "context": "screen",
+    "started": "today",
+    "lasts": "few_hours"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [],
+    "symptom": []
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "22:00",
+     "text": "buikpijn"
+    },
+    {
+     "day": 2,
+     "time": "22:45",
+     "text": "sportschool"
+    },
+    {
+     "day": 6,
+     "time": "19:45",
+     "text": "druk op werk"
+    },
+    {
+     "day": 7,
+     "time": "22:15",
+     "text": "Pizza."
+    },
+    {
+     "day": 8,
+     "time": "20:30",
+     "text": "rugpijn"
+    },
+    {
+     "day": 9,
+     "time": "19:15",
+     "text": "lange wandeling"
+    },
+    {
+     "day": 12,
+     "time": "19:15",
+     "text": "koffie"
+    },
+    {
+     "day": 13,
+     "time": "19:00",
+     "text": "wijntje"
+    },
+    {
+     "day": 14,
+     "time": "22:15",
+     "text": "wijntje en dan lange wandeling uhm rugpijn uhm laat naar bed"
+    },
+    {
+     "day": 15,
+     "time": "22:15",
+     "text": "Lange wandeling."
+    },
+    {
+     "day": 17,
+     "time": "21:30",
+     "text": "druk op werk"
+    },
+    {
+     "day": 18,
+     "time": "21:45",
+     "text": "gefietst"
+    },
+    {
+     "day": 19,
+     "time": "22:15",
+     "text": "Hoofdpijn. Sportschool."
+    },
+    {
+     "day": 20,
+     "time": "21:45",
+     "text": "lange wandeling"
+    },
+    {
+     "day": 21,
+     "time": "19:30",
+     "text": "gefietst"
+    },
+    {
+     "day": 22,
+     "time": "20:15",
+     "text": "Laat naar bed. Koffie. Keelpijn. Pizza"
+    },
+    {
+     "day": 24,
+     "time": "21:15",
+     "text": "pizza"
+    },
+    {
+     "day": 27,
+     "time": "21:00",
+     "text": "wijntje"
+    },
+    {
+     "day": 30,
+     "time": "22:45",
+     "text": "druk op werk"
+    },
+    {
+     "day": 31,
+     "time": "22:00",
+     "text": "gefietst"
+    },
+    {
+     "day": 33,
+     "time": "22:30",
+     "text": "Moe."
+    },
+    {
+     "day": 34,
+     "time": "20:15",
+     "text": "hoofdpijn"
+    },
+    {
+     "day": 37,
+     "time": "20:00",
+     "text": "pizza"
+    },
+    {
+     "day": 38,
+     "time": "21:30",
+     "text": "moe"
+    },
+    {
+     "day": 39,
+     "time": "21:30",
+     "text": "sportschool en dan rugpijn en buikpijn jeukende ogen"
+    },
+    {
+     "day": 40,
+     "time": "19:00",
+     "text": "moe en sportschool laat naar bed"
+    },
+    {
+     "day": 41,
+     "time": "20:00",
+     "text": "hoofdpijn"
+    }
+   ],
+   "control": true
+  },
+  {
+   "id": "u_nl_drive_neck",
+   "name": "Willem",
+   "lang": "nl",
+   "about": "Nekpijn op dagen met lange autoritten; veel gemiste dagen.",
+   "style": [
+    "typos"
+   ],
+   "expect": [
+    {
+     "complaint": [
+      "nek",
+      "neck"
+     ],
+     "thing": [
+      "auto",
+      "rijden",
+      "car",
+      "driv",
+      "rit",
+      "weg",
+      "file"
+     ],
+     "lag": 0,
+     "label": "nekpijn ~ lange autoritten"
+    }
+   ],
+   "acceptable": [],
+   "answers": {
+    "context": "travelling",
+    "started": "today",
+    "lasts": "most_of_day"
+   },
+   "kinds": {
+    "cause": "byItself",
+    "alarmNow": "alarmNo"
+   },
+   "truth": {
+    "exposed": [
+     2,
+     3,
+     14,
+     30,
+     32,
+     33,
+     34,
+     40,
+     41
+    ],
+    "symptom": [
+     2,
+     3,
+     12,
+     30,
+     31,
+     32,
+     33,
+     40
+    ]
+   },
+   "entries": [
+    {
+     "day": 0,
+     "time": "22:00",
+     "text": "avnodje netflix."
+    },
+    {
+     "day": 1,
+     "time": "21:15",
+     "text": "Oma gebeld."
+    },
+    {
+     "day": 2,
+     "time": "21:00",
+     "text": "Stijve nek vanavond, 3 uur in de auto naar oma. Druk op werk."
+    },
+    {
+     "day": 3,
+     "time": "22:00",
+     "text": "Nek en schouders zeer. Lange rit naar Groningen. Thuigsewerkt."
+    },
+    {
+     "day": 4,
+     "time": "21:15",
+     "text": "Met de hond geawndeld."
+    },
+    {
+     "day": 5,
+     "time": "22:00",
+     "text": "Regenachtige dag."
+    },
+    {
+     "day": 8,
+     "time": "19:45",
+     "text": "Niks bijzonders."
+    },
+    {
+     "day": 10,
+     "time": "21:30",
+     "text": "Druk op werk"
+    },
+    {
+     "day": 12,
+     "time": "19:15",
+     "text": "nekpijn. Druk op werk."
+    },
+    {
+     "day": 13,
+     "time": "21:30",
+     "text": "Niks bijzonders."
+    },
+    {
+     "day": 14,
+     "time": "21:15",
+     "text": "3 uur in de auto naar oma. Druk op werk."
+    },
+    {
+     "day": 15,
+     "time": "21:00",
+     "text": "Pasta gegeten"
+    },
+    {
+     "day": 16,
+     "time": "19:15",
+     "text": "Boodschapepn gedaan"
+    },
+    {
+     "day": 26,
+     "time": "21:00",
+     "text": "Fietsen naar werk"
+    },
+    {
+     "day": 27,
+     "time": "21:30",
+     "text": "Boodschappen gedaan."
+    },
+    {
+     "day": 30,
+     "time": "20:45",
+     "text": "Nek en schouders zeer. Lange rit naar Groningen, thuisgewerkt"
+    },
+    {
+     "day": 31,
+     "time": "20:00",
+     "text": "Pijn in mn nek, fietesn naar werk"
+    },
+    {
+     "day": 32,
+     "time": "21:45",
+     "text": "Nekpijn. Avondje netflix. 3 uur in de auto naar oma."
+    },
+    {
+     "day": 33,
+     "time": "20:15",
+     "text": "hele dag op de weg voor werk. Fietesn naar werk. Nek en schouders zeer."
+    },
+    {
+     "day": 34,
+     "time": "21:45",
+     "text": "3 uur in de auto naar oma, thuisgewerkt."
+    },
+    {
+     "day": 35,
+     "time": "19:30",
+     "text": "Avondje netflix"
+    },
+    {
+     "day": 40,
+     "time": "19:45",
+     "text": "pijn in mn nek. lange rit naar Groningen, regencahtige dag."
+    },
+    {
+     "day": 41,
+     "time": "20:45",
+     "text": "File, 2,5 uur rijden."
+    }
+   ]
+  }
+ ]
+}

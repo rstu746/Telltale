@@ -1,0 +1,869 @@
+[
+ {
+  "text": "knee's been playing up again. swollen this morning, stiff going down the stairs and it clicks when I squat. worse after sitting at my desk all day",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   }
+  ],
+  "why": "one knee problem, several symptoms = one"
+ },
+ {
+  "text": "Sciatica is back with a vengeance. Starts in my lower back and shoots right down the back of my left leg to my foot. Can barely sit through a meeting.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "sciatica radiating from back to leg/foot = one at source"
+ },
+ {
+  "text": "Dear diary, my hips are aching terribly in this damp weather and I have not slept a wink, up four times in the night. The grandchildren visit on Sunday so I do hope it eases.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "hip"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "hip ache + poor sleep = two categories"
+ },
+ {
+  "text": "how do i export my entries to a pdf for my GP appointment? cant find the button anywhere",
+  "lang": "en",
+  "complaints": [],
+  "why": "question about the app = no complaint"
+ },
+ {
+  "text": "ngl today was rough. stomach been churning since lunch and i have a maths exam tmrw and im lowkey freaking out lol",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "stomach upset + exam anxiety = two"
+ },
+ {
+  "text": "ok so long day at the warehouse, 12 hr shift again. my lower back is killing me from lifting, my feet are throbbing and on top of that i think im coming down with something, throat is scratchy and my nose wont stop running. had like 4 monsters to get thru it",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "pain",
+    "part": "foot"
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "back and feet separate aches; throat+nose = one cold; energy drinks not a complaint"
+ },
+ {
+  "text": "Started the metformin last week and ever since my stomach has been all over the place, loose stools and cramps after every meal.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "medication",
+    "part": null
+   }
+  ],
+  "why": "gut symptoms attributed to new medicine = one side effect"
+ },
+ {
+  "text": "Tennis elbow flaring after three sets on Saturday, can't even lift the kettle. Also got a cracking headache this afternoon, probably dehydrated.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "elbow"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "tennis elbow from sport = injury elbow; headache separate"
+ },
+ {
+  "text": "Good day for once! Slept 8 hours, no back pain, went for a 5k jog and felt great. Salad for lunch.",
+  "lang": "en",
+  "complaints": [],
+  "why": "slept well, negated pain, exercise, food = nothing"
+ },
+ {
+  "text": "both my wrist and my neck ache from the new laptop setup at work. desk is too high i reckon",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "wrist"
+   },
+   {
+    "domain": "pain",
+    "part": "neck"
+   }
+  ],
+  "why": "two separate body parts = two"
+ },
+ {
+  "text": "Migraine started at 3pm with the zigzag lights, threw up twice, and now I'm just wiped out on the sofa.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "migraine + vomiting + exhaustion = three categories"
+ },
+ {
+  "text": "Rolled my ankle stepping off the kerb on the way to the bus. It's gone purple and puffy, can't put weight on it, and it throbs when I lie down.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "ankle"
+   }
+  ],
+  "why": "one ankle injury described in several clauses"
+ },
+ {
+  "text": "Heart was racing out of nowhere while I was watching telly, pounding for a good ten minutes. Got myself into a right state worrying about it. The cold from last week has finally cleared up at least.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "heart",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "palpitations + worry = two; cold is over"
+ },
+ {
+  "text": "Absolute chaos week. Both kids have had the flu and now I've got it too, fever and a hacking cough. Haven't had a proper night's sleep in days, my back is sore from carrying the little one around, and honestly I'm just so stressed with work deadlines on top.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "flu, poor sleep, back pain, stress = four"
+ },
+ {
+  "text": "shin splints again 🙄 left leg, inside of the shin, sore to touch and worse on the downhill bits of my run. took 2 ibuprofen",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "shin"
+   }
+  ],
+  "why": "shin splints = one injury shin; leg is just location; ibuprofen taken not a complaint"
+ },
+ {
+  "text": "shin's sore and my achilles is really tight, both since I upped my mileage for the half marathon. first steps out of bed were awful",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "shin"
+   },
+   {
+    "domain": "injury",
+    "part": "achilles"
+   }
+  ],
+  "why": "two separate parts from running overuse = two injuries"
+ },
+ {
+  "text": "Got this itchy red rash on my arms since starting the new antibiotics, and still feeling rough with the chest infection they're meant to treat.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "medication",
+    "part": null
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "rash attributed to antibiotics = side effect; chest infection separate"
+ },
+ {
+  "text": "No headache today and the knee is fine now. Just had a coffee and walked the dog.",
+  "lang": "en",
+  "complaints": [],
+  "why": "negated/resolved + coffee + walk = nothing"
+ },
+ {
+  "text": "My arthritis in both hands is bad this morning, couldn't open the pill bottle. Blood pressure was 165 over 95 on the home machine. And I've been constipated for three days.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "hand"
+   },
+   {
+    "domain": "heart",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "hand arthritis, high BP reading, constipation = three"
+ },
+ {
+  "text": "Frozen shoulder update: still can't lift my arm above my head, it aches deep inside the joint and is worst in the evenings. Physio says another few months.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   }
+  ],
+  "why": "frozen shoulder = one; arm is just movement"
+ },
+ {
+  "text": "dude i'm so burnt out from this semester and my jaw hurts from clenching it all night",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "jaw"
+   }
+  ],
+  "why": "burnout + jaw pain = two"
+ },
+ {
+  "text": "Hay fever's horrendous, sneezing nonstop and my eyes are streaming. Also my eczema's flared up on the backs of my knees.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "skin",
+    "part": null
+   }
+  ],
+  "why": "hay fever (eyes part of it) + eczema; knees are location, not knee pain"
+ },
+ {
+  "text": "Night shift number 4. Can't sleep during the day no matter what, I'm running on fumes. Heartburn every night after the canteen food and my calves ache from being on my feet.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "calf"
+   }
+  ],
+  "why": "sleep, heartburn, calf ache = three"
+ },
+ {
+  "text": "my bak is realy bad tdoay cant bend over to put socks on, its like a stabbing pain in the lowr part and it goes stiff if i sit to long",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "one back problem with typos, several clauses"
+ },
+ {
+  "text": "Toothache on the lower left is spreading into my jaw and up to my ear, and now it's given me a headache too. Dentist can't see me till Thursday.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "tooth"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "tooth pain radiating to jaw/ear = one at source; headache separate"
+ },
+ {
+  "text": "Panic attack on the tube this morning, chest went tight and I felt dizzy and light-headed. Shaky all day after.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "heart",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "panic, chest tightness, dizziness = three categories"
+ },
+ {
+  "text": "BP check at the pharmacy, 122/78, they said that's perfect. Took my statin as usual.",
+  "lang": "en",
+  "complaints": [],
+  "why": "normal reading + medicine taken = nothing"
+ },
+ {
+  "text": "honestly cant cope rn, havent slept properly all week cause of deadlines, got a massive spot breakout on my chin, and i pulled something in my shoulder at the gym on monday which still hurts",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "injury",
+    "part": "shoulder"
+   }
+  ],
+  "why": "stress, sleep, acne, still-present gym strain = four"
+ },
+ {
+  "text": "Gardening all weekend. Knees are sore from kneeling and my lower back aches. Lovely weather though, and no hay fever this year for once.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "knees and back separate; hay fever negated"
+ },
+ {
+  "text": "Third day of this stinking cold. Nose is blocked solid, I sound like a foghorn, the cough keeps me hacking through meetings and my throat feels like sandpaper. Lemsip on repeat.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "one cold with many symptoms = one"
+ },
+ {
+  "text": "Goeie dag vandaag, goe geslapen en ni moe. Nen dikke wandeling gedaan met den hond.",
+  "lang": "nl",
+  "complaints": [],
+  "why": "Flemish: slept well, not tired, walk = nothing"
+ },
+ {
+  "text": "Mn knie is weer opgezwollen en stijf, vooral bij trappen lopen. Kan em ook ni helemaal strekken.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   }
+  ],
+  "why": "one knee problem, several symptoms"
+ },
+ {
+  "text": "Mijn hernia speelt weer op. De pijn zit onderin mijn rug en trekt helemaal door tot in mijn kuit, met tintelingen in mijn voet.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "hernia radiating to calf/foot = one at back"
+ },
+ {
+  "text": "Sinds ik die nieuwe bloeddrukpillen neem heb ik zo'n droge kriebelhoest, vooral 's avonds. Huisarts zei dat dat ervan kan komen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "medication",
+    "part": null
+   }
+  ],
+  "why": "cough attributed to new pills = side effect, one"
+ },
+ {
+  "text": "Gisteren bij het voetballen mn enkel verzwikt. Is nu blauw en dik en k kan er amper op staan.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "ankle"
+   }
+  ],
+  "why": "one sprained ankle, several clauses"
+ },
+ {
+  "text": "Ik voel me al weken zo down. Heb nergens zin in, zit de hele dag te piekeren en het werk wordt me allemaal te veel.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "low mood + worry + overwhelm = one mental"
+ },
+ {
+  "text": "Tennisarm van het padellen, buitenkant van mn elleboog doet zeer bij elke handdruk en bij het optillen van een kop koffie.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "elbow"
+   }
+  ],
+  "why": "tennis elbow from padel = injury elbow, not arm"
+ },
+ {
+  "text": "Ik ben echt kapot. Al drie nachten om 4u wakker en dan ni meer in slaap geraken, overdag loop ik rond als nen zombie.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "Flemish: waking early + daytime exhaustion = one sleep"
+ },
+ {
+  "text": "Hoofdpijn sinds vanochtend en ik ben misselijk. Te weinig gedronken denk ik.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "headache + nausea = two"
+ },
+ {
+  "text": "mn rug en mn schouder doen allebei pijn na het verhuizen",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   }
+  ],
+  "why": "two separate parts = two"
+ },
+ {
+  "text": "Ik ben 78 en mijn heup doet al dagen zeer, vooral bij het opstaan uit de stoel. En ik slaap slecht, lig uren wakker.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "hip"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "hip pain + poor sleep"
+ },
+ {
+  "text": "zo moe vandaag want tot 3u gegamed lol en nu ook nog buikpijn",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "tired + stomach ache"
+ },
+ {
+  "text": "Ik zit vol met de griep, koorts en ne zere keel. En m'n rug doet ook zeer van in de zetel te liggen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "Flemish: flu (fever, throat = one) + back pain"
+ },
+ {
+  "text": "Na de 10 km mijn scheenbeen gevoelig en mijn hamstring trekt. Volgende week maar rustiger aan.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "shin"
+   },
+   {
+    "domain": "injury",
+    "part": "hamstring"
+   }
+  ],
+  "why": "two separate parts from running = two injuries"
+ },
+ {
+  "text": "Zonnebrand op mn schouders van gisteren op het strand, en ik heb last van brandend maagzuur.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "sunburn (shoulders = location, not pain) + heartburn"
+ },
+ {
+  "text": "Bloeddruk gemeten: 170/100. Dat is hoog voor mij. Ben ook een beetje duizelig.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "heart",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "high BP reading + dizziness"
+ },
+ {
+  "text": "Twee koffie gehad en een rondje gefietst. Verder alleen wat last van mn nek, die is stijf aan de linkerkant, en ik voel me gestrest door de verbouwing.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "neck"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "coffee and cycling not complaints; stiff neck + stress"
+ },
+ {
+  "text": "Van die antidepressiva krijg ik een heel droge mond en zweet ik 's nachts als een gek. Mn stemming is nog steeds niet veel beter.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "medication",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "dry mouth/sweating from pills = side effect; low mood separate"
+ },
+ {
+  "text": "Mn vinger tussen de autodeur geklemd, is dik en blauw. En ik heb er de hele dag hoofdpijn bij gehad.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "finger"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "trapped finger = injury; headache separate"
+ },
+ {
+  "text": "Mijn jicht is terug, de grote teen van mijn rechtervoet staat in vuur en vlam. Ik heb ook al een week verstopping.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "foot"
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "gout in toe = pain foot; verstopping = constipation"
+ },
+ {
+  "text": "Mijn nek trekt door naar mijn schouderblad en mijn arm. En sinds gisteren ook een verkoudheid.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "neck"
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "neck radiating to shoulder/arm = one; cold separate"
+ },
+ {
+  "text": "Astma weer opgespeeld door de kou, ben benauwd en moet vaker mijn puffer gebruiken. Maakt me ook wel ongerust eerlijk gezegd.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "asthma + worry; using inhaler not a complaint"
+ },
+ {
+  "text": "Amai, wat een week. De kleine heeft mij ziek gemaakt, ik zit vol snot en hoest me suf. Daarbij ben ik doodop omdat hij elke nacht wakker wordt, en mijn rug is kapot van hem te dragen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "Flemish: cold, exhaustion, back pain = three"
+ },
+ {
+  "text": "hoofdpijn, buikpijn en mn knie doet zeer na het vallen met de fiets",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "injury",
+    "part": "knee"
+   }
+  ],
+  "why": "headache, stomach, knee from fall = three"
+ },
+ {
+  "text": "Mijn eczeem op mijn handen jeukt verschrikkelijk, ik krab mezelf open in mijn slaap en word daar wakker van. Stress van de examens maakt het erger.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "eczema (hands = location), waking, stress = three"
+ },
+ {
+  "text": "Mijn knieën en mijn schouders zijn stijf van de artrose, het is echt erg met dit natte weer. Ook mijn bloeddruk was weer te hoog vanmorgen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   },
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   },
+   {
+    "domain": "heart",
+    "part": null
+   }
+  ],
+  "why": "arthritis in two separate parts + high BP = three"
+ },
+ {
+  "text": "Nachtdienst gehad, overdag nauwelijks geslapen. Mn maag is van slag van het onregelmatig eten en ik heb hartkloppingen van de energiedrank denk ik.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "heart",
+    "part": null
+   }
+  ],
+  "why": "sleep, stomach, palpitations (energy drink is not a medicine)"
+ },
+ {
+  "text": "Sinds ik voor de marathon train: hielspoor links doet zeer bij de eerste stappen 's ochtends, mijn rechterkuit verrekt bij de intervaltraining en mijn heup doet pijn van het lopen, trekt door tot in mijn bil.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "heel"
+   },
+   {
+    "domain": "injury",
+    "part": "calf"
+   },
+   {
+    "domain": "injury",
+    "part": "hip"
+   }
+  ],
+  "why": "three separate running injuries; hip radiating to buttock = one"
+ },
+ {
+  "text": "k heb echt geen goesting meer, zo gestrest voor de examens, nu weer migraine en mn vel staat vol puistjes",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "skin",
+    "part": null
+   }
+  ],
+  "why": "Flemish teen: stress, migraine, acne = three"
+ },
+ {
+  "text": "Slechte dag. Ik ben verkouden met een loopneus, heb diarree sinds gisteravond, slaap al dagen slecht en mijn kies doet zeer. Wel paracetamol genomen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "tooth"
+   }
+  ],
+  "why": "cold, diarrhoea, sleep, toothache = four; paracetamol not a complaint"
+ }
+]

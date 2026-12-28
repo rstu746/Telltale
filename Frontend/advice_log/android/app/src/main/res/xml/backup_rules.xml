@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 backup rules. The on-device AI models are large and can be
+     downloaded again, so they are left out of the user's Google backup
+     (which also has a 25 MB per-app limit). The journal is still backed up.
+     path_provider's documents directory is app_flutter/ in the "root"
+     domain. Keep in sync with OnDeviceModels. -->
+<full-backup-content>
+    <exclude domain="root" path="app_flutter/gemma-4-E2B-it.litertlm" />
+    <exclude domain="root" path="app_flutter/Qwen2.5-1.5B-Instruct_multi-prefill-seq_q8_ekv4096.litertlm" />
+    <!-- Imported Health Connect data; it can be imported again. -->
+    <exclude domain="file" path="device-data/" />
+    <!-- flutter_secure_storage's values (the journal's encryption key) are
+         sealed with a Keystore key that never leaves this phone, so a
+         restored copy can't be read on another one. Its README asks for it
+         to be left out. Telltale's own encrypted backup is the way to move
+         the journal. -->
+    <exclude domain="sharedpref" path="FlutterSecureStorage.xml" />
+</full-backup-content>

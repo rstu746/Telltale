@@ -1,0 +1,39 @@
+name: Checks
+
+# Runs on every change, also from forks. It uses no secrets and can only
+# read, so never add signing keys here or use pull_request_target.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: Frontend/advice_log
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          # Keep in sync with Frontend/advice_log/.fvmrc.
+          flutter-version: 3.44.9
+          channel: stable
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - run: flutter analyze
+      - run: flutter test
+      - name: Known vulnerabilities in packages
+        run: python3 -I tool/security/check_deps.py

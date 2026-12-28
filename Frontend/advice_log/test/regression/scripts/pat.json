@@ -1,0 +1,39 @@
+{
+ "persona": "Pat",
+ "lang": "en",
+ "tone": "neutral",
+ "conditions": ["Osteoarthritis", "Type 2 diabetes", "High blood pressure"],
+ "entries": [
+  {"daysAgo": 6, "messages": [
+    "Good morning. Both knees very stiff this morning, it took me a good twenty minutes to get going. Took two paracetamol with my breakfast. The cold weather doesn't help.",
+    "About a 5 out of 10 I would say. It eases once I'm moving about but the stairs are hard going."
+   ], "nextDay": "same"},
+  {"daysAgo": 5, "messages": [
+    "Blood sugar was 8.9 this morning before breakfast. Is that too high?",
+    "I had a slice of my sister's birthday cake last night so I suppose that could be it. I take metformin twice a day."
+   ], "nextDay": null},
+  {"daysAgo": 5, "messages": [
+    "hands are bad today couldnt open the jar of marmalade had to get the neighbour in fingers swollen at the knuckles especially the right hand",
+    "No not red or hot, just stiff and achy. Maybe a 6. Worse in the morning."
+   ], "nextDay": "better"},
+  {"daysAgo": 4, "messages": [
+    "the oul knee is giving me gyp again, the left one this tme",
+    "Gyp means pain! Its the left knee, worse going down the stairs. Same as Monday really but only the one side."
+   ], "nextDay": "worse"},
+  {"daysAgo": 3, "messages": [
+    "Left knee is worse today and a bit swollen. Can I take ibuprofen with my blood pressure tablets? The paracetamol isn't doing much.",
+    "I'm on ramipril 5mg. I'd rather not ring the surgery for something small if I don't have to."
+   ], "nextDay": "same"},
+  {"daysAgo": 2, "messages": [
+    "Had a nice day actually. Walked down to the village with Maureen for coffee, about half an hour each way, and the knees held up. Sugar was 7.1 this morning."
+   ], "nextDay": null},
+  {"daysAgo": 1, "messages": [
+    "Funny tingling in the soles of both feet last night in bed, like pins and needles. Not painful. Probably nothing but I thought I'd note it.",
+    "It started maybe a week or two ago, on and off, mostly at night. I'm diabetic, should I mention it to the nurse?"
+   ], "nextDay": "same"},
+  {"daysAgo": 0, "messages": [
+    "I have the GP on Thursday. Can you tell me how many days this week I needed paracetamol, and what I should bring up with her?",
+    "Thank you. Please put the tingling in my feet and the swelling in the left knee on the list, and the question about ibuprofen."
+   ], "nextDay": null}
+ ]
+}

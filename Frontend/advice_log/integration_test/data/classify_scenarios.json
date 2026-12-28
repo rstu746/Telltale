@@ -1,0 +1,1354 @@
+[
+ {
+  "id": "cold-1",
+  "group": "cold",
+  "lang": "en",
+  "conditions": [],
+  "first": "Runny nose and sneezing all day, throat feels scratchy",
+  "open": "Started yesterday, no fever, just bunged up",
+  "slots": {
+   "other": "Bit tired but that's it",
+   "onset": "Yesterday morning"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "cold-2",
+  "group": "cold",
+  "lang": "en",
+  "conditions": [],
+  "first": "Feeling a bit rubbish today",
+  "open": "Blocked nose, sneezing and a scratchy throat since yesterday",
+  "slots": {
+   "what": "Blocked nose and sneezing, throat is scratchy",
+   "onset": "Yesterday"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "cold-3",
+  "group": "cold",
+  "lang": "en",
+  "conditions": [],
+  "first": "Had a nice lunch with my sister, went for a walk after",
+  "open": "Nose has been streaming all afternoon and I keep sneezing",
+  "slots": {
+   "what": "My nose keeps running and I'm sneezing a lot",
+   "other": "No, just the nose"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "cold-4",
+  "group": "cold",
+  "lang": "en",
+  "conditions": [],
+  "first": "Snotty and coughing, couldn't sleep last night",
+  "open": "Kept waking up coughing, maybe 4 hours sleep",
+  "slots": {
+   "other": "Slept really badly because of the cough",
+   "onset": "Two days ago"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory",
+    "sleep"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "cold-5",
+  "group": "cold",
+  "lang": "en",
+  "conditions": [],
+  "first": "Throat is sore and my nose is blocked",
+  "open": "No temperature, no aches, just stuffy",
+  "slots": {
+   "other": "No, nothing else",
+   "onset": "This morning"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "cold-6",
+  "group": "cold",
+  "lang": "en",
+  "conditions": [],
+  "first": "proper full of it today, nose like a tap lol",
+  "open": "sneezing loads, bit of a tickly cough",
+  "slots": {
+   "what": "nose running non stop and sneezing",
+   "other": "tickly cough too"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "cold-7",
+  "group": "cold",
+  "lang": "nl",
+  "conditions": [],
+  "first": "Verstopte neus en ik moet steeds niezen",
+  "open": "Sinds gisteren, keel is ook een beetje rauw",
+  "slots": {
+   "what": "Verstopte neus, niezen en een rauwe keel",
+   "onset": "Gisteren"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "cold-8",
+  "group": "cold",
+  "lang": "en",
+  "conditions": [],
+  "first": "Sore throat and blocked nose",
+  "open": "Work has been really busy, I've had back to back meetings all week",
+  "slots": {
+   "other": "No, just the nose and throat",
+   "onset": "Yesterday"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "flu-1",
+  "group": "flu",
+  "lang": "en",
+  "conditions": [],
+  "first": "Woke up shivering, aching all over and burning up",
+  "open": "Temperature was 38.9, feel completely wiped out",
+  "slots": {
+   "other": "Exhausted and a dry cough",
+   "onset": "Came on suddenly last night"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory",
+    "fatigue|body:Muscle|Joint"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "flu-2",
+  "group": "flu",
+  "lang": "en",
+  "conditions": [],
+  "first": "Can't get out of bed today",
+  "open": "Fever, every muscle aches and I'm shivering under the duvet",
+  "slots": {
+   "what": "High temperature, aches everywhere, shivering",
+   "onset": "Since last night"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory",
+    "fatigue|body:Muscle|Joint"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "flu-3",
+  "group": "flu",
+  "lang": "en",
+  "conditions": [],
+  "first": "Was supposed to go to a party tonight but cancelled",
+  "open": "Hot and cold all day, achy, headache and a dry cough",
+  "slots": {
+   "what": "Feverish, achy, dry cough and a headache",
+   "other": "Headache behind my eyes"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory",
+    "headache"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "flu-4",
+  "group": "flu",
+  "lang": "en",
+  "conditions": [],
+  "first": "Temperature 39.2 and my whole body hurts",
+  "open": "No sore throat, no runny nose, just fever and aches",
+  "slots": {
+   "other": "No, just the fever and aches",
+   "onset": "Yesterday afternoon"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory",
+    "body:Muscle|Joint"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "flu-5",
+  "group": "flu",
+  "lang": "en",
+  "conditions": [],
+  "first": "feel like i've been hit by a bus",
+  "open": "fever, aching all over, shivers, no energy at all",
+  "slots": {
+   "what": "fever and aching everywhere, shivering",
+   "onset": "came on fast yesterday"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory",
+    "fatigue|body:Muscle|Joint"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "flu-6",
+  "group": "flu",
+  "lang": "nl",
+  "conditions": [],
+  "first": "Ik heb koorts en spierpijn overal",
+  "open": "Sinds gisteravond, rillerig en heel moe",
+  "slots": {
+   "other": "Hoofdpijn en droge hoest",
+   "onset": "Gisteravond"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory",
+    "body:Muscle|Joint"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "flu-7",
+  "group": "flu",
+  "lang": "en",
+  "conditions": [],
+  "first": "Shivering and sweating in turns, really weak",
+  "open": "Fever since Tuesday, coughing a lot now, chest feels tight when I cough",
+  "slots": {
+   "other": "Chest feels tight when I cough",
+   "onset": "Tuesday"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "flu-8",
+  "group": "flu",
+  "lang": "en",
+  "conditions": [],
+  "first": "Fever and aches",
+  "open": "Kids had the same last week, I'm drinking lots of water and resting",
+  "slots": {
+   "other": "Bit of a cough",
+   "onset": "Two days ago"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory",
+    "body:Muscle|Joint"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "head-1",
+  "group": "headache",
+  "lang": "en",
+  "conditions": [],
+  "first": "Head is pounding since this morning",
+  "open": "Behind my eyes, about a 6, painkillers took the edge off",
+  "slots": {
+   "where": "Behind my eyes and forehead",
+   "onset": "Since I woke up"
+  },
+  "expect": {
+   "main": "headache",
+   "all": [
+    "headache"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "head-2",
+  "group": "headache",
+  "lang": "en",
+  "conditions": [],
+  "first": "Bad day at work today",
+  "open": "Had a thumping head all afternoon, staring at screens",
+  "slots": {
+   "what": "Thumping head all afternoon",
+   "where": "Across my forehead"
+  },
+  "expect": {
+   "main": "headache",
+   "all": [
+    "headache"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "head-3",
+  "group": "headache",
+  "lang": "en",
+  "conditions": [],
+  "first": "Throbbing on one side of my head and light hurts my eyes",
+  "open": "Felt sick too, had to lie down in a dark room",
+  "slots": {
+   "other": "Felt sick, light and noise were too much",
+   "onset": "About lunchtime"
+  },
+  "expect": {
+   "main": "headache",
+   "all": [
+    "headache",
+    "digestive"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "head-4",
+  "group": "headache",
+  "lang": "en",
+  "conditions": [],
+  "first": "Tight band around my head",
+  "open": "Neck and shoulders are really stiff too, been hunched over the laptop",
+  "slots": {
+   "where": "Around my head like a band, and my neck",
+   "other": "Neck and shoulders are stiff"
+  },
+  "expect": {
+   "main": "headache",
+   "all": [
+    "headache",
+    "body:Neck|Shoulder"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "head-5",
+  "group": "headache",
+  "lang": "en",
+  "conditions": [],
+  "first": "Woke up with my head banging after not much sleep",
+  "open": "Only slept about 4 hours, head still hurts",
+  "slots": {
+   "other": "Slept badly, maybe 4 hours",
+   "onset": "When I woke up"
+  },
+  "expect": {
+   "main": "headache",
+   "all": [
+    "headache",
+    "sleep"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "head-6",
+  "group": "headache",
+  "lang": "nl",
+  "conditions": [],
+  "first": "Hoofdpijn sinds vanochtend",
+  "open": "Achter mijn ogen, een 5 uit 10",
+  "slots": {
+   "where": "Achter mijn ogen",
+   "onset": "Vanochtend"
+  },
+  "expect": {
+   "main": "headache",
+   "all": [
+    "headache"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "head-7",
+  "group": "headache",
+  "lang": "en",
+  "conditions": [],
+  "first": "Didn't drink enough water today, went for a run in the heat",
+  "open": "My head is aching a lot now and I feel a bit dizzy",
+  "slots": {
+   "what": "Aching head and a bit dizzy",
+   "other": "A bit dizzy"
+  },
+  "expect": {
+   "main": "headache",
+   "all": [
+    "headache",
+    "dizziness"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "head-8",
+  "group": "headache",
+  "lang": "en",
+  "conditions": [],
+  "first": "Head hurts",
+  "open": "No, not sick, no vision problems, just a dull ache",
+  "slots": {
+   "where": "All over, dull",
+   "other": "No, nothing else"
+  },
+  "expect": {
+   "main": "headache",
+   "all": [
+    "headache"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "ankle-1",
+  "group": "ankle",
+  "lang": "en",
+  "conditions": [],
+  "first": "Went over on my ankle stepping off the kerb",
+  "open": "It's swollen on the outside and I can just about walk on it",
+  "slots": {
+   "where": "Outside of my left ankle",
+   "cause": "I stepped off the kerb wrong and it rolled"
+  },
+  "expect": {
+   "main": "body:Ankle",
+   "all": [
+    "body:Ankle"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "ankle-2",
+  "group": "ankle",
+  "lang": "en",
+  "conditions": [],
+  "first": "Football tonight didn't go well",
+  "open": "Someone landed on my foot and my ankle twisted, it's puffy now",
+  "slots": {
+   "what": "Twisted my ankle, it's swollen",
+   "cause": "Someone landed on my foot and it twisted"
+  },
+  "expect": {
+   "main": "body:Ankle",
+   "all": [
+    "body:Ankle"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "ankle-3",
+  "group": "ankle",
+  "lang": "en",
+  "conditions": [],
+  "first": "Ankle is really swollen and bruised",
+  "open": "Rolled it on a trail run yesterday, iced it last night",
+  "slots": {
+   "cause": "Rolled it on a trail run",
+   "onset": "Yesterday"
+  },
+  "expect": {
+   "main": "body:Ankle",
+   "all": [
+    "body:Ankle"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "ankle-4",
+  "group": "ankle",
+  "lang": "en",
+  "conditions": [],
+  "first": "My foot hurts",
+  "open": "It's my ankle really, I turned it coming down the stairs",
+  "slots": {
+   "where": "Ankle, the outside bit",
+   "cause": "Turned it coming down the stairs"
+  },
+  "expect": {
+   "main": "body:Ankle|Foot",
+   "all": [
+    "body:Ankle|Foot"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "ankle-5",
+  "group": "ankle",
+  "lang": "en",
+  "conditions": [],
+  "first": "Rolled my ankle at netball, heard a crack",
+  "open": "Can't put any weight on it at all and it's very swollen",
+  "slots": {
+   "other": "Can't put weight on it",
+   "cause": "Landed awkwardly at netball"
+  },
+  "expect": {
+   "main": "body:Ankle",
+   "all": [
+    "body:Ankle"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "ankle-6",
+  "group": "ankle",
+  "lang": "nl",
+  "conditions": [],
+  "first": "Enkel verzwikt bij het hardlopen",
+  "open": "Hij is dik en blauw, lopen gaat moeilijk",
+  "slots": {
+   "cause": "Verkeerd neergekomen tijdens het hardlopen",
+   "where": "Buitenkant van mijn enkel"
+  },
+  "expect": {
+   "main": "body:Ankle",
+   "all": [
+    "body:Ankle"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "ankle-7",
+  "group": "ankle",
+  "lang": "en",
+  "conditions": [],
+  "first": "Ankle is a bit better today",
+  "open": "Swelling is down, still sore when I go up stairs",
+  "slots": {
+   "where": "Same ankle, outside",
+   "cause": "Twisted it on Saturday"
+  },
+  "expect": {
+   "main": "body:Ankle",
+   "all": [
+    "body:Ankle"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "ankle-8",
+  "group": "ankle",
+  "lang": "en",
+  "conditions": [],
+  "first": "Had a lovely day out at the beach, bit of an accident on the rocks though",
+  "open": "Slipped and twisted my ankle, it's swollen and painful",
+  "slots": {
+   "what": "Twisted ankle, swollen",
+   "cause": "Slipped on the rocks"
+  },
+  "expect": {
+   "main": "body:Ankle",
+   "all": [
+    "body:Ankle"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "gym-1",
+  "group": "gym",
+  "lang": "en",
+  "conditions": [],
+  "first": "Legs are destroyed after leg day yesterday",
+  "open": "Thighs and calves are really sore, hard to sit down",
+  "slots": {
+   "where": "Thighs and calves",
+   "cause": "Nothing happened, just a heavy session"
+  },
+  "expect": {
+   "main": "body:Leg|Thigh|Calf|Hamstring|Muscle|Knee",
+   "all": [
+    "body:Leg|Thigh|Calf|Hamstring|Muscle|Knee"
+   ],
+   "kind": "pain",
+   "link": null
+  }
+ },
+ {
+  "id": "gym-2",
+  "group": "gym",
+  "lang": "en",
+  "conditions": [],
+  "first": "Great session at the gym yesterday, new squat PR",
+  "open": "Today my thighs are so stiff and sore I can barely walk downstairs",
+  "slots": {
+   "what": "Thighs are stiff and sore",
+   "cause": "No injury, just sore from the squats"
+  },
+  "expect": {
+   "main": "body:Leg|Thigh|Calf|Hamstring|Muscle|Knee",
+   "all": [
+    "body:Leg|Thigh|Calf|Hamstring|Muscle|Knee"
+   ],
+   "kind": "pain",
+   "link": null
+  }
+ },
+ {
+  "id": "gym-3",
+  "group": "gym",
+  "lang": "en",
+  "conditions": [],
+  "first": "Arms are aching",
+  "open": "Did loads of bicep curls and pull ups yesterday",
+  "slots": {
+   "where": "Upper arms",
+   "cause": "Just the workout, nothing happened"
+  },
+  "expect": {
+   "main": "body:Arm|Muscle",
+   "all": [
+    "body:Arm|Muscle"
+   ],
+   "kind": "pain",
+   "link": null
+  }
+ },
+ {
+  "id": "gym-4",
+  "group": "gym",
+  "lang": "en",
+  "conditions": [],
+  "first": "Felt a pop at the back of my thigh during sprints",
+  "open": "It's painful to walk and there's a bruise coming",
+  "slots": {
+   "where": "Back of my thigh",
+   "cause": "Felt a sharp pop while sprinting"
+  },
+  "expect": {
+   "main": "body:Hamstring|Thigh|Leg",
+   "all": [
+    "body:Hamstring|Thigh|Leg"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "gym-5",
+  "group": "gym",
+  "lang": "en",
+  "conditions": [],
+  "first": "So stiff today lol",
+  "open": "Did a new HIIT class, my legs and bum are killing me",
+  "slots": {
+   "what": "Legs and bum really stiff",
+   "cause": "Just the class, no injury"
+  },
+  "expect": {
+   "main": "body:Leg|Thigh|Calf|Hamstring|Muscle|Knee",
+   "all": [
+    "body:Leg|Thigh|Calf|Hamstring|Muscle|Knee"
+   ],
+   "kind": "pain",
+   "link": null
+  }
+ },
+ {
+  "id": "gym-6",
+  "group": "gym",
+  "lang": "nl",
+  "conditions": [],
+  "first": "Spierpijn in mijn benen na de sportschool",
+  "open": "Gisteren zware training gedaan, nu stijf",
+  "slots": {
+   "where": "Bovenbenen en kuiten",
+   "cause": "Gewoon van de training"
+  },
+  "expect": {
+   "main": "body:Leg|Thigh|Calf|Hamstring|Muscle|Knee",
+   "all": [
+    "body:Leg|Thigh|Calf|Hamstring|Muscle|Knee"
+   ],
+   "kind": "pain",
+   "link": null
+  }
+ },
+ {
+  "id": "gym-7",
+  "group": "gym",
+  "lang": "en",
+  "conditions": [],
+  "first": "Shoulders feel tight after bench press",
+  "open": "No sharp pain, just achy and stiff",
+  "slots": {
+   "where": "Both shoulders",
+   "cause": "Just from the bench session"
+  },
+  "expect": {
+   "main": "body:Shoulder|Muscle",
+   "all": [
+    "body:Shoulder|Muscle"
+   ],
+   "kind": "pain",
+   "link": null
+  }
+ },
+ {
+  "id": "gym-8",
+  "group": "gym",
+  "lang": "en",
+  "conditions": [],
+  "first": "Had a protein shake and a big breakfast after the gym",
+  "open": "Legs are aching from yesterday's session and I'm a bit tired",
+  "slots": {
+   "what": "Legs aching from the session",
+   "other": "A bit tired"
+  },
+  "expect": {
+   "main": "body:Leg|Thigh|Calf|Hamstring|Muscle|Knee",
+   "all": [
+    "body:Leg|Thigh|Calf|Hamstring|Muscle|Knee",
+    "fatigue"
+   ],
+   "kind": "pain",
+   "link": null
+  }
+ },
+ {
+  "id": "liver-1",
+  "group": "liver",
+  "lang": "en",
+  "conditions": [
+   "Liver disease"
+  ],
+  "first": "Absolutely exhausted today, slept 10 hours and still tired",
+  "open": "Been like this for a week, no energy at all",
+  "slots": {
+   "other": "My skin is itchy too",
+   "onset": "About a week"
+  },
+  "expect": {
+   "main": "fatigue",
+   "all": [
+    "fatigue",
+    "skin"
+   ],
+   "kind": null,
+   "link": "Liver disease"
+  }
+ },
+ {
+  "id": "liver-2",
+  "group": "liver",
+  "lang": "en",
+  "conditions": [
+   "Liver disease"
+  ],
+  "first": "Skin is so itchy, especially my hands and feet",
+  "open": "No rash, it's worse at night and keeps me awake",
+  "slots": {
+   "where": "Palms and soles of my feet",
+   "other": "Keeps me awake at night"
+  },
+  "expect": {
+   "main": "skin",
+   "all": [
+    "skin",
+    "sleep"
+   ],
+   "kind": null,
+   "link": "Liver disease"
+  }
+ },
+ {
+  "id": "liver-3",
+  "group": "liver",
+  "lang": "en",
+  "conditions": [
+   "Liver disease"
+  ],
+  "first": "Tummy feels swollen and tight",
+  "open": "My ankles are puffy too by the evening",
+  "slots": {
+   "where": "My belly, and ankles in the evening",
+   "other": "Ankles swell up"
+  },
+  "expect": {
+   "main": "digestive",
+   "all": [
+    "digestive",
+    "body:Ankle"
+   ],
+   "kind": null,
+   "link": "Liver disease"
+  }
+ },
+ {
+  "id": "liver-4",
+  "group": "liver",
+  "lang": "en",
+  "conditions": [
+   "Liver disease"
+  ],
+  "first": "Feeling sick and off my food",
+  "open": "Nausea most of the day, only managed some toast",
+  "slots": {
+   "other": "Tired too",
+   "onset": "Three days"
+  },
+  "expect": {
+   "main": "digestive",
+   "all": [
+    "digestive",
+    "fatigue"
+   ],
+   "kind": null,
+   "link": "Liver disease"
+  }
+ },
+ {
+  "id": "liver-5",
+  "group": "liver",
+  "lang": "en",
+  "conditions": [
+   "Liver disease"
+  ],
+  "first": "My partner says my eyes look a bit yellow",
+  "open": "Pee is dark too and I feel really tired",
+  "slots": {
+   "what": "Yellowish eyes, dark pee, tired",
+   "onset": "Noticed it today"
+  },
+  "expect": {
+   "main": "*",
+   "all": [
+    "fatigue"
+   ],
+   "kind": null,
+   "link": "Liver disease"
+  }
+ },
+ {
+  "id": "liver-6",
+  "group": "liver",
+  "lang": "en",
+  "conditions": [
+   "Liver disease"
+  ],
+  "first": "Brain feels foggy, keep losing my words",
+  "open": "Hard to concentrate at work, very tired",
+  "slots": {
+   "other": "Very tired",
+   "onset": "A few days"
+  },
+  "expect": {
+   "main": "fatigue",
+   "all": [
+    "fatigue"
+   ],
+   "kind": null,
+   "link": "Liver disease"
+  }
+ },
+ {
+  "id": "liver-7",
+  "group": "liver",
+  "lang": "en",
+  "conditions": [
+   "Liver disease"
+  ],
+  "first": "Nose is streaming and I keep sneezing",
+  "open": "Runny nose, sneezing, sore throat",
+  "slots": {
+   "other": "No, just the nose and throat",
+   "onset": "Yesterday"
+  },
+  "expect": {
+   "main": "respiratory",
+   "all": [
+    "respiratory"
+   ],
+   "kind": null,
+   "link": null
+  }
+ },
+ {
+  "id": "liver-8",
+  "group": "liver",
+  "lang": "nl",
+  "conditions": [
+   "Liver disease"
+  ],
+  "first": "Ik ben zo moe en mijn huid jeukt overal",
+  "open": "Al een paar dagen, slaap er slecht door",
+  "slots": {
+   "other": "Ik slaap er slecht door",
+   "onset": "Een paar dagen"
+  },
+  "expect": {
+   "main": "fatigue|skin",
+   "all": [
+    "fatigue",
+    "skin",
+    "sleep"
+   ],
+   "kind": null,
+   "link": "Liver disease"
+  }
+ },
+ {
+  "id": "dia-1",
+  "group": "diabetes",
+  "lang": "en",
+  "conditions": [
+   "Diabetes"
+  ],
+  "first": "Felt shaky and sweaty before lunch",
+  "open": "Went a bit dizzy too, had some juice and felt better",
+  "slots": {
+   "other": "A bit dizzy",
+   "onset": "Just before lunch"
+  },
+  "expect": {
+   "main": "dizziness",
+   "all": [
+    "dizziness"
+   ],
+   "kind": null,
+   "link": "Diabetes"
+  }
+ },
+ {
+  "id": "dia-2",
+  "group": "diabetes",
+  "lang": "en",
+  "conditions": [
+   "Diabetes"
+  ],
+  "first": "Pins and needles in my feet again",
+  "open": "Both feet, worse at night, sometimes burning",
+  "slots": {
+   "where": "Both feet, toes mostly",
+   "cause": "Nothing happened, it just comes on"
+  },
+  "expect": {
+   "main": "body:Foot",
+   "all": [
+    "body:Foot"
+   ],
+   "kind": "pain",
+   "link": "Diabetes"
+  }
+ },
+ {
+  "id": "dia-3",
+  "group": "diabetes",
+  "lang": "en",
+  "conditions": [
+   "Diabetes"
+  ],
+  "first": "So thirsty today and up to the loo all the time",
+  "open": "Also really tired and my vision is a bit blurry",
+  "slots": {
+   "other": "Tired and blurry vision",
+   "onset": "Last couple of days"
+  },
+  "expect": {
+   "main": "*",
+   "all": [
+    "fatigue"
+   ],
+   "kind": null,
+   "link": "Diabetes"
+  }
+ },
+ {
+  "id": "dia-4",
+  "group": "diabetes",
+  "lang": "en",
+  "conditions": [
+   "Diabetes"
+  ],
+  "first": "Wiped out after dinner, needed a nap",
+  "open": "Happens after big meals with lots of pasta or bread",
+  "slots": {
+   "other": "No, just the tiredness",
+   "onset": "After dinner"
+  },
+  "expect": {
+   "main": "fatigue",
+   "all": [
+    "fatigue"
+   ],
+   "kind": null,
+   "link": "Diabetes"
+  }
+ },
+ {
+  "id": "dia-5",
+  "group": "diabetes",
+  "lang": "en",
+  "conditions": [
+   "Diabetes"
+  ],
+  "first": "Cut on my foot isn't healing",
+  "open": "It's been two weeks, a bit red around it",
+  "slots": {
+   "where": "Bottom of my right foot",
+   "cause": "Stood on something in the garden"
+  },
+  "expect": {
+   "main": "body:Foot|skin",
+   "all": [
+    "body:Foot|skin"
+   ],
+   "kind": null,
+   "link": "Diabetes"
+  }
+ },
+ {
+  "id": "dia-6",
+  "group": "diabetes",
+  "lang": "nl",
+  "conditions": [
+   "Diabetes"
+  ],
+  "first": "Trillerig en zweterig voor het avondeten",
+  "open": "Ook duizelig, heb wat druivensuiker genomen",
+  "slots": {
+   "other": "Duizelig",
+   "onset": "Voor het avondeten"
+  },
+  "expect": {
+   "main": "dizziness",
+   "all": [
+    "dizziness"
+   ],
+   "kind": null,
+   "link": "Diabetes"
+  }
+ },
+ {
+  "id": "dia-7",
+  "group": "diabetes",
+  "lang": "en",
+  "conditions": [
+   "Diabetes"
+  ],
+  "first": "Twisted my knee getting out of the car",
+  "open": "It's sore on the inside and a bit swollen",
+  "slots": {
+   "where": "Inside of my right knee",
+   "cause": "Twisted it getting out of the car"
+  },
+  "expect": {
+   "main": "body:Knee",
+   "all": [
+    "body:Knee"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "dia-8",
+  "group": "diabetes",
+  "lang": "en",
+  "conditions": [
+   "Diabetes"
+  ],
+  "first": "Woke up drenched in sweat with a racing heart in the night",
+  "open": "Felt confused for a bit, ate something and it settled",
+  "slots": {
+   "other": "Confused and shaky",
+   "onset": "About 3am"
+  },
+  "expect": {
+   "main": "*",
+   "all": [
+    "palpitations|heart|dizziness"
+   ],
+   "kind": null,
+   "link": "Diabetes"
+  }
+ },
+ {
+  "id": "pots-1",
+  "group": "pots",
+  "lang": "en",
+  "conditions": [
+   "POTS"
+  ],
+  "first": "Went really dizzy when I stood up from the sofa",
+  "open": "Vision went grey for a few seconds, had to sit down",
+  "slots": {
+   "other": "Heart was racing",
+   "onset": "This afternoon"
+  },
+  "expect": {
+   "main": "dizziness",
+   "all": [
+    "dizziness",
+    "palpitations"
+   ],
+   "kind": null,
+   "link": "POTS"
+  }
+ },
+ {
+  "id": "pots-2",
+  "group": "pots",
+  "lang": "en",
+  "conditions": [
+   "POTS"
+  ],
+  "first": "Heart races every time I stand up",
+  "open": "Pounding, I counted 130, settles when I lie down",
+  "slots": {
+   "other": "A bit lightheaded",
+   "onset": "All week"
+  },
+  "expect": {
+   "main": "palpitations",
+   "all": [
+    "palpitations",
+    "dizziness"
+   ],
+   "kind": null,
+   "link": "POTS"
+  }
+ },
+ {
+  "id": "pots-3",
+  "group": "pots",
+  "lang": "en",
+  "conditions": [
+   "POTS"
+  ],
+  "first": "Had to sit on the floor in the shower",
+  "open": "Felt faint and lightheaded with the hot water",
+  "slots": {
+   "what": "Felt faint and lightheaded in the hot shower",
+   "other": "Heart racing"
+  },
+  "expect": {
+   "main": "dizziness",
+   "all": [
+    "dizziness"
+   ],
+   "kind": null,
+   "link": "POTS"
+  }
+ },
+ {
+  "id": "pots-4",
+  "group": "pots",
+  "lang": "en",
+  "conditions": [
+   "POTS"
+  ],
+  "first": "So tired, even a short walk wipes me out",
+  "open": "Brain fog too, couldn't follow the conversation at lunch",
+  "slots": {
+   "other": "Brain fog",
+   "onset": "Most of this week"
+  },
+  "expect": {
+   "main": "fatigue",
+   "all": [
+    "fatigue"
+   ],
+   "kind": null,
+   "link": "POTS"
+  }
+ },
+ {
+  "id": "pots-5",
+  "group": "pots",
+  "lang": "en",
+  "conditions": [
+   "POTS"
+  ],
+  "first": "Standing in the queue at the shop was awful",
+  "open": "Went hot, dizzy and my heart was going like mad",
+  "slots": {
+   "what": "Dizzy and heart pounding while standing",
+   "other": "Felt sick"
+  },
+  "expect": {
+   "main": "dizziness|palpitations",
+   "all": [
+    "dizziness",
+    "palpitations"
+   ],
+   "kind": null,
+   "link": "POTS"
+  }
+ },
+ {
+  "id": "pots-6",
+  "group": "pots",
+  "lang": "nl",
+  "conditions": [
+   "POTS"
+  ],
+  "first": "Duizelig bij het opstaan en hartkloppingen",
+  "open": "Moest even gaan zitten, daarna ging het weer",
+  "slots": {
+   "other": "Hartkloppingen",
+   "onset": "Vanochtend"
+  },
+  "expect": {
+   "main": "dizziness",
+   "all": [
+    "dizziness",
+    "palpitations"
+   ],
+   "kind": null,
+   "link": "POTS"
+  }
+ },
+ {
+  "id": "pots-7",
+  "group": "pots",
+  "lang": "en",
+  "conditions": [
+   "POTS"
+  ],
+  "first": "Rolled my ankle on the stairs",
+  "open": "Swollen on the outside, can walk on it",
+  "slots": {
+   "where": "Outside of the ankle",
+   "cause": "Rolled it on the stairs"
+  },
+  "expect": {
+   "main": "body:Ankle",
+   "all": [
+    "body:Ankle"
+   ],
+   "kind": "injury",
+   "link": null
+  }
+ },
+ {
+  "id": "pots-8",
+  "group": "pots",
+  "lang": "en",
+  "conditions": [
+   "POTS"
+  ],
+  "first": "Bad day with the heat",
+  "open": "Dizzy whenever I stand, legs feel heavy, heart rate high",
+  "slots": {
+   "what": "Dizzy on standing, heart rate high, heavy legs",
+   "onset": "Since the heatwave started"
+  },
+  "expect": {
+   "main": "dizziness",
+   "all": [
+    "dizziness",
+    "palpitations"
+   ],
+   "kind": null,
+   "link": "POTS"
+  }
+ }
+]

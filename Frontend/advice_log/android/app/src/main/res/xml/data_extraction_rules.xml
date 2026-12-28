@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ backup rules: same as backup_rules.xml. Device-to-device
+     transfer keeps the models so a new phone doesn't need to download them.
+     Keep in sync with OnDeviceModels. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="app_flutter/gemma-4-E2B-it.litertlm" />
+        <exclude domain="root" path="app_flutter/Qwen2.5-1.5B-Instruct_multi-prefill-seq_q8_ekv4096.litertlm" />
+        <!-- Imported Health Connect data; it can be imported again. -->
+        <exclude domain="file" path="device-data/" />
+        <!-- See backup_rules.xml: the encryption key can't move phones. -->
+        <exclude domain="sharedpref" path="FlutterSecureStorage.xml" />
+    </cloud-backup>
+</data-extraction-rules>

@@ -1,0 +1,856 @@
+[
+ {
+  "text": "Up at 3am again, staring at the ceiling till the alarm went",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "didnt sleep a wink last night",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Slept 11 hours and still woke up groggy, lost half the day",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Awful nightmares again, woke up drenched in sweat",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Tossed and turned all night, brain just wouldn't switch off",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [
+   "stress"
+  ],
+  "indirect": true
+ },
+ {
+  "text": "Insomnia is back. Only got about 3 hours.",
+  "lang": "en",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Weer om 4 uur wakker en niet meer in slaap gekomen",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Vannacht geen oog dichtgedaan",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Ik heb me helemaal verslapen, pas om 12 uur uit bed gekomen",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Rotnacht gehad, steeds wakker geschrokken van enge dromen",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Slecht geslapen, die slapeloosheid speelt weer op",
+  "lang": "nl",
+  "label": "sleep",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Nose is completely blocked and I sound like I'm talking through a pillow",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Throat feels like I swallowed razor blades",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Feeling proper grotty today, sniffles and a tickly cough",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Sneezing nonstop, tissues everywhere",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Think I've got man flu, shivery and achy with a streaming nose",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Voice has gone all croaky and I keep hacking up a lung",
+  "lang": "en",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Ik ben goed verkouden, mijn neus zit helemaal dicht",
+  "lang": "nl",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Voel me grieperig, een beetje koortsig en rillerig",
+  "lang": "nl",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Mijn keel voelt als schuurpapier",
+  "lang": "nl",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Loop de hele dag te snotteren en te hoesten",
+  "lang": "nl",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Ik heb zo'n zwaar gevoel op mijn borst, blijf maar kuchen",
+  "lang": "nl",
+  "label": "cold",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "My head feels like it's in a vice",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Pounding behind my eyes since lunch, had to lie down in the dark",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Migraine again, the lights are killing me",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Tension headache from staring at the screen all day",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Feels like someone's sitting on my forehead, so much pressure",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Head's banging, took two paracetamol",
+  "lang": "en",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Mijn hoofd barst bijna",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Hoofdpijn de hele dag, niks helpt",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Migraineaanval gehad, moest in het donker liggen",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Zo'n strakke band om mijn hoofd, kan niet meer helder denken",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Het bonkt aan de zijkant van mijn hoofd sinds vanmorgen",
+  "lang": "nl",
+  "label": "headache",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Everything's spinning when I stand up",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Felt woozy in the shop queue, had to hold onto the shelf",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Keep getting lightheaded when I get out of bed",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Room was going round after I turned over, horrible",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "A bit dizzy this morning",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Legs like jelly and the floor seemed to be swaying",
+  "lang": "en",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Ik werd duizelig toen ik opstond",
+  "lang": "nl",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Het draaide allemaal voor mijn ogen",
+  "lang": "nl",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Voelde me licht in mijn hoofd en wankelde door de gang",
+  "lang": "nl",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Alles zwabberde even, bijna omgevallen",
+  "lang": "nl",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Draaierig de hele ochtend",
+  "lang": "nl",
+  "label": "dizziness",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "My stomach is doing somersaults",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Been on the loo all day, think it was the kebab",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Terrible heartburn after dinner",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "So bloated I look six months pregnant",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Feel sick every time I smell coffee",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Tummy ache since lunch, bit crampy",
+  "lang": "en",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Mijn maag speelt op",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Buikpijn en diarree sinds gisteravond",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Ik ben misselijk en heb zuurbranden",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Mijn buik zit helemaal opgeblazen, ik voel me een ballon",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Alles komt er aan twee kanten uit, vast iets verkeerds gegeten",
+  "lang": "nl",
+  "label": "stomach",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Ankle went over on the kerb, swelling up nicely",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Rolled my wrist falling off the bike",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Pulled my hamstring sprinting for the bus",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Knocked my knee on the table corner, big bump already",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Sprained my ankle at five-a-side",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Knee swollen after football on Sunday",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Shoulder is killing me after the gym, think I tweaked something lifting",
+  "lang": "en",
+  "label": "injury",
+  "also_ok": [
+   "pain"
+  ],
+  "indirect": true
+ },
+ {
+  "text": "Mijn enkel is omgeslagen tijdens het hardlopen",
+  "lang": "nl",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Heb mijn kuit verrekt bij het voetballen",
+  "lang": "nl",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Gestoten tegen de deur, mijn teen is helemaal blauw en dik",
+  "lang": "nl",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Dikke knie na het squashen",
+  "lang": "nl",
+  "label": "injury",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Lower back has gone again, can barely bend to put my socks on",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Woke up with a stiff neck, can't turn my head to the left",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "My knees creak and ache on the stairs",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Achy muscles all over, no idea why",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [
+   "cold"
+  ],
+  "indirect": false
+ },
+ {
+  "text": "Feels like a hot knife in my shoulder blade",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Hips are sore after sitting at my desk all day",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Back is knotted solid, like a plank",
+  "lang": "en",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Mijn rug zit helemaal op slot",
+  "lang": "nl",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Stijve nek, kan mijn hoofd bijna niet draaien",
+  "lang": "nl",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Mijn gewrichten kraken en zeuren bij regenweer",
+  "lang": "nl",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Zeurende pijn in mijn onderrug, de hele dag al",
+  "lang": "nl",
+  "label": "pain",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Running on fumes today",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Dead on my feet by 2pm",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "No energy at all, even making toast felt like a marathon",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "So tired all the time lately",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Absolutely shattered after work",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Hit a wall at three, couldn't keep my eyes open at my desk",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Exhausted again, napped for an hour and still wiped out",
+  "lang": "en",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Ik ben totaal uitgeput, zelfs na het weekend",
+  "lang": "nl",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Mijn accu is helemaal leeg",
+  "lang": "nl",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Ik val bijna in slaap achter mijn bureau, zo moe",
+  "lang": "nl",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Voel me als een zombie vandaag",
+  "lang": "nl",
+  "label": "fatigue",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Mind is racing, can't stop thinking about the deadline",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Feeling completely overwhelmed, too much on my plate",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Anxious all day, chest tight before the meeting",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "I'm at the end of my tether with work",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Feeling really low and flat this week",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Burnt out, honestly",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Can't shake this knot of dread in my stomach",
+  "lang": "en",
+  "label": "stress",
+  "also_ok": [
+   "stomach"
+  ],
+  "indirect": true
+ },
+ {
+  "text": "Ik zit er helemaal doorheen",
+  "lang": "nl",
+  "label": "stress",
+  "also_ok": [
+   "fatigue"
+  ],
+  "indirect": true
+ },
+ {
+  "text": "Ik heb de hele dag een knoop in mijn maag door die presentatie",
+  "lang": "nl",
+  "label": "stress",
+  "also_ok": [
+   "stomach"
+  ],
+  "indirect": true
+ },
+ {
+  "text": "Ik pieker me suf over alles",
+  "lang": "nl",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Veel stress op werk, voel me gejaagd",
+  "lang": "nl",
+  "label": "stress",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Did week 4 of Couch to 5k this morning, legs held up",
+  "lang": "en",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Bit of downward dog and stretching on the mat before bed",
+  "lang": "en",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Hit the gym, chest and triceps",
+  "lang": "en",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Cycled to work and back, about 20 miles in total",
+  "lang": "en",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Swam forty lengths before breakfast",
+  "lang": "en",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Vanochtend een rondje hardgelopen langs de Amstel",
+  "lang": "nl",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Naar de sportschool geweest, krachttraining",
+  "lang": "nl",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Met de fiets naar mijn werk, 15 km heen en terug",
+  "lang": "nl",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Met de kinderen gezwommen, 30 baantjes",
+  "lang": "nl",
+  "label": "exercise",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Skin's gone all blotchy and itchy on my forearm",
+  "lang": "en",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Toothache, dentist booked Thursday",
+  "lang": "en",
+  "label": "none",
+  "also_ok": [
+   "sleep"
+  ],
+  "indirect": false
+ },
+ {
+  "text": "Eye is red and gunky, think it's conjunctivitis",
+  "lang": "en",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Can I take ibuprofen with my antibiotics?",
+  "lang": "en",
+  "label": "none",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Period started today, day one",
+  "lang": "en",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "GP appointment 10:40 tomorrow, bring the blood test letter",
+  "lang": "en",
+  "label": "none",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Lovely sunny day, feeling good, nice lunch with Sam",
+  "lang": "en",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Rare uitslag op mijn rug, jeukt als een gek",
+  "lang": "nl",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Tandarts morgen om 9 uur voor mijn kies",
+  "lang": "nl",
+  "label": "none",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Mag ik paracetamol nemen samen met mijn pil?",
+  "lang": "nl",
+  "label": "none",
+  "also_ok": [],
+  "indirect": false
+ },
+ {
+  "text": "Ongesteld geworden, een dag te vroeg",
+  "lang": "nl",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true
+ },
+ {
+  "text": "Heerlijke dag gehad, lekker in de zon gezeten",
+  "lang": "nl",
+  "label": "none",
+  "also_ok": [],
+  "indirect": true
+ }
+]

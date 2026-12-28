@@ -1,0 +1,869 @@
+[
+ {
+  "text": "my knee is sore and a bit swollen and stiff when I get up, worse on the stairs, been like this for about a week",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   }
+  ],
+  "why": "one problem with several symptoms = one complaint"
+ },
+ {
+  "text": "mn rug is stijf en doet pijn als ik bukken, vooral 's ochtends, echt vervelend",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "several symptoms of one problem = one complaint"
+ },
+ {
+  "text": "lower back is wrecked, the pain spreads down to my hip and thigh every time I stand up",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "radiating pain = one complaint at its source (back)"
+ },
+ {
+  "text": "neck is tight and achy when I turn my head to check traffic, stiff all morning",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "neck"
+   }
+  ],
+  "why": "one problem described in several clauses = one"
+ },
+ {
+  "text": "rolled my ankle on the kerb yesterday, its swollen and bruised and I can barely put weight on it",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "ankle"
+   }
+  ],
+  "why": "one incident with several symptoms = one injury"
+ },
+ {
+  "text": "ik ben gisteren van mn fiets gevallen, mn heup is blauw en gezwollen en lopen gaat moeilijk",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "hip"
+   }
+  ],
+  "why": "one fall, one body part = one injury"
+ },
+ {
+  "text": "pulled my calf at the 10k on sunday, its tight, sore to touch and a bit hot, been icing it",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "calf"
+   }
+  ],
+  "why": "one pulled muscle described several ways = one"
+ },
+ {
+  "text": "de stress op werk is echt veel, ik maak me zorgen over alles en kan niet ontspannen, zit maar te piekeren",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "stress, worry and rumination are one mental complaint"
+ },
+ {
+  "text": "feeling really down lately, nothing feels fun and I keep getting teary for no reason",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "low mood described in several clauses = one"
+ },
+ {
+  "text": "mn buik is al de hele dag opgeblazen en ik heb een raar gevoel in mn maag, ff rust nodig",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "bloating and stomach feeling = one digestive complaint"
+ },
+ {
+  "text": "got a horrible cold, blocked nose and a cough, sore throat too, all one lot really",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "a cold with several symptoms = one respiratory complaint"
+ },
+ {
+  "text": "ik heb een rode jeukende uitslag op mn handen die steeds erger wordt, droog en schilferig",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   }
+  ],
+  "why": "one rash with several descriptions = one"
+ },
+ {
+  "text": "ik heb al dagen hoofdpijn achter mn ogen en ik voel me ook wat licht gedraaid",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "headache plus light-headed = same category, one complaint"
+ },
+ {
+  "text": "ik ben echt kapot, slaap bijna niet en word elke nacht om vier uur wakker, helpt niks",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "poor sleep and early waking = one sleep complaint"
+ },
+ {
+  "text": "mijn hart gaat soms tekeer zonder reden, het bonst en klopt snel, vooral als ik rust",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "heart",
+    "part": null
+   }
+  ],
+  "why": "palpitations described several ways = one"
+ },
+ {
+  "text": "back pain shooting down my leg all day and I've also got a stomach ache since lunch",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "radiating leg pain = one back complaint; stomach ache is a different category"
+ },
+ {
+  "text": "ik heb hoofdpijn en mn maag draait om, zo misselijk ff",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "different categories are separate complaints"
+ },
+ {
+  "text": "mn scheen doet zeer en mn achillespees voelt strak aan",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "shin"
+   },
+   {
+    "domain": "pain",
+    "part": "achilles"
+   }
+  ],
+  "why": "separate aches in different body parts = one per part"
+ },
+ {
+  "text": "both my knees and my hip hurt after the walk yesterday, no idea why",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   },
+   {
+    "domain": "pain",
+    "part": "hip"
+   }
+  ],
+  "why": "separate aches in different body parts = one per part"
+ },
+ {
+  "text": "can't sleep and my throat is scratchy, had a coffee at 4, no cough thank god",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "coffee and negated cough are not complaints; sleep and throat are separate"
+ },
+ {
+  "text": "ik ben gisteren van de trap gevallen, mn pols doet zeer en mn knie is gezwollen",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "wrist"
+   },
+   {
+    "domain": "injury",
+    "part": "knee"
+   }
+  ],
+  "why": "one fall but two body parts hurt = one injury per part"
+ },
+ {
+  "text": "turned my ankle playing five-a-side and now I'm stressed about missing the league",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "ankle"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "sprain and stress are separate complaints"
+ },
+ {
+  "text": "mn acne is weer erg en ik krijg elke middag hoofdpijn",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "skin and headache are separate categories"
+ },
+ {
+  "text": "ik voel me zo down en ben constant moe, hoe zet ik de reminders uit?",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "low mood and fatigue are separate; the app question is not a complaint"
+ },
+ {
+  "text": "my heart keeps racing when I'm anxious at work and I can't stop worrying about the presentation",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "heart",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "racing heart and anxiety are separate categories"
+ },
+ {
+  "text": "al sinds dinsdag hoofdpijn en mn neus zit dicht",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "headache and blocked nose are separate categories"
+ },
+ {
+  "text": "my back hurts and my back hurts worse when I sit, also my stomach is bloated",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "back mentioned twice = one complaint; bloating is separate"
+ },
+ {
+  "text": "de griep is weer terug, koorts en mn rug doet pijn",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "flu and back pain are separate"
+ },
+ {
+  "text": "heartburn every night after dinner and I'm exhausted from doubles, took a paracetamol already",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "paracetamol taken is not a complaint; heartburn and exhaustion are separate"
+ },
+ {
+  "text": "dizzy when I stand up and my hip is aching from the sofa, my knee is fine now though",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "hip"
+   }
+  ],
+  "why": "knee is fine = negated, not listed; dizziness and hip ache are separate"
+ },
+ {
+  "text": "twisted my wrist falling off the bike, it's bruised and my head has been pounding since",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "wrist"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "fall injury and headache are separate"
+ },
+ {
+  "text": "mn buik is opgeblazen en mn kies doet zeer, bijna zeker een ontsteking",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "tooth"
+   }
+  ],
+  "why": "bloating and tooth pain are separate"
+ },
+ {
+  "text": "nasty bout of hay fever, my eyes are itchy and I keep feeling light-headed",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "hay fever and light-headedness are separate categories"
+ },
+ {
+  "text": "mn knie zeurt al weken en ik ben echt gestresst over de toetsen",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "knee ache and stress are separate"
+ },
+ {
+  "text": "had a few drinks last night, now I've got a pounding headache and a dodgy stomach",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "drinks are not a complaint; headache and stomach are separate"
+ },
+ {
+  "text": "my jaw is sore and my tooth is throbbing, dentist can't see me till next week",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "jaw"
+   },
+   {
+    "domain": "pain",
+    "part": "tooth"
+   }
+  ],
+  "why": "separate aches in different body parts = one per part"
+ },
+ {
+  "text": "mn hiel doet zeer als ik uit bed kom en ik heb sinds gisteren een verkoudheid",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "heel"
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "heel ache and cold are separate"
+ },
+ {
+  "text": "shoulder's been aching for weeks, no idea why, and my chest feels tight when I climb stairs",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   },
+   {
+    "domain": "heart",
+    "part": null
+   }
+  ],
+  "why": "shoulder ache and chest discomfort are separate"
+ },
+ {
+  "text": "mn schouder en nek zitten vol spanning en het doet zeer bij het typen, ook vanochtend",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   },
+   {
+    "domain": "pain",
+    "part": "neck"
+   }
+  ],
+  "why": "separate aches in different body parts = one per part"
+ },
+ {
+  "text": "mn armen hebben een uitslag en mn neus loopt door de hooikoorts, dat is echt irritant",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "rash and hay fever are separate categories"
+ },
+ {
+  "text": "back pain shooting down my leg, sore throat and a cold coming on, and I'm getting really stressed about how long this is lasting",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "radiating = one back; sore throat and cold = one respiratory; stress separate"
+ },
+ {
+  "text": "mn knie is opgezwollen na een val op de trap, ik heb hoofdpijn en mn buik is van slag",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "knee"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "three different categories/parts"
+ },
+ {
+  "text": "ik heb al een week hoofdpijn en mn nek is stijf, mn maag krampt na het eten",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "neck"
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "three separate categories/parts; food eaten is not a complaint"
+ },
+ {
+  "text": "ik heb huiduitslag op mn borst, mn hart doet raar en ik ben echt down van alles",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "heart",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "rash, heart and low mood are three separate categories"
+ },
+ {
+  "text": "shin splints again from training, my hip's aching, and I've been sleeping like rubbish",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "shin"
+   },
+   {
+    "domain": "pain",
+    "part": "hip"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "shin splints = overuse injury; hip ache has no incident = pain; sleep separate"
+ },
+ {
+  "text": "hooikoorts is weer begonnen, mn neus loopt, ik ben gestrest over werk en mn voet doet zeer na het lopen",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "foot"
+   }
+  ],
+  "why": "three separate categories/parts"
+ },
+ {
+  "text": "slipped on ice and bruised my hip, took some paracetamol, head is pounding and I can't stop worrying about the bills",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "hip"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "paracetamol taken is not a complaint; fall injury, headache and worry are separate"
+ },
+ {
+  "text": "mn schouder zit vast en mn rug ook, 's ochtends voel ik me leeg en moe, maar ik heb wel goed gegeten",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "separate aches per part; fatigue separate; eating well is not a complaint"
+ },
+ {
+  "text": "sore throat and a bad cough, my ears hurt too and I'm just so knackered",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "ear"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "throat and cough = one respiratory; ear ache separate; tiredness separate"
+ },
+ {
+  "text": "ik ben misselijk, mn hoofd bonst en mn borst zit benauwd als ik de trap op loop",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "heart",
+    "part": null
+   }
+  ],
+  "why": "three separate categories"
+ },
+ {
+  "text": "ran 8k this morning, feeling great, but my calf is tight and sore and I keep getting dizzy, weird stomach from the gels",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "calf"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "the run and gels are not complaints; calf ache, dizziness and stomach are separate"
+ },
+ {
+  "text": "mn rug doet pijn en is stijf, mn knie zeurt ook en ik heb een verkoudheid, geen hoofdpijn gelukkig",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "pain",
+    "part": "knee"
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "back mentioned twice = one; no headache is negated; cold separate"
+ },
+ {
+  "text": "pulled my hamstring at football and my knee is swollen, got a headache and I'm feeling really low, no fever though",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "hamstring"
+   },
+   {
+    "domain": "injury",
+    "part": "knee"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "no fever is negated; two body parts from sport = two injuries"
+ },
+ {
+  "text": "mn schouder is gisteren uit de kluit gegaan bij het tillen, ik heb een verkoudheid, ik slaap echt niet en ik ben zo gestrest",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "shoulder"
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "four separate categories"
+ },
+ {
+  "text": "eczema flaring on my elbows again, chest feels like it's fluttering, neck is stiff, and I've barely slept all week",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "heart",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "neck"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "four separate categories/parts"
+ },
+ {
+  "text": "good day today, went for a walk, had two coffees and felt pretty normal. slept great",
+  "lang": "en",
+  "complaints": [],
+  "why": "walk, coffee and good sleep are not complaints"
+ },
+ {
+  "text": "vandaag was rustig, gewoon thuis gewerkt en koffie gedronken. mn knie is weer helemaal ok, geen pijn meer",
+  "lang": "nl",
+  "complaints": [],
+  "why": "knee is fine now = negated; coffee is not a complaint"
+ },
+ {
+  "text": "quick question, how do I export my entries to pdf? nothing else to report today",
+  "lang": "en",
+  "complaints": [],
+  "why": "question about the app is not a complaint"
+ },
+ {
+  "text": "hoe kan ik mn gegevens exporteren naar pdf in de app? verder alles prima vandaag",
+  "lang": "nl",
+  "complaints": [],
+  "why": "question about the app; all fine"
+ },
+ {
+  "text": "just a normal day, blood pressure reading was normal this morning, no complaints, slept fine",
+  "lang": "en",
+  "complaints": [],
+  "why": "normal reading and negated complaints are not listed"
+ }
+]

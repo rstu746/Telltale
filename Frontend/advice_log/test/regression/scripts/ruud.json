@@ -1,0 +1,17 @@
+{
+ "persona": "Ruud",
+ "lang": "nl",
+ "tone": "direct",
+ "conditions": ["Hoge bloeddruk", "Rugklachten"],
+ "entries": [
+  {"daysAgo": 6, "messages": ["rug weer pijn na de hele dag zitten op het werk. 6 van 10 schat ik. bloeddruk vanochtend 148/92", "onderrug, links meer dan rechts. straalt niet uit naar de benen. erger als ik lang zit"], "nextDay": "same"},
+  {"daysAgo": 5, "messages": ["bd 142/88 pols 71. amlodipine 5 mg om 8 uur genomen", "nee verder niks. wil het alleen bijhouden voor de huisarts"], "nextDay": null},
+  {"daysAgo": 5, "messages": ["Rug iets minder vandaag, half uur gewandeld met de hond. 4/10"], "nextDay": "better"},
+  {"daysAgo": 4, "messages": ["ja goedemorgen ehm rug is stijf bij het opstaan duurt een half uur voor ie los is daarna gaat het wel", "een 5 ofzo. heb 2 ibuprofen genomen van 400", "mag dat eigenlijk met mijn bloeddrukpillen?"], "nextDay": "same"},
+  {"daysAgo": 3, "messages": ["enkels zijn dik vanavond. komt dat van de amlodipne?", "allebei. doet geen pijn. wel na de hele dag staan in het magazijn"], "nextDay": "same"},
+  {"daysAgo": 2, "messages": ["Drukke dag gehad. hoofdpijn achter in mijn hoofd en bloeddruk 168/102 gemeten", "nee niet duizelig, zien gaat gewoon goed. 10 min later nog eens gemeten 159/97", "moet ik nu de huisarts bellen of kan dat tot maandag?"], "nextDay": "better"},
+  {"daysAgo": 1, "messages": ["vanmiddag bladeren geharkt in de tuin. rug natuurlijk weer raak. 7/10", "trekt een beetje naar mijn rechterbil. niet in mijn been, geen tintelingen"], "nextDay": "same"},
+  {"daysAgo": 0, "messages": ["bd vanochtend 138/86. rug 5. verder niks bijzonders"], "nextDay": null},
+  {"daysAgo": 0, "messages": ["wat was mijn hoogste bloeddruk deze week en hoe vaak heb ik ibuprofen genomen", "klopt dat wel? ik heb het volgens mij 1 keer opgeschreven", "zet de bloeddruk en de rugpijn van deze week maar op een rijtje voor de huisarts"], "nextDay": null}
+ ]
+}

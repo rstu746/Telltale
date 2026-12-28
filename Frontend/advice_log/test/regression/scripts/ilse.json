@@ -1,0 +1,41 @@
+{
+ "persona": "Ilse",
+ "lang": "nl",
+ "tone": "direct",
+ "conditions": ["Long covid"],
+ "entries": [
+  {"daysAgo": 6, "messages": [
+    "maandag. 3u op kantoor gewerkt + trein heen en terug. nu kapot, hoofd vol watten. energie 2/10",
+    "het is nie 'begonnen', ik heb long covid sinds 18 maanden. vandaag gewoon erger door het werk. hersenmist vooral, en zware benen"
+  ], "nextDay": "worse"},
+  {"daysAgo": 5, "messages": [
+    "crash. nie uit bed geraakt tot 11u. spieren doen pijn, keel rauw, licht en geluid te veel. PEM van gisteren denk ik",
+    "ja altijd zo, 1 a 2 dagen na teveel doen. enige wat helpt is plat liggen in het donker. pijn 5/10 maar de moeheid is erger, die is 9"
+  ], "nextDay": "same"},
+  {"daysAgo": 4, "messages": [
+    "moe. hartkloppingen bij rechtstaan",
+    "hartslag 128 als ik rechtsta, liggend 72. na 10 min zitten weer ok. geen pijn in de borst. veel water en zout genomen"
+  ], "nextDay": "better"},
+  {"daysAgo": 3, "messages": [
+    "betere dag eindelijk. 20 min rustig gewandeld met de hond, had goesting om verder te gaan maar ben gestopt. hoofd helderder",
+    "moet ik dat als sport noteren? ik wil echt gn weekdoel van 150 min, da's voor mij gevaarlijk. kan ik die beweging-tab uitzetten?"
+  ], "nextDay": null},
+  {"daysAgo": 2, "messages": [
+    "ok ik dicteer dit want typen lukt nie vandaag punt hoofdpijn achter mijn ogen en ik vind mijn woorden niet ik zei vanmorgen frigo tegen de wasmachine punt",
+    "6 op 10. paracetamol om 10u, hielp een beetje"
+  ], "nextDay": "better"},
+  {"daysAgo": 2, "messages": [
+    "vraag: kan je zien of mijn crashes altijd 1 of 2 dagen na een drukke dag komen?",
+    "en hoeveel crashdagen had ik deze week dan"
+  ], "nextDay": null},
+  {"daysAgo": 1, "messages": [
+    "verjaardag van mijn nichtje. 2u gebleven met oordopjes in, toch te veel lawaai en mensen. nu op de zetel, hart gaat tekeer. ik voel me nie ziek eigenlijk, gewoon op",
+    "nee geen pijn op de borst en nie duizelig, gewoon snel en bonkend. gaat beter als ik plat lig"
+  ], "nextDay": "worse"},
+  {"daysAgo": 0, "messages": [
+    "zoals verwacht. crashdag. energie 1/10",
+    "kan je een overzicht maken voor mijn huisarts dinsdag? ze denkt half dat het psychisch is",
+    "en nee ik ben nie depressief, ik ben moe. da's iets anders. zet dat er alsjeblieft nie als 'slechte stemming' in"
+  ], "nextDay": null}
+ ]
+}

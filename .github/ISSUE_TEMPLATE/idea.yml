@@ -1,0 +1,25 @@
+name: Idea
+description: Something that would help people keep track
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. **Please don't share your own health information.**
+        Telltale is a diary: it can't diagnose, predict or advise.
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to keep track of, or show your doctor?
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do that now?
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Privacy
+      options:
+        - label: There is no real health information in this idea
+          required: true

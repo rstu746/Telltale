@@ -1,0 +1,723 @@
+[
+ {
+  "text": "knee has been sore since monday and now its kind of swollen and stiff too, especially first thing in the morning. stairs are the worst, going down feels like theres gravel in there. i keep telling myself ill ice it but then i sit on the sofa watching the telly and forget. my daughter says im being dramatic but she doesnt have to carry the shopping up three flights.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   }
+  ],
+  "why": "one problem, several symptoms = one"
+ },
+ {
+  "text": "Mn onderrug doet al een week pijn en vanochtend schoot het ineens door naar mn rechterbeen, tot aan mn knie. Ik zit de hele dag achter een scherm op kantoor en volgens mij is die stoel gewoon slecht. Vanavond ga ik ff op de grond liggen met mn benen op de bank. Echt vervelend want ik wilde zaterdag helpen verhuizen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "radiating = one, at source"
+ },
+ {
+  "text": "headache since lunch, throbbing at the temples and the laptop screen makes it worse so i just lay in the dark for an hour. nothing helped much",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "one headache, several clauses"
+ },
+ {
+  "text": "k ben zo moe, echt kapot. slaap slecht, word elke nacht om 4 uur wakker en kan dan niet meer in slaap komen",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "tiredness and waking = one sleep problem"
+ },
+ {
+  "text": "woke up with a scratchy sore throat that hurts every time i swallow and now my voice has gone all hoarse. its been three days of it and i sound like a frog on the school run. made honey and lemon about six times, the kids think its hilarious. work is being very understanding at least.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "sore throat + hoarse = one"
+ },
+ {
+  "text": "De eczeem op mn handen is weer terug, rood en schilferig en het jeukt vooral s nachts. Ik heb denk ik te veel afgewassen deze week want we hadden visite. Mn moeder zegt dat ik handschoenen moet dragen maar die zijn zo irritant. Ik smeer nu elke avond ff in voor het slapen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   }
+  ],
+  "why": "eczema with itch/redness = one"
+ },
+ {
+  "text": "my neck is really stiff today and the pain shoots down into my right shoulder and arm when i turn my head, probably from sleeping on the sofa again",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "neck"
+   }
+  ],
+  "why": "radiating = one at source"
+ },
+ {
+  "text": "Deze week zit ik echt in de stress door de deadline van vrijdag. Ik blijf piekeren of het wel af komt en ik voel me de hele dag gespannen en snauw naar iedereen. Gisteren heb ik zelfs gehuild in de auto, dat is niet normaal voor mij. Mn collega zei ik moet ff rust nemen maar hoe dan.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "stress, worry, tension = one mental"
+ },
+ {
+  "text": "rolled my ankle stepping off a curb on the way to the bus this morning, left one, and its already puffy and going purple around the outside. i can walk on it but only like a penguin. got to work and the boss made me sit with my foot on a chair which was kind of nice honestly. think ill pick up a bandage on the way home.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "ankle"
+   }
+  ],
+  "why": "one incident injury, several symptoms"
+ },
+ {
+  "text": "Sinds gisteravond heb ik buikkrampen, ben ik misselijk en moet ik constant naar de wc met diarree. Ik durf niet echt te eten dus alleen wat crackers en thee gehad. Waarschijnlijk iets van dat restaurant zaterdag want mn vriend heeft precies hetzelfde. Wat een ellende, zo veel wc papier is er in huis nog niet doorheen gegaan.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "stomach bug symptoms = one digestive; food not listed"
+ },
+ {
+  "text": "full on cold now, blocked nose, sneezing every two minutes, a bit of a cough and eyes streaming. been drinking tea all day and avoiding my flatmates",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "cold symptoms = one"
+ },
+ {
+  "text": "scheenbeen links doet zeer na het hardlopen, vooral in het begin van de run en de dag erna als ik de trap af loop. Denk shin splints omdat ik mn kilometers te snel heb opgevoerd",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "shin"
+   }
+  ],
+  "why": "overuse sport injury, one"
+ },
+ {
+  "text": "ive had a banging headache all afternoon and honestly i think its because i barely slept again last night, tossed and turned until like 3. had two coffees to get through the morning which probably didnt help. the kids were loud and i nearly lost it at tea time. going to bed early tonight, fingers crossed.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "headache + poor sleep; coffee not a complaint"
+ },
+ {
+  "text": "Mn rug en mn schouder doen allebei pijn vandaag, de rug onderin en de rechterschouder helemaal vast. Ik heb de hele week boven mn laptop gehangen voor de tentamens. Moet echt eens bewegen maar het regent de hele tijd. Misschien ga ik ff zwemmen morgen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   }
+  ],
+  "why": "separate body parts = one per part; swimming plan not a complaint"
+ },
+ {
+  "text": "ran 12k on sunday and since then my left shin is aching and my right achilles is really tight when i get out of bed. the shin is the worse of the two. i know i upped my mileage too fast, classic me. gonna skip tuesdays session and do some foam rolling instead.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "shin"
+   },
+   {
+    "domain": "injury",
+    "part": "achilles"
+   }
+  ],
+  "why": "two parts = two; the run itself is not a complaint"
+ },
+ {
+  "text": "Hoofdpijn sinds vanochtend en ik voel me misselijk, bijna overgegeven op de fiets. Geen idee waarom. Wel gewoon ontbijt gehad, een boterham met kaas.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "different categories; breakfast not listed"
+ },
+ {
+  "text": "terrible heartburn after the curry last night, woke up with that burning feeling in my chest and a sour taste in my mouth. and now ive got a dry cough thats been hanging around since the weekend. my mate says it might be the acid but i reckon its just a bug going round the office.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "heartburn = digestive, cough = respiratory"
+ },
+ {
+  "text": "Ik ben de laatste tijd zo gestrest van mn scriptie, ik voel me de hele dag opgejaagd. En s nachts lig ik uren wakker en word ik om 5 uur al wakker. Overdag ben ik dan zo moe dat ik niks gedaan krijg. Gisteren heb ik 3 uur in de bieb gezeten en maar een bladzijde geschreven.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "stress + sleep; tired and waking mentioned twice = one sleep"
+ },
+ {
+  "text": "bumpy rash all over my forearms thats really itchy and a sore throat since tuesday, wondering if the two are connected but probably not. started a new laundry detergent last week",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "rash+itch = skin, sore throat = respiratory"
+ },
+ {
+  "text": "Hooikoorts is weer begonnen, mn neus zit dicht en ik moet de hele tijd niezen. En ik heb een zeurende hoofdpijn die niet weggaat. Ik heb vanochtend wel een antihistaminicum genomen maar het helpt nog niet echt. Buiten zitten met de koffie is geen optie meer.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "hay fever + headache; tablet taken and coffee not listed"
+ },
+ {
+  "text": "heart was racing for like ten minutes on the train this morning, just thumping away, and i felt really anxious about it which made it worse. blood pressure was fine when i checked at the pharmacy, 118 over 76. ive been working nights this week so maybe its just that. not sure whether to mention it to the gp.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "heart",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "racing heart + anxiety; normal reading not listed"
+ },
+ {
+  "text": "Mn knie doet zeer als ik de trap op loop en ik ben ook de hele dag een beetje duizelig als ik opsta. Misschien te weinig gedronken.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "knee pain + dizziness"
+ },
+ {
+  "text": "started the antibiotics on monday and ive had the runs since tuesday, which the leaflet says is a common side effect. also my lower back is killing me from the horrible office chair. took the tablet with breakfast like they said. ugh.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "medication",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "side effect = medication; back pain; taking the pill not listed"
+ },
+ {
+  "text": "Keelpijn sinds gisteren en ik moest vanochtend al twee keer overgeven, mn maag is helemaal van streek.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "sore throat + vomiting"
+ },
+ {
+  "text": "my hips ache something rotten in the mornings and my left knee is swollen again too, the damp weather doesnt help. my husband says i should get one of those heat pads. we went for our usual walk round the park anyway, only did half though.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "hip"
+   },
+   {
+    "domain": "pain",
+    "part": "knee"
+   }
+  ],
+  "why": "separate body parts = two; walk not a complaint"
+ },
+ {
+  "text": "Ik heb vanmorgen mijn enkel verdraaid op de trap, ze is al dik. En ik ben echt kapot want de kleine heeft heel de nacht wakker gelegen. Nu zit ik hier met een zak diepvriesdoperwten tegen mijn voet. Ge moogt blijven lachen hé.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "ankle"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "twisted ankle + exhaustion from bad night"
+ },
+ {
+  "text": "wrist is sore from all the typing this week and im properly stressed about the deadline on friday",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "wrist"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "wrist pain + stress"
+ },
+ {
+  "text": "Puisten op mn kin en voorhoofd en ik ben zo gestrest door mn tentamens, ik denk dat het daarvan komt",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "acne + stress"
+ },
+ {
+  "text": "bloated all day, jeans wont do up, and im absolutely shattered even though i was in bed by 10. had a salad for lunch and some chips, nothing weird. been like this since saturday. my sister reckons its stress but i havent felt stressed at all, just tired.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "bloating + fatigue; stress is denied; food not listed"
+ },
+ {
+  "text": "Mn nek zit helemaal vast sinds gisteren en daarbij heb ik de hele dag hoofdpijn aan de achterkant. Ik heb paracetamol genomen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "neck"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "neck pain + headache; paracetamol taken not listed"
+ },
+ {
+  "text": "pulled my hamstring sprinting for the ball in five a side last night, felt it go straight away. also got a blocked nose that wont clear so ive been breathing through my mouth all day. limped to the shop for milk and a pasty. work from home tomorrow i think.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "hamstring"
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "pulled muscle + blocked nose"
+ },
+ {
+  "text": "Mn rug doet pijn, vooral onderin als ik lang zit. Ik heb er gisteren al over geschreven en het is niet beter geworden, die rug blijft maar zeuren. En ik slaap er slecht van, elke keer als ik me omdraai word ik wakker. Misschien moet ik een andere matras.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "back mentioned twice = one; plus sleep"
+ },
+ {
+  "text": "woke up with a pounding headache and feel sick to my stomach, nearly threw up on the way to the bus stop. i was awake until 4 again so im completely wrecked too. no idea whats going on with me this week. had a banana and a coffee and thats all i can face.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "three categories; food/coffee not listed"
+ },
+ {
+  "text": "Rug en schouder doen weer pijn, allebei, en ik ben echt kapot. Het is de derde week dat ik nachtdiensten draai en mn lichaam snapt er niks van. Vanochtend na de dienst direct in bed gevallen maar na 3 uur lag ik weer wakker. Ik hou het niet lang meer vol zo.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "two body parts separate + exhaustion"
+ },
+ {
+  "text": "got sunburnt on my shoulders at the beach yesterday, red and peeling, and now i have a headache and the runs. think i had too much sun and probably the dodgy prawns.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "sunburn is skin even on shoulders; headache; diarrhoea"
+ },
+ {
+  "text": "Ik hoest al vier dagen en heb koorts, gisteren 38,5. Daarbij heb ik buikpijn en ben ik gewoon zwaar gestrest omdat ik mn werk niet kan doen. Mn baas belt de hele tijd. Ik heb thee en soep gehad maar eten lukt niet echt.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "cough+fever = one respiratory; stomach ache; stress"
+ },
+ {
+  "text": "left knee aches going up stairs, and i twisted my right ankle on the pavement on tuesday and its still sore. and honestly ive been feeling really anxious this week about money, cant stop worrying. did get a short walk in this afternoon though, 20 mins.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   },
+   {
+    "domain": "injury",
+    "part": "ankle"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "knee pain, twisted ankle still sore, anxiety; walk not listed"
+ },
+ {
+  "text": "Gisteravond kreeg ik ineens hartkloppingen, het ging als een gek, en ik werd duizelig toen ik opstond. Daarna kon ik niet meer slapen tot half 4. Bloeddruk gemeten en die was 125/80 dus dat was prima.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "heart",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "palpitations, dizziness, sleeplessness; normal reading not listed"
+ },
+ {
+  "text": "night shift again and im exhausted, i cant even tell what day it is. got heartburn from the vending machine sandwich and my lower back is aching from standing at the bench all shift. i did eat a proper meal before work at least, pasta. only three more shifts then im off.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "exhaustion, heartburn, back pain; meal not listed"
+ },
+ {
+  "text": "Sinds ik die nieuwe pillen slik voor mn bloeddruk ben ik misselijk, dat zegt de bijsluiter ook, een bijwerking. Verder heb ik hoofdpijn en een jeukende uitslag op mn buik, volgens mij van het nieuwe wasmiddel. Ik bel morgen de huisarts.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "medication",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "skin",
+    "part": null
+   }
+  ],
+  "why": "nausea as side effect = medication; headache; rash"
+ },
+ {
+  "text": "full blown cold, bunged up and coughing, and my left ear is aching as well, plus im so tired i fell asleep on the sofa at 7. gonna try and sleep it off.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "ear"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "cold, ear pain, tiredness"
+ },
+ {
+  "text": "Mn rechter elleboog en mn pols doen pijn, volgens mij van de hele dag muis gebruiken. En ik zit er mentaal ook doorheen, voel me somber en nergens zin in. Dacht ff dat het weer beter werd maar nee. Ik ga vanavond niet sporten.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "elbow"
+   },
+   {
+    "domain": "pain",
+    "part": "wrist"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "two body parts + low mood"
+ },
+ {
+  "text": "neck and upper back are screaming after the long drive, and ive got a tension headache creeping up from the base of my skull. on top of that im really anxious about the meeting tomorrow. had a sandwich in the car and a redbull. ill probably lie on the floor for a bit.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "neck"
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "two body parts, headache, anxiety; food not listed"
+ },
+ {
+  "text": "Wat een dag. Hoofdpijn, misselijk, zo moe dat ik bijna in slaap viel achter het stuur en dan ook nog hooikoorts met tranende ogen en snot. Ik ben ff naar de apotheek geweest voor tabletten. Daarna maar op de bank gaan liggen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "four categories; pharmacy visit not listed"
+ },
+ {
+  "text": "calf is really tight and sore after i tweaked it running hills, my right knee is aching too, and im bloated like a balloon. been feeling pretty low as well, just flat and weepy for no reason. ate a big pasta dinner so maybe thats the bloating. went for a 5k this morning anyway.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "calf"
+   },
+   {
+    "domain": "pain",
+    "part": "knee"
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "tweaked calf = injury, knee ache = pain, bloating, low mood; food/run not listed"
+ },
+ {
+  "text": "great day today, slept like a log, ran 5k before work and had a big breakfast. blood pressure at the chemist was 120 over 80, all normal. feeling pretty good about things for once.",
+  "lang": "en",
+  "complaints": [],
+  "why": "all fine; normal reading"
+ },
+ {
+  "text": "Hoe voeg ik een nieuwe notitie toe in de app? En kan ik mn eerdere berichten ook ergens terugzien?",
+  "lang": "nl",
+  "complaints": [],
+  "why": "app questions"
+ },
+ {
+  "text": "no headache today, knee is fine now, slept well, had two coffees and a bagel. kind of a boring entry honestly but a good one.",
+  "lang": "en",
+  "complaints": [],
+  "why": "all negated or gone; food/coffee"
+ },
+ {
+  "text": "Lekker geslapen en geen last meer van mn rug. Vandaag 10 km gelopen en daarna pannenkoeken gegeten met de kinderen. Alles goed!",
+  "lang": "nl",
+  "complaints": [],
+  "why": "gone/negated, run, food"
+ },
+ {
+  "text": "took my vitamin d and my usual allergy tablet this morning, nothing else to report. does the app remind me to log in the evenings or do i have to remember",
+  "lang": "en",
+  "complaints": [],
+  "why": "medicine taken + app question"
+ }
+]

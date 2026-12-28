@@ -1,0 +1,17 @@
+{
+  "_about": "Thresholds for tool/patterns/score_trial.py --gate. A run is named after its folder (model, rules, ...); runs not listed under planted_found_min use the model threshold.",
+  "planted_found_min": {"model": 0.8, "rules": 0.6},
+  "control_false_links_max": 0,
+  "control_links_counted": "ever",
+  "confound_split_max": 0,
+  "save_p95_ms_max": 300,
+  "questions_per_entry_max": 2,
+  "questions_not_counted": ["alarmNow", "addToList"],
+  "wording_fail_kinds": ["banned word", "tally/ordinal in headline", "condition name", "phone number"],
+  "link_flicker_max": 0,
+  "quick": {
+    "personas": ["a_office_water", "e_nl_dizzy_meal", "f_control", "g_alcohol_mood_lag", "j_nl_longrun_calf", "n_nl_confound_pizza_beer"],
+    "max_entries": 15,
+    "run": "rules"
+  }
+}

@@ -1,0 +1,869 @@
+[
+ {
+  "text": "Mn onderrug zeurt al drie dagen, vooral 's ochtends als ik opsta, en na lang zitten wordt het erger. Het trekt ook een beetje door naar mn bil.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "radiating = one"
+ },
+ {
+  "text": "Echt kapot vandaag. Slecht geslapen, drie keer wakker, en nu zo moe dat ik mn ogen amper open kan houden.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "poor sleep plus tiredness = one sleep problem"
+ },
+ {
+  "text": "Keel doet pijn, ik moet hoesten en mn neus zit dicht. Denk dat ik verkouden ben.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "one cold, several symptoms"
+ },
+ {
+  "text": "Mn linkerknie is dik na het voetballen, ik kan hem niet goed buigen en traplopen doet zeer. Ik ben gisteren gevallen op het veld.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "knee"
+   }
+  ],
+  "why": "one fall injury, several symptoms"
+ },
+ {
+  "text": "Hoofdpijn sinds vanmiddag, kloppend aan mn slaap en het wordt erger bij licht. Heb er al de hele dag last van.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "one headache, several clauses"
+ },
+ {
+  "text": "Uitslag op mn armen, het jeukt als een gek, en het is rood en ruw. Zit er al een week.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   }
+  ],
+  "why": "one rash with itch"
+ },
+ {
+  "text": "Last van mn maag: krampen, opgeblazen en ik moest twee keer naar de wc met diarree. Denk iets verkeerds gegeten.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "one digestive episode"
+ },
+ {
+  "text": "Mn hart bonkt ineens heel snel, soms een paar minuten, en ik voel druk op mn borst erbij.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "heart",
+    "part": null
+   }
+  ],
+  "why": "palpitations plus chest pressure = one heart complaint"
+ },
+ {
+  "text": "my right shoulder has been aching for days, its stiff in the morning, clicks when i lift my arm and sore at night when i lie on it",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   }
+  ],
+  "why": "one shoulder problem"
+ },
+ {
+  "text": "Rolled my ankle on the curb last night, its swollen and bruised and hurts to put weight on it, hoping it settles by the weekend",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "ankle"
+   }
+  ],
+  "why": "one ankle injury"
+ },
+ {
+  "text": "so stressed about work lately, cant switch off, keep worrying about the deadline and feel on edge all day",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "one stress problem"
+ },
+ {
+  "text": "Sore throat since monday, now coughing and my nose is blocked, bit of a temperature too. Classic cold i guess",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   }
+  ],
+  "why": "one cold"
+ },
+ {
+  "text": "had terrible lower back pain which shoots down my left leg when i sit too long, worse after driving",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "radiating = one at source"
+ },
+ {
+  "text": "Didnt sleep at all, lay awake till 4, woke up at 6 and been exhausted all day",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "insomnia plus exhaustion = one sleep"
+ },
+ {
+  "text": "Feeling nauseous since lunch, stomach cramps, been to the toilet three times with the runs",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "one digestive episode"
+ },
+ {
+  "text": "Goede dag vandaag! Heb 5 km gelopen en daarna een koffie gedronken. Voel me prima.",
+  "lang": "nl",
+  "complaints": [],
+  "why": "run and coffee are not complaints"
+ },
+ {
+  "text": "Quick question, how do I export my entries to PDF? Cant find the button",
+  "lang": "en",
+  "complaints": [],
+  "why": "app question"
+ },
+ {
+  "text": "Geen hoofdpijn meer, knie is weer helemaal goed en ik heb heerlijk geslapen.",
+  "lang": "nl",
+  "complaints": [],
+  "why": "all negated or gone"
+ },
+ {
+  "text": "slept great, ran 5k this morning, had two coffees, bp reading was 120/80 so all normal",
+  "lang": "en",
+  "complaints": [],
+  "why": "normal reading, food, exercise"
+ },
+ {
+  "text": "Kan ik mijn dagboek ook delen met mn huisarts? Of moet ik dat uitprinten?",
+  "lang": "nl",
+  "complaints": [],
+  "why": "app question"
+ },
+ {
+  "text": "Mn rug en schouder doen allebei zeer sinds ik die verhuisdozen heb gesjouwd.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   }
+  ],
+  "why": "separate body parts = two"
+ },
+ {
+  "text": "Hoofdpijn en ik voel me misselijk, denk dat ik te weinig gedronken heb.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "different categories"
+ },
+ {
+  "text": "Waarschijnlijk shin splints aan mn linkerscheen van het hardlopen, en mn achillespees voelt ook strak. Vandaag wel 8 km gedaan.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "shin"
+   },
+   {
+    "domain": "pain",
+    "part": "achilles"
+   }
+  ],
+  "why": "shin splints = injury, achilles separate; run is not a complaint"
+ },
+ {
+  "text": "Ben zo moe, slaap al weken slecht. En ik zit echt in een dip, alles voelt zwaar.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "sleep and low mood"
+ },
+ {
+  "text": "Verkouden en hoesten, en ook nog diarree sinds gisteren. Wat een week.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "different categories"
+ },
+ {
+  "text": "Gevallen met de fiets: mn linkerpols is dik en mn knie is geschaafd en doet zeer.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "wrist"
+   },
+   {
+    "domain": "injury",
+    "part": "knee"
+   }
+  ],
+  "why": "two injured parts"
+ },
+ {
+  "text": "Amai, ik heb zo'n last van mn keel en ik ben echt moe. Geen koorts gelukkig.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "sore throat plus tiredness; fever negated"
+ },
+ {
+  "text": "Huid op mn handen is zo droog en rood, jeukt vreselijk. En mn nek is stijf van het bureauwerk.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "neck"
+   }
+  ],
+  "why": "skin and neck pain"
+ },
+ {
+  "text": "k heb ff last van mn hart, gaat soms ineens zo snel kloppen. Ook veel stress op mn werk.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "heart",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "palpitations and stress"
+ },
+ {
+  "text": "Pijn in mn heup en mn onderrug als ik lang sta op mn werk in de zorg. Dubbele dienst gehad.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "hip"
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   }
+  ],
+  "why": "two body parts"
+ },
+ {
+  "text": "Ik heb last van de bijwerkingen van mn nieuwe pillen, mn mond is zo droog. En ik heb pijn in mn knie.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "medication",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "knee"
+   }
+  ],
+  "why": "side effect plus knee pain"
+ },
+ {
+  "text": "Hooikoorts is weer begonnen, niezen en tranende ogen. En mn nek zit vast.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "neck"
+   }
+  ],
+  "why": "hay fever one; neck separate"
+ },
+ {
+  "text": "Back's killing me and my neck is stiff too, think its the new mattress",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "pain",
+    "part": "neck"
+   }
+  ],
+  "why": "two body parts"
+ },
+ {
+  "text": "got a banging headache and i feel sick, might be the heat",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "different categories"
+ },
+ {
+  "text": "Twisted my knee playing five-a-side on wednesday and its still sore. Also have a rash on my arm thats really itchy",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "knee"
+   },
+   {
+    "domain": "skin",
+    "part": null
+   }
+  ],
+  "why": "past injury still there plus rash"
+ },
+ {
+  "text": "Anxious about the exam tomorrow, heart racing and hands shaking",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "heart",
+    "part": null
+   }
+  ],
+  "why": "anxiety and racing heart"
+ },
+ {
+  "text": "caught a cold off my kids, runny nose and cough. totally knackered as well, been up with the baby every night",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "cold and fatigue"
+ },
+ {
+  "text": "No headache today thank god. Stomach is bloated though and my shoulder aches from the gym",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   }
+  ],
+  "why": "headache negated"
+ },
+ {
+  "text": "pulled my hamstring sprinting for the bus and strained my calf too, bit of a state",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "hamstring"
+   },
+   {
+    "domain": "injury",
+    "part": "calf"
+   }
+  ],
+  "why": "two strained muscles"
+ },
+ {
+  "text": "My elbow aches and my wrist hurts when i type, been coding 10 hours a day. Took ibuprofen.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "elbow"
+   },
+   {
+    "domain": "pain",
+    "part": "wrist"
+   }
+  ],
+  "why": "two parts; taking medicine not a complaint"
+ },
+ {
+  "text": "Feeling really low this week and cant sleep properly, up at 3 every night. Had three coffees yesterday though",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "low mood and insomnia; coffee ignored"
+ },
+ {
+  "text": "Ive got hives on my legs after the new detergent and my chest feels tight sometimes",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "heart",
+    "part": null
+   }
+  ],
+  "why": "hives and chest discomfort"
+ },
+ {
+  "text": "Night shift again, exhausted, and my feet are killing me from standing all night",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "foot"
+   }
+  ],
+  "why": "exhaustion and foot pain"
+ },
+ {
+  "text": "Asthma playing up with the cold air, wheezy at night. And i got a bad migraine yesterday, still groggy today",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "asthma and migraine still lingering"
+ },
+ {
+  "text": "Statin is giving me muscle aches all over, annoying. Also my blood pressure reading this morning was 165/100",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "medication",
+    "part": null
+   },
+   {
+    "domain": "heart",
+    "part": null
+   }
+  ],
+  "why": "side effect and high BP reading"
+ },
+ {
+  "text": "Wat een week. Hoofdpijn, mn nek zit vast en ik slaap beroerd. Gelukkig geen koorts.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "neck"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "three categories; fever negated"
+ },
+ {
+  "text": "Na de halve marathon: mn knie zeurt, mn hiel doet zeer en ik ben helemaal leeg, zo moe. 21 km gelopen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "knee"
+   },
+   {
+    "domain": "pain",
+    "part": "heel"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "two parts plus fatigue; run itself ignored"
+ },
+ {
+  "text": "Verkouden met zere keel, mn maag speelt op en ik voel me erg gespannen door mn scriptie.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "cold one complaint; stomach; stress"
+ },
+ {
+  "text": "Opa hier (72). Mn rug en mn heupen doen pijn in de ochtend en ik ben duizelig als ik opsta. De pillen slik ik trouwens netjes.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "pain",
+    "part": "hip"
+   },
+   {
+    "domain": "headache",
+    "part": null
+   }
+  ],
+  "why": "dizziness = headache domain; taking pills not a complaint"
+ },
+ {
+  "text": "Verbrand op het strand: mn rug is rood en pijnlijk. Verder voel ik me zo down en ik ben misselijk van de hitte.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "skin",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   }
+  ],
+  "why": "sunburn = skin; low mood; nausea"
+ },
+ {
+  "text": "had a rough weekend. headache, sore throat and my knees are stiff from the hike",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "knee"
+   }
+  ],
+  "why": "three categories"
+ },
+ {
+  "text": "Baby kept me up all night so im wrecked, my back is aching from carrying her and i feel really overwhelmed and tearful",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "sleep, back, mood"
+ },
+ {
+  "text": "slipped on the ice, landed on my wrist, its swollen. Also my hip is bruised and im feeling pretty shaken and anxious about going out",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "injury",
+    "part": "wrist"
+   },
+   {
+    "domain": "injury",
+    "part": "hip"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "two injuries plus anxiety"
+ },
+ {
+  "text": "Nausea all morning, then diarrhoea, now a banging headache and an itchy rash on my stomach. No fever and had only toast.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "skin",
+    "part": null
+   }
+  ],
+  "why": "nausea+diarrhoea one; fever negated; toast ignored"
+ },
+ {
+  "text": "Day 4 of the new meds, side effects are dizziness and dry mouth. My shoulder is sore since the weekend and i barely slept.",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "medication",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "side effects one medication complaint"
+ },
+ {
+  "text": "Runner here. Calf feels tight, achilles is sore on the left, and my right knee twinged going downhill. Did 10 miles anyway",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "calf"
+   },
+   {
+    "domain": "pain",
+    "part": "achilles"
+   },
+   {
+    "domain": "pain",
+    "part": "knee"
+   }
+  ],
+  "why": "three separate parts"
+ },
+ {
+  "text": "Mum of three, house is chaos. Constant headache, shoulders like rocks, and i cried in the car today for no reason. At least no cough anymore",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "cough gone so excluded"
+ },
+ {
+  "text": "Allez, mijn nek en mijn schouders zijn echt stijf, ik heb schrik dat ik een burn-out ga krijgen, en 's nachts ben ik drie keer wakker.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "pain",
+    "part": "neck"
+   },
+   {
+    "domain": "pain",
+    "part": "shoulder"
+   },
+   {
+    "domain": "mental",
+    "part": null
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   }
+  ],
+  "why": "two parts plus worry plus waking"
+ },
+ {
+  "text": "Zo'n rotdag. Mn hoofd bonkt, mn buik is van slag, ik hoest de longen uit mn lijf en mn enkel is nog dik van vorige week gevallen.",
+  "lang": "nl",
+  "complaints": [
+   {
+    "domain": "headache",
+    "part": null
+   },
+   {
+    "domain": "digestive",
+    "part": null
+   },
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "injury",
+    "part": "ankle"
+   }
+  ],
+  "why": "four categories; ankle injury still there"
+ },
+ {
+  "text": "Awful week: flu symptoms with fever and a cough, my back aches, i cant sleep through the night and im so anxious about falling behind at uni. Had a paracetamol",
+  "lang": "en",
+  "complaints": [
+   {
+    "domain": "respiratory",
+    "part": null
+   },
+   {
+    "domain": "pain",
+    "part": "back"
+   },
+   {
+    "domain": "sleep",
+    "part": null
+   },
+   {
+    "domain": "mental",
+    "part": null
+   }
+  ],
+  "why": "flu one; paracetamol ignored"
+ }
+]

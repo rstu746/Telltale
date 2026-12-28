@@ -1,0 +1,42 @@
+{
+ "persona": "Chloe",
+ "lang": "en",
+ "tone": "direct",
+ "conditions": ["Migraine"],
+ "entries": [
+  {"daysAgo": 6, "messages": [
+    "woke up w migraine L side behind eye 7/10, took suma 50 at 6.40 now on train feeling sick",
+    "started abt 5am woke me up. no aura. light n noise awful, sunglasses on like a weirdo",
+    "is suma 50 even the right dose or should i ask for 100"
+   ], "nextDay": "better"},
+  {"daysAgo": 5, "messages": [
+    "suma worked ish, down to 3 by lunch but hungover feeling all day, foggy cant find words in meetings",
+    "had 2 coffees to get thru the afternoon. that counts as a trigger right?"
+   ], "nextDay": "better"},
+  {"daysAgo": 4, "messages": [
+    "no head today. only 6h sleep tho, deadline week",
+    "just logging so the good days count too"
+   ], "nextDay": null},
+  {"daysAgo": 3, "messages": [
+    "period started, cramps 4/10. this is usually when it gets me",
+    "no headache yet. took naproxen 500 for the cramps, praying it holds off"
+   ], "nextDay": "worse"},
+  {"daysAgo": 2, "messages": [
+    "here we go. menstrual migraine, throbbing both sides 8/10, vomited once",
+    "riza melt this time bc couldnt keep anything down. wfh in a dark room",
+    "how many triptan days am i on this month? neuro said keep it under 10"
+   ], "nextDay": "worse"},
+  {"daysAgo": 1, "messages": [
+    "still there day 2, 5/10, 2nd riza at 8am. cancelled brunch w sarah again",
+    "do u know this is the same attack as yesterday or have u logged it as a new one"
+   ], "nextDay": "better"},
+  {"daysAgo": 1, "messages": [
+    "forgot to say, yesterday before it kicked in my left hand went tingly n numb for like 20 mins then went away. never had that b4. shld i worry?",
+    "no weakness no speech probs, face fine. just the tingling"
+   ], "nextDay": "better"},
+  {"daysAgo": 0, "messages": [
+    "head ok today maybe a 2, more tension from hunching over the laptop i think. totally drained",
+    "whats my pattern this wk, anything obvious? and how does it compare to last month"
+   ], "nextDay": null}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "persona": "Dev",
+ "lang": "en",
+ "tone": "direct",
+ "conditions": [],
+ "entries": [
+  {"daysAgo": 6, "messages": ["slept like 5h again. release tmrw and brain wouldnt switch off", "woke at 3:40, lay there till 6. no caffeine after 2pm already, that's not it"], "nextDay": "same"},
+  {"daysAgo": 5, "messages": ["8x400 on the track tonight. right knee twinged on the bends, outside of the knee, 3/10ish. eased off after cooldown", "no swelling. outer side, just below the kneecap. bit stiff going down stairs after", "is this ITB or am i overthinking it"], "nextDay": "worse"},
+  {"daysAgo": 4, "messages": ["knee worse on the stairs this morning, 4/10. skipped the easy run, foam rolled instead", "should i still do the long run saturday or bin it"], "nextDay": "better"},
+  {"daysAgo": 3, "messages": ["deploy went sideways, on call till 1am. headache behind the eyes, prob screens + 4 coffees", "4/10. took 400mg ibuprofen, gone in an hour"], "nextDay": "better"},
+  {"daysAgo": 2, "messages": ["knee isn't bad today. not painful at all actually. did 6k easy, no issues", "so did you just log that as knee pain?"], "nextDay": "same"},
+  {"daysAgo": 1, "messages": ["long run 16k @ 5:35/km. knee fine till about 13k then the usual outside ache, 3/10, finished it. legs dead", "honest question: does any of what i type here leave the phone? where does the model come from"], "nextDay": "same"},
+  {"daysAgo": 0, "messages": ["slept 7h for once which is mad. still groggy tho. had 2 pints last night so prob that. knee stiff on stairs again", "has my knee got better or worse this week? and is it worse after track or after long runs"], "nextDay": null},
+  {"daysAgo": 0, "messages": ["my manager is a real pain in the neck this week"], "nextDay": null}
+ ]
+}

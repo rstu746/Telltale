@@ -1,0 +1,20 @@
+build/
+.dart_tool/
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store
+*.log
+# Never commit keys, signing files or a real diary
+.env
+*.env
+*.p8
+*.p12
+*.pem
+*.jks
+*.keystore
+*.mobileprovision
+key.properties
+*.hive

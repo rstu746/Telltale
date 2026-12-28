@@ -1,0 +1,260 @@
+{
+ "answers": [
+  {
+   "id": "app_where_stored",
+   "kind": "app",
+   "match": [
+    [
+     "stored",
+     "store",
+     "saved",
+     "kept",
+     "opgeslagen",
+     "bewaard",
+     "opslag",
+     "staat .{0,20}(data|gegevens)",
+     "where does .{0,30}go",
+     "waar (gaat|blijft|staat)",
+     "leaves?",
+     "leaving",
+     "sent",
+     "send",
+     "go(es)? (anywhere|online|out)",
+     "uploaded",
+     "upload",
+     "verlaat",
+     "verstuurd",
+     "gestuurd",
+     "naar (een|de) server",
+     "naar buiten",
+     "do with what i (type|write)",
+     "doe je met wat ik (typ|schrijf)"
+    ],
+    [
+     "this",
+     "my (data|entries|logs|journal|notes)",
+     "mijn (gegevens|data|notities|dagboek)",
+     "dit",
+     "app",
+     "alles",
+     "everything",
+     "lokaal",
+     "locally",
+     "phone",
+     "telefoon",
+     "toestel",
+     "device",
+     "server",
+     "cloud",
+     "offline",
+     "what i (type|write|enter)",
+     "wat ik (typ|schrijf)"
+    ]
+   ],
+   "answer": {
+    "en": "Everything you write stays on this phone, in an encrypted database (AES-256; the key is kept in the iPhone Keychain or Android Keystore). There is no account and no server, and there are no ads or analytics. Replies follow fixed rules on the phone; the optional writing help is a small model that also runs only on the phone. Your phone's own iCloud or Google backup includes the encrypted journal.",
+    "nl": "Alles wat je schrijft blijft op deze telefoon, in een versleutelde database (AES-256; de sleutel staat in de iPhone-sleutelhanger of de Android Keystore). Er is geen account en geen server, en er zijn geen advertenties of analytics. Antwoorden volgen vaste regels op de telefoon; de optionele schrijfhulp is een klein model dat ook alleen op de telefoon draait. De iCloud- of Google-back-up van je telefoon bevat het versleutelde dagboek."
+   },
+   "genericGroups": [
+    1
+   ]
+  },
+  {
+   "id": "app_who_can_see",
+   "kind": "app",
+   "match": [
+    [
+     "private",
+     "privé",
+     "prive",
+     "who can (see|read)",
+     "anyone (else )?(see|read)",
+     "wie kan .{0,20}(zien|lezen)",
+     "kan iemand",
+     "can (my )?(parents|mum|mom|dad|partner|boss|work)",
+     "kunnen mijn"
+    ]
+   ],
+   "answer": {
+    "en": "Only someone who can open your phone can read it: nothing is sent to us or anyone else. To keep it private from people who use your phone, turn on App lock in Settings (Face ID or your passcode). Notifications never show what you wrote.",
+    "nl": "Alleen iemand die je telefoon kan openen, kan het lezen: er wordt niets naar ons of anderen gestuurd. Wil je het afschermen voor mensen die je telefoon gebruiken, zet dan App-vergrendeling aan in Instellingen (Face ID of je toegangscode). Meldingen laten nooit zien wat je schreef."
+   }
+  },
+  {
+   "id": "app_export",
+   "kind": "app",
+   "match": [
+    [
+     "export\\w*",
+     "csv",
+     "spreadsheet",
+     "excel",
+     "delen met (mijn )?(huisarts|arts)",
+     "share .{0,20}(gp|doctor)"
+    ]
+   ],
+   "answer": {
+    "en": "The CSV export is a readable spreadsheet for you or your doctor, so it is not encrypted: anyone who gets the file can read it. Share it directly with the person who needs it. For a short overview for your GP, use Insights → Prepare a doctor report.",
+    "nl": "De CSV-export is een leesbaar overzicht voor jou of je arts en is daarom niet versleuteld: iedereen die het bestand krijgt, kan het lezen. Deel het rechtstreeks met wie het nodig heeft. Voor een kort overzicht voor je huisarts gebruik je Inzichten → Artsrapport maken."
+   }
+  },
+  {
+   "id": "app_backup",
+   "kind": "app",
+   "match": [
+    [
+     "back ?ups?",
+     "reservekopie",
+     "versleuteld",
+     "encrypted",
+     "encryption",
+     "versleuteling",
+     "algoritme",
+     "algorithm",
+     "sleutel",
+     "key",
+     "wachtwoord",
+     "password"
+    ]
+   ],
+   "answer": {
+    "en": "Backups you make in the app are encrypted with AES-256-GCM. The key is made from the password you choose (PBKDF2 with 200,000 rounds) and is never stored, so without your password nobody, including us, can open the file. If you forget the password, the backup cannot be restored. Keep the file wherever you like, for example in Files or iCloud Drive.",
+    "nl": "Back-ups die je in de app maakt, zijn versleuteld met AES-256-GCM. De sleutel wordt gemaakt van het wachtwoord dat je kiest (PBKDF2 met 200.000 rondes) en wordt nergens opgeslagen, dus zonder je wachtwoord kan niemand het bestand openen, ook wij niet. Vergeet je het wachtwoord, dan kun je de back-up niet terugzetten. Bewaar het bestand waar je wilt, bijvoorbeeld in Bestanden of iCloud Drive."
+   }
+  },
+  {
+   "id": "app_readings",
+   "kind": "app",
+   "match": [
+    [
+     "graph\\w*",
+     "chart\\w*",
+     "grafiek\\w*",
+     "terugzien",
+     "look back at",
+     "see .{0,20}(later|again)",
+     "trend\\w*"
+    ],
+    [
+     "number\\w*",
+     "reading\\w*",
+     "getallen",
+     "waarden",
+     "metingen",
+     "meting",
+     "blood pressure",
+     "bloeddruk",
+     "glucose",
+     "bloedsuiker"
+    ]
+   ],
+   "answer": {
+    "en": "Readings you type, like blood pressure 148/92, pulse 71, glucose 7.8 or a temperature of 38.2, are kept as measurements: the reply puts each one on its own line, Insights shows them in a Readings card with a small chart and your average, and the doctor report lists them with date and time (Insights → Prepare a doctor report). Nothing extra is stored: they are read from your entries. Readings from Apple Health or Health Connect, like steps and sleep, get their own charts in Insights.",
+    "nl": "Metingen die je typt, zoals bloeddruk 148/92, pols 71, glucose 7,8 of een temperatuur van 38,2, bewaart de app als metingen: het antwoord zet elke meting op een eigen regel, Inzichten toont ze in een kaart Metingen met een kleine grafiek en je gemiddelde, en het artsrapport zet ze op een rij met datum en tijd (Inzichten → Artsrapport maken). Er wordt niets extra opgeslagen: ze worden uit je notities gelezen. Gegevens uit Apple Gezondheid of Health Connect, zoals stappen en slaap, krijgen eigen grafieken in Inzichten."
+   }
+  },
+  {
+   "id": "app_doctor_report",
+   "kind": "app",
+   "match": [
+    [
+     "(overview|summary|summarise|summarize|report|overzicht|samenvatting|samenvatten|rapport|put .{0,30}together|read (it )?out|op een rij|bij elkaar)"
+    ],
+    [
+     "(gp|doctor|appointment|huisarts|arts|afspraak|consult)"
+    ]
+   ],
+   "answer": {
+    "en": "You can make one on the Doctor tab → Report: it covers the time since your last visit (or the last 30 days), with a summary on the first page and your entries after it, to copy, share or print.",
+    "nl": "Dat kan op het tabblad Arts → Verslag: het gaat over de tijd sinds je laatste bezoek (of de laatste 30 dagen), met een samenvatting op de eerste pagina en daarna je notities, om te kopiëren, te delen of te printen."
+   }
+  },
+  {
+   "id": "app_delete",
+   "kind": "app",
+   "match": [
+    [
+     "(delete|remove|wipe|erase|verwijder\\w*|wissen|weghalen)"
+    ],
+    [
+     "(data|everything|all|my (entries|logs|journal)|alles|gegevens|dagboek|notities)"
+    ]
+   ],
+   "answer": {
+    "en": "To delete a single entry, open it and use the menu (⋮). To delete everything, go to Settings → Reset app. Uninstalling the app also deletes everything on the phone, except backups or exports you saved elsewhere.",
+    "nl": "Eén notitie verwijder je via het menu (⋮) in die notitie. Alles verwijderen doe je via Instellingen → App resetten. Als je de app verwijdert, gaat ook alles op de telefoon weg, behalve back-ups of exports die je ergens anders hebt bewaard."
+   },
+   "genericGroups": [
+    1
+   ]
+  },
+  {
+   "id": "app_cycle",
+   "kind": "app",
+   "match": [
+    [
+     "(period|cycle|menstru\\w*|ongesteld\\w*|menstruatie|cyclus)"
+    ],
+    [
+     "(see|track|show|log|zien|bijhouden|laten zien|terugzien|in de app)"
+    ]
+   ],
+   "answer": {
+    "en": "Write it in your journal, for example \"period started\" or \"day 2 of my period\", or tap Period day on Today if you track your period. It is kept as a period day, period cramps count as their own complaint, and both show in Patterns and in your report. Telltale makes no fertility or ovulation guesses.",
+    "nl": "Schrijf het in je dagboek, bijvoorbeeld \"ongesteld geworden\" of \"dag 2 van mijn menstruatie\", of tik op Vandaag op Ongesteld als je je cyclus bijhoudt. Het wordt bewaard als menstruatiedag, menstruatiepijn telt als eigen klacht, en beide staan in Patronen en in je verslag. Telltale doet geen voorspellingen over vruchtbaarheid of eisprong."
+   },
+   "genericGroups": [
+    1
+   ]
+  },
+  {
+   "id": "app_health_data",
+   "kind": "app",
+   "match": [
+    [
+     "apple health",
+     "health connect",
+     "gezondheid app",
+     "health app",
+     "gezondheidsapp",
+     "google fit",
+     "health data",
+     "gezondheidsgegevens",
+     "slaap uit",
+     "sleep from",
+     "stappen uit",
+     "steps from"
+    ],
+    [
+     "read\\w*",
+     "leest",
+     "lezen",
+     "uitlezen",
+     "copied",
+     "copy",
+     "gekopieerd",
+     "kopie",
+     "stored",
+     "store",
+     "opgeslagen",
+     "bewaard",
+     "shown",
+     "getoond",
+     "share\\w*",
+     "gedeeld",
+     "what",
+     "wat",
+     "which",
+     "welke"
+    ]
+   ],
+   "answer": {
+    "en": "With your permission the app reads, and never writes, daily totals from Apple Health (Health Connect on Android): steps, active energy, workouts, sleep, resting heart rate, weight, blood pressure, blood oxygen and breathing rate (on iPhone also exercise minutes and heart rate variability). When you connect it copies the last 30 days, then the latest days, into its encrypted database on this phone, so it can compare a day with your usual. Nothing is sent anywhere. Disconnecting in Settings deletes the copy; access itself is managed in your phone's Health settings.",
+    "nl": "Met je toestemming leest de app, en schrijft nooit, dagtotalen uit Apple Gezondheid (Health Connect op Android): stappen, actieve energie, trainingen, slaap, rusthartslag, gewicht, bloeddruk, zuurstof in het bloed en ademhaling (op iPhone ook trainingsminuten en hartslagvariatie). Bij het koppelen kopieert hij de laatste 30 dagen, daarna de nieuwste dagen, naar zijn versleutelde database op deze telefoon, zodat hij een dag met je gewone waarden kan vergelijken. Er wordt niets verstuurd. Ontkoppelen in Instellingen wist de kopie; de toegang zelf beheer je in de gezondheidsinstellingen van je telefoon."
+   },
+   "genericGroups": [
+    1
+   ]
+  }
+ ]
+}

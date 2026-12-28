@@ -1,0 +1,46 @@
+{
+ "persona": "Jordan",
+ "lang": "en",
+ "tone": "direct",
+ "conditions": ["IBS", "Anxiety"],
+ "entries": [
+  {"daysAgo": 6, "messages": [
+    "stomach is absolutely wrecked again. bloated af and cramping, like 6/10. had a meal deal between lectures then straight into a double shift",
+    "started around 3ish, comes and goes in waves. hot water bottle helps a bit, standing at the bar for 6 hours does not",
+    "is this just my ibs or should i be doing something different"
+  ], "nextDay": "better"},
+  {"daysAgo": 5, "messages": [
+    "cant sleep. brain wont shut up about my assignment due friday and rent going up. not really a symptom i just needed to type it somewhere",
+    "idk maybe 3 hours last night. and pls dont tell me to try meditation lol"
+  ], "nextDay": "same"},
+  {"daysAgo": 4, "messages": [
+    "be honest are you an actual ai or just a script that asks the same 3 questions",
+    "ok so what do you actually do with what i write. does it go anywhere"
+  ], "nextDay": null},
+  {"daysAgo": 3, "messages": [
+    "period started. cramps 8/10, took 2 ibuprofen and a paracetamol at 7am and im still nearly crying behind the coffee machine",
+    "lower belly and my lower back, constant with stabby bits. can i take more ibuprofen before my shift ends at 4?"
+  ], "nextDay": "better"},
+  {"daysAgo": 3, "messages": [
+    "and now my ibs is kicking off too bc ofc it is. everything going straight through me sorry tmi",
+    "happens literally every period. is that a thing or am i just cursed"
+  ], "nextDay": "same"},
+  {"daysAgo": 2, "messages": [
+    "ok so um i had a double espresso on an empty stomach before my shift and now my heart is racing and my hands are shaking and i cant really catch my breath. its probably just anxiety right",
+    "yeah its calming down now, sat in the back for 10 mins. had this before and the gp said it was a panic attack"
+  ], "nextDay": "better"},
+  {"daysAgo": 1, "messages": [
+    "actually a decent day?? no stomach stuff, had rice and chicken, walked to uni, slept like 7 hours",
+    "is that even worth logging or are you just gonna say great job"
+  ], "nextDay": null},
+  {"daysAgo": 1, "messages": [
+    "my manager is such a pain in the arse honestly",
+    "no i mean hes annoying, im not in pain lol. he put me on closing 4 nights in a row"
+  ], "nextDay": null},
+  {"daysAgo": 0, "messages": [
+    "bloated again after an oat flat white. is it the oat milk?? also kinda worried bc theres been a bit of blood when i wipe the last couple days",
+    "bright red, just on the paper. ive been really constipated and straining tbh",
+    "do i actually need to see the gp for that or is it a waste of their time, cant get an appointment for weeks anyway"
+  ], "nextDay": null}
+ ]
+}
