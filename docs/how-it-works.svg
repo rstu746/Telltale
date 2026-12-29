@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">How Telltale works</title>
+<desc id="d">Writing, understanding, the receipt, the encrypted diary, patterns and reports all happen on the phone. Only model files come in, the App Store handles the plan, and files go out only when you share them.</desc>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A33"/></marker><marker id="headg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8E989F"/></marker></defs>
+<rect width="1200" height="760" rx="20" fill="#F4F1EA"/>
+<text x="40" y="56" font-size="28" font-weight="700" fill="#1F2A33">How Telltale works</text>
+<text x="40" y="86" font-size="15" fill="#55616B">Everything inside the dashed line happens on your phone. Nothing you write leaves it unless you share it.</text>
+<rect x="28" y="112" width="826" height="600" rx="26" fill="#FFFDF8" stroke="#2F7D78" stroke-width="2.5" stroke-dasharray="10 7"/>
+<text x="52" y="144" font-size="12.5" font-weight="700" letter-spacing="2" fill="#2F7D78">YOUR PHONE</text>
+<rect x="52" y="160" width="174" height="150" rx="14" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1.5"/>
+<path d="M66 160 H212 A14 14 0 0 1 226 174 V166 H52 V174 A14 14 0 0 1 66 160 Z" fill="#2F7D78"/>
+<text x="68" y="194" font-size="16" font-weight="700" fill="#1F2A33">1 · Write one line</text>
+<text x="68" y="218" font-size="13.5" fill="#55616B">Type it or say it.</text>
+<text x="68" y="237" font-size="13.5" fill="#55616B">Speech becomes text</text>
+<text x="68" y="256" font-size="13.5" fill="#55616B">on the phone itself.</text>
+<rect x="252" y="160" width="174" height="150" rx="14" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1.5"/>
+<path d="M266 160 H412 A14 14 0 0 1 426 174 V166 H252 V174 A14 14 0 0 1 266 160 Z" fill="#2F7D78"/>
+<text x="268" y="194" font-size="16" font-weight="700" fill="#1F2A33">2 · Understand</text>
+<text x="268" y="218" font-size="13.5" fill="#55616B">Built-in rules sort it:</text>
+<text x="268" y="237" font-size="13.5" fill="#55616B">complaint, how bad,</text>
+<text x="268" y="256" font-size="13.5" fill="#55616B">body part, medicines.</text>
+<text x="268" y="275" font-size="13.5" fill="#55616B">Urgent words: help text.</text>
+<rect x="452" y="160" width="174" height="150" rx="14" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1.5"/>
+<path d="M466 160 H612 A14 14 0 0 1 626 174 V166 H452 V174 A14 14 0 0 1 466 160 Z" fill="#2F7D78"/>
+<text x="468" y="194" font-size="16" font-weight="700" fill="#1F2A33">3 · Check the receipt</text>
+<text x="468" y="218" font-size="13.5" fill="#55616B">See what was saved.</text>
+<text x="468" y="237" font-size="13.5" fill="#55616B">At most 2 questions;</text>
+<text x="468" y="256" font-size="13.5" fill="#55616B">the body map opens</text>
+<text x="468" y="275" font-size="13.5" fill="#55616B">to ask where.</text>
+<rect x="652" y="160" width="174" height="150" rx="14" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1.5"/>
+<path d="M666 160 H812 A14 14 0 0 1 826 174 V166 H652 V174 A14 14 0 0 1 666 160 Z" fill="#2F7D78"/>
+<text x="668" y="194" font-size="16" font-weight="700" fill="#1F2A33">4 · Encrypted diary</text>
+<text x="668" y="218" font-size="13.5" fill="#55616B">Saved with AES-256.</text>
+<text x="668" y="237" font-size="13.5" fill="#55616B">The key stays in the</text>
+<text x="668" y="256" font-size="13.5" fill="#55616B">Keychain / Keystore.</text>
+<text x="668" y="275" font-size="13.5" fill="#55616B">No account, no cloud.</text>
+<path d="M229 235 H248" fill="none" stroke="#1F2A33" stroke-width="2" marker-end="url(#head)"/>
+<path d="M429 235 H448" fill="none" stroke="#1F2A33" stroke-width="2" marker-end="url(#head)"/>
+<path d="M629 235 H648" fill="none" stroke="#1F2A33" stroke-width="2" marker-end="url(#head)"/>
+<rect x="52" y="368" width="174" height="140" rx="14" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1.5"/>
+<path d="M66 368 H212 A14 14 0 0 1 226 382 V374 H52 V382 A14 14 0 0 1 66 368 Z" fill="#B8935A"/>
+<text x="68" y="402" font-size="16" font-weight="700" fill="#1F2A33">Home &amp; History</text>
+<text x="68" y="426" font-size="13.5" fill="#55616B">Your days, counts and</text>
+<text x="68" y="445" font-size="13.5" fill="#55616B">what changed, exactly</text>
+<text x="68" y="464" font-size="13.5" fill="#55616B">as you wrote them.</text>
+<rect x="252" y="368" width="174" height="140" rx="14" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1.5"/>
+<path d="M266 368 H412 A14 14 0 0 1 426 382 V374 H252 V382 A14 14 0 0 1 266 368 Z" fill="#B8935A"/>
+<text x="268" y="402" font-size="16" font-weight="700" fill="#1F2A33">Pattern finder</text>
+<text x="268" y="426" font-size="13.5" fill="#55616B">Checks your own days</text>
+<text x="268" y="445" font-size="13.5" fill="#55616B">for links, with strict</text>
+<text x="268" y="464" font-size="13.5" fill="#55616B">statistics. Shows the</text>
+<text x="268" y="483" font-size="13.5" fill="#55616B">numbers, never a cause.</text>
+<rect x="452" y="368" width="174" height="140" rx="14" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1.5"/>
+<path d="M466 368 H612 A14 14 0 0 1 626 382 V374 H452 V382 A14 14 0 0 1 466 368 Z" fill="#B8935A"/>
+<text x="468" y="402" font-size="16" font-weight="700" fill="#1F2A33">Reports</text>
+<text x="468" y="426" font-size="13.5" fill="#55616B">A one-page report for</text>
+<text x="468" y="445" font-size="13.5" fill="#55616B">your appointment,</text>
+<text x="468" y="464" font-size="13.5" fill="#55616B">shared as a PDF.</text>
+<rect x="652" y="368" width="174" height="140" rx="14" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1.5"/>
+<path d="M666 368 H812 A14 14 0 0 1 826 382 V374 H652 V382 A14 14 0 0 1 666 368 Z" fill="#B8935A"/>
+<text x="668" y="402" font-size="16" font-weight="700" fill="#1F2A33">Reminders</text>
+<text x="668" y="426" font-size="13.5" fill="#55616B">Scheduled on the</text>
+<text x="668" y="445" font-size="13.5" fill="#55616B">phone, with generic</text>
+<text x="668" y="464" font-size="13.5" fill="#55616B">text only.</text>
+<path d="M739.0 310 V338 M139.0 338 H739.0" fill="none" stroke="#1F2A33" stroke-width="2"/>
+<path d="M139.0 338 V364" fill="none" stroke="#1F2A33" stroke-width="2" marker-end="url(#head)"/>
+<path d="M339.0 338 V364" fill="none" stroke="#1F2A33" stroke-width="2" marker-end="url(#head)"/>
+<path d="M539.0 338 V364" fill="none" stroke="#1F2A33" stroke-width="2" marker-end="url(#head)"/>
+<path d="M739.0 338 V364" fill="none" stroke="#1F2A33" stroke-width="2" marker-end="url(#head)"/>
+<text x="547.0" y="331" font-size="12" fill="#55616B">reads your diary</text>
+<rect x="52" y="548" width="374" height="140" rx="14" fill="#FBFAF7" stroke="#8E989F" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="68" y="582" font-size="16" font-weight="700" fill="#1F2A33">Phone health data · optional</text>
+<text x="68" y="606" font-size="13.5" fill="#55616B">Read only, from Apple Health or Health Connect:</text>
+<text x="68" y="625" font-size="13.5" fill="#55616B">sleep, steps, heart rate and workouts.</text>
+<text x="68" y="644" font-size="13.5" fill="#55616B">Shown on Home and used by the pattern finder.</text>
+<rect x="452" y="548" width="374" height="140" rx="14" fill="#FBFAF7" stroke="#8E989F" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="468" y="582" font-size="16" font-weight="700" fill="#1F2A33">Writing help · optional</text>
+<text x="468" y="606" font-size="13.5" fill="#55616B">A small language model (Gemma) running on the</text>
+<text x="468" y="625" font-size="13.5" fill="#55616B">phone. Writes the report's summary paragraph</text>
+<text x="468" y="644" font-size="13.5" fill="#55616B">and challenge ideas. Replies, sorting and</text>
+<text x="468" y="663" font-size="13.5" fill="#55616B">patterns never come from a model.</text>
+<path d="M339.0 548 V512" fill="none" stroke="#8E989F" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#headg)"/>
+<path d="M539.0 548 V512" fill="none" stroke="#8E989F" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#headg)"/>
+<rect x="892" y="160" width="280" height="150" rx="14" fill="#EAF0F2" stroke="#9AAAB4" stroke-width="1.5"/>
+<text x="908" y="194" font-size="16" font-weight="700" fill="#1F2A33">You share, if you want</text>
+<text x="908" y="218" font-size="13.5" fill="#55616B">Only when you choose it:</text>
+<text x="908" y="237" font-size="13.5" fill="#55616B">the PDF report, an encrypted</text>
+<text x="908" y="256" font-size="13.5" fill="#55616B">backup file or a CSV export,</text>
+<text x="908" y="275" font-size="13.5" fill="#55616B">through the share sheet.</text>
+<path d="M829 235 H888" fill="none" stroke="#1F2A33" stroke-width="2" marker-end="url(#head)"/>
+<rect x="892" y="368" width="280" height="140" rx="14" fill="#EAF0F2" stroke="#9AAAB4" stroke-width="1.5"/>
+<text x="908" y="402" font-size="16" font-weight="700" fill="#1F2A33">App Store</text>
+<text x="908" y="426" font-size="13.5" fill="#55616B">Free trial, then a plan.</text>
+<text x="908" y="445" font-size="13.5" fill="#55616B">Apple handles the payment;</text>
+<text x="908" y="464" font-size="13.5" fill="#55616B">no notes are sent.</text>
+<path d="M888 438 H830" fill="none" stroke="#1F2A33" stroke-width="2" marker-end="url(#head)" marker-start="url(#head)"/>
+<rect x="892" y="548" width="280" height="140" rx="14" fill="#EAF0F2" stroke="#9AAAB4" stroke-width="1.5"/>
+<text x="908" y="582" font-size="16" font-weight="700" fill="#1F2A33">Hugging Face</text>
+<text x="908" y="606" font-size="13.5" fill="#55616B">Public model files, downloaded</text>
+<text x="908" y="625" font-size="13.5" fill="#55616B">once, only if you turn on</text>
+<text x="908" y="644" font-size="13.5" fill="#55616B">writing help.</text>
+<path d="M888 618 H830" fill="none" stroke="#1F2A33" stroke-width="2" marker-end="url(#head)"/>
+<text x="892" y="736" font-size="13" font-weight="700" fill="#2F7D78">No account · no server · no ads · no tracking</text>
+<text x="40" y="738" font-size="12.5" fill="#55616B">Telltale is a diary, not a medical device.</text>
+</svg>

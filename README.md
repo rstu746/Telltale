@@ -22,6 +22,19 @@ number.
   anywhere.
 - Apple Health and Health Connect data is optional and read only.
 
+## How it works
+
+![How Telltale works: writing, sorting, the receipt, the encrypted diary, patterns and reports all happen on the phone. Only model files come in, the App Store handles the plan, and files go out only when you share them.](docs/how-it-works.svg)
+
+1. You write one line, typed or spoken. Built-in rules, not AI, sort it:
+   the complaint, how bad it is, the body part and any medicines.
+2. A receipt shows what was saved, with at most two questions. If you named
+   a body part, the body map opens to ask where.
+3. The entry is saved in an encrypted database on the phone. Home, History,
+   the pattern finder and the report all read from there.
+4. Only three things cross the edge of the phone: the public model files (if
+   you turn on writing help), the App Store plan, and files you choose to share.
+
 ## What it does
 
 - Sorts one line, typed or spoken, under the right complaint, in English or
