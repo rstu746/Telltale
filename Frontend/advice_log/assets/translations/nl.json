@@ -2963,6 +2963,21 @@
     "named_title": "{name} bijhouden?",
     "tick_parts": "Vink aan wat je wilt bijhouden.",
     "group_today": "{name} vandaag",
-    "finished_group": "Klaar: alles gedaan op {kept} van {total} dagen"
+    "finished_group": "Klaar: alles gedaan op {kept} van {total} dagen",
+    "done_today": "{n} van {total} gedaan vandaag",
+    "all_done": "alles gedaan vandaag, goed bezig!",
+    "part_done": "{name}: gedaan",
+    "part_so_far": "{name}: {amount} van {goal}",
+    "part_waiting": "{name}: wordt ingevuld zodra je gezondheidsapp het heeft",
+    "ask_litres": "Hoeveel heb je vandaag ongeveer gedronken?",
+    "ask_pages": "Heb je vandaag {goal} bladzijden of meer gelezen?",
+    "ask_goal": "Heb je vandaag {goal} gehaald bij “{name}”?",
+    "ask_minutes": "Hoeveel minuten heb je vandaag bewogen?",
+    "ask_eating": "Heb je je vandaag aan je eetplan gehouden?",
+    "other_amount": "Andere hoeveelheid…",
+    "show_all": "Alles tonen",
+    "show_less": "Minder tonen",
+    "from_entry": "ingevuld als je iets opschrijft",
+    "from_exercise": "ingevuld vanuit je beweging"
   }
 }

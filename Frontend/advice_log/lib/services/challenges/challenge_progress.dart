@@ -179,6 +179,17 @@ class ChallengeOffers {
   static Future<void> setModel(String id, Map<String, dynamic>? idea) =>
       _put(id, {..._of(id), 'm': idea ?? false});
 
+  /// The parts of a running challenge the user said no to under entry [id]
+  /// ("Not today"): not asked there again.
+  static Set<String> skipped(String id) => {
+    for (final p in _of(id)['skip'] as List? ?? const []) '$p',
+  };
+
+  static Future<void> skip(String id, String trackerId) => _put(id, {
+    ..._of(id),
+    'skip': [...skipped(id), trackerId],
+  });
+
   /// Whether the summary of finished challenge [trackerId] was put away.
   static bool summaryDone(String trackerId) =>
       state('finished|$trackerId') != null;

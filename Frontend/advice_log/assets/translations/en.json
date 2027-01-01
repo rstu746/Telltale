@@ -2963,6 +2963,21 @@
     "named_title": "Track {name}?",
     "tick_parts": "Tick the parts you want to track.",
     "group_today": "{name} today",
-    "finished_group": "Finished: everything kept on {kept} of {total} days"
+    "finished_group": "Finished: everything kept on {kept} of {total} days",
+    "done_today": "{n} of {total} done today",
+    "all_done": "all done today, well done!",
+    "part_done": "{name}: done",
+    "part_so_far": "{name}: {amount} of {goal}",
+    "part_waiting": "{name}: filled in when your health app has it",
+    "ask_litres": "About how much did you drink today?",
+    "ask_pages": "Did you read {goal} pages or more today?",
+    "ask_goal": "Did you reach {goal} for “{name}” today?",
+    "ask_minutes": "How many minutes did you exercise today?",
+    "ask_eating": "Did you keep to your eating plan today?",
+    "other_amount": "Other amount…",
+    "show_all": "Show all parts",
+    "show_less": "Show less",
+    "from_entry": "filled in when you write an entry",
+    "from_exercise": "filled in from your exercise"
   }
 }

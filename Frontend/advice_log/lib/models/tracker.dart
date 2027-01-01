@@ -18,6 +18,20 @@ enum TrackerKind {
       values.where((k) => k.name == id).firstOrNull ?? TrackerKind.count;
 }
 
+/// Where a challenge part gets its value from when the user does not note it
+/// by hand.
+enum TrackerAuto {
+  /// Done on a day with a journal entry.
+  entry,
+
+  /// The minutes of exercise that day: from the health app, logged on the
+  /// Exercise tab or written in an entry.
+  exercise;
+
+  static TrackerAuto? fromId(Object? id) =>
+      values.where((a) => a.name == id).firstOrNull;
+}
+
 /// A tracker the user made: something to note once a day with one tap,
 /// in their own words. Nothing is looked up or interpreted.
 class Tracker {
@@ -32,6 +46,7 @@ class Tracker {
     this.target,
     this.words = const [],
     this.group,
+    this.auto,
   });
 
   final String id;
@@ -61,6 +76,10 @@ class Tracker {
   /// Home shows its parts together; null for one on its own.
   final String? group;
 
+  /// Filled in by the app ([ChallengeAutofill]); null for one the user
+  /// notes. What the user sets by hand always stays.
+  final TrackerAuto? auto;
+
   bool get isChallenge => endDay != null;
 
   IconData get iconData => TrackerIcons.of(icon);
@@ -85,6 +104,7 @@ class Tracker {
     target: target ?? this.target,
     words: words ?? this.words,
     group: group ?? this.group,
+    auto: auto,
   );
 
   Map<String, dynamic> toJson() => {
@@ -98,6 +118,7 @@ class Tracker {
     'target': ?target,
     if (words.isNotEmpty) 'words': words,
     'group': ?group,
+    'auto': ?auto?.name,
   };
 
   static Tracker? fromJson(Object? json) {
@@ -128,6 +149,7 @@ class Tracker {
         final String g when g.isNotEmpty && g.length <= 40 => g,
         _ => null,
       },
+      auto: TrackerAuto.fromId(json['auto']),
     );
   }
 }

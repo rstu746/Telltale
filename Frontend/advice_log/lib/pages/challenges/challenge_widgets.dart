@@ -5,8 +5,10 @@ import 'package:advice_log/pages/plus/plus_page.dart';
 import 'package:advice_log/pages/trackers/today_trackers_card.dart';
 import 'package:advice_log/pages/trackers/tracker_page.dart';
 import 'package:advice_log/pages/trackers/tracker_widgets.dart';
+import 'package:advice_log/repositories/health_repository.dart';
 import 'package:advice_log/repositories/tracker_repository.dart';
 import 'package:advice_log/service_locator.dart';
+import 'package:advice_log/services/challenges/challenge_autofill.dart';
 import 'package:advice_log/services/challenges/challenge_finder.dart';
 import 'package:advice_log/services/challenges/challenge_progress.dart';
 import 'package:advice_log/services/days.dart';
@@ -16,6 +18,15 @@ import 'package:advice_log/theme.dart';
 import 'package:clock/clock.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
+
+part 'challenge_today.dart';
+
+/// Fills in what the app knows of the running challenges, after this frame.
+void _fillInSoon() => WidgetsBinding.instance.addPostFrameCallback((_) {
+  if (getIt.isRegistered<ChallengeAutofill>()) {
+    unawaited(getIt<ChallengeAutofill>().refresh());
+  }
+});
 
 String _number(BuildContext context, double n) =>
     TrackerSummary.number(n, context.locale.toString());
@@ -128,6 +139,8 @@ class _ChallengeEditorState extends State<ChallengeEditor> {
           ...widget.idea.words,
           ...ChallengeFinder.wordsOf(_nameText),
         }.toList(),
+        // Still filled in by the app, unless it counts something else now.
+        auto: _kind == widget.idea.kind ? widget.idea.auto : null,
       ),
     );
   }
@@ -274,6 +287,7 @@ class ChallengeOfferCard extends StatefulWidget {
     required this.entryId,
     required this.text,
     required this.day,
+    this.urgent = false,
   });
 
   final String entryId;
@@ -283,6 +297,9 @@ class ChallengeOfferCard extends StatefulWidget {
 
   /// The entry's day.
   final DateTime day;
+
+  /// The entry got an urgent-help message: nothing about challenges then.
+  final bool urgent;
 
   @override
   State<ChallengeOfferCard> createState() => _ChallengeOfferCardState();
@@ -303,8 +320,10 @@ class _ChallengeOfferCardState extends State<ChallengeOfferCard> {
   List<ChallengeIdea> _parts = const [];
   List<bool> _on = const [];
 
-  /// The parts of a running named challenge the entry names.
+  /// The parts of a running named challenge, for an entry of today;
+  /// [_groupNamed] when the entry names it.
   List<Tracker>? _runningGroup;
+  bool _groupNamed = false;
 
   TrackerRepository get _repo => getIt<TrackerRepository>();
 
@@ -322,11 +341,13 @@ class _ChallengeOfferCardState extends State<ChallengeOfferCard> {
   bool get _isToday => Days.start(widget.day) == Days.start(clock.now());
 
   void _load() {
-    if (!getIt.isRegistered<TrackerRepository>()) return;
+    if (widget.urgent || !getIt.isRegistered<TrackerRepository>()) return;
+    _fillInSoon();
     _state = ChallengeOffers.state(widget.entryId);
     if (_state != null) return;
     final now = clock.now();
     final made = ChallengeOffers.state('made|${widget.entryId}');
+    List<Tracker>? quiet;
     // A running challenge the entry talks about: offered for today only.
     if (_isToday) {
       final groups = <String, List<Tracker>>{};
@@ -339,14 +360,25 @@ class _ChallengeOfferCardState extends State<ChallengeOfferCard> {
         if (ChallengeFinder.mentionsGroup(title, widget.text) &&
             !parts.any((t) => t.id == made)) {
           _runningGroup = parts;
+          _groupNamed = true;
           return;
         }
+      }
+      for (final parts in groups.values) {
+        if (parts.any((t) => t.id == made)) continue;
+        if (ChallengeFinder.allMentioned(parts, widget.text).isNotEmpty) {
+          _runningGroup = parts;
+          return;
+        }
+        // Nothing to ask, but the entry itself is a part of it.
+        if (parts.any((t) => t.auto == TrackerAuto.entry)) quiet ??= parts;
       }
       final running = ChallengeFinder.mentioned(
         _repo
             .challenges(now: now)
             .where(
               (t) =>
+                  t.group == null &&
                   ChallengeProgress.covers(t, now) &&
                   _repo.valueOn(t.id) == null &&
                   // Not the one this entry just made.
@@ -363,7 +395,10 @@ class _ChallengeOfferCardState extends State<ChallengeOfferCard> {
     final lang = context.locale.languageCode;
     if (ChallengeFinder.named(widget.text, languageCode: lang) case final c?) {
       // Running already: nothing to start.
-      if (_repo.challenges(now: now).any((t) => t.group == c.title)) return;
+      if (_repo.challenges(now: now).any((t) => t.group == c.title)) {
+        _runningGroup = quiet;
+        return;
+      }
       final taken = {for (final t in _repo.all()) t.name.toLowerCase()};
       final parts = [
         for (final p in c.parts)
@@ -384,6 +419,7 @@ class _ChallengeOfferCardState extends State<ChallengeOfferCard> {
     _idea = _fresh(
       read.read ? ChallengeIdea.fromJson(read.idea) ?? rules : rules,
     );
+    if (_idea == null) _runningGroup = quiet;
     final engine = getIt.isRegistered<AiEngineRouter>()
         ? getIt<AiEngineRouter>().engine
         : null;
@@ -394,7 +430,10 @@ class _ChallengeOfferCardState extends State<ChallengeOfferCard> {
         ) async {
           await ChallengeOffers.setModel(widget.entryId, idea?.toJson());
           if (idea != null && mounted && _state == null) {
-            setState(() => _idea = _fresh(idea));
+            setState(() {
+              _idea = _fresh(idea);
+              if (_idea != null) _runningGroup = null;
+            });
           }
         }),
       );
@@ -428,13 +467,17 @@ class _ChallengeOfferCardState extends State<ChallengeOfferCard> {
     final c = _named;
     if (c == null || !_on.contains(true)) return;
     if (!await ensureCanLog(context, reason: 'trackers.reason')) return;
-    final now = clock.now();
+    // "Day 5 of 75 Hard": it began four days ago.
+    final now = Days.add(Days.start(clock.now()), 1 - c.dayNow);
     final made = [
       for (var i = 0; i < _parts.length; i++)
         if (_on[i]) _parts[i].toTracker(now, group: c.title),
     ];
     for (final t in made) {
       await _repo.save(t);
+    }
+    if (getIt.isRegistered<ChallengeAutofill>()) {
+      await getIt<ChallengeAutofill>().refresh();
     }
     await ChallengeOffers.setState('made|${widget.entryId}', made.first.id);
     await ChallengeOffers.setState(widget.entryId, 'added');
@@ -524,30 +567,11 @@ class _ChallengeOfferCardState extends State<ChallengeOfferCard> {
     if (_state != null) return const SizedBox.shrink();
 
     if (_runningGroup case final parts?) {
-      return _Box(
-        icon: Icons.flag_outlined,
-        title: 'challenges.group_today'.tr(
-          namedArgs: {'name': parts.first.group!},
-        ),
-        body: [
-          for (final t in parts)
-            TrackerRow(
-              tracker: t,
-              value: _repo.valueOn(t.id),
-              onChanged: () => setState(() {}),
-              onOpen: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) => TrackerPage(trackerId: t.id),
-                ),
-              ),
-            ),
-        ],
-        buttons: [
-          FilledButton.tonal(
-            onPressed: () => _close('noted'),
-            child: Text('challenges.put_away'.tr()),
-          ),
-        ],
+      return ChallengeTodayCard(
+        entryId: widget.entryId,
+        text: widget.text,
+        parts: parts,
+        onDone: _groupNamed ? () => _close('noted') : null,
       );
     }
 
@@ -600,12 +624,16 @@ class _ChallengeOfferCardState extends State<ChallengeOfferCard> {
     }
 
     if (_named case final c?) {
-      final end = Days.add(Days.start(clock.now()), c.days - 1);
+      final end = Days.add(Days.start(clock.now()), c.days - c.dayNow);
       return _Box(
         icon: Icons.flag_outlined,
         title: 'challenges.named_title'.tr(namedArgs: {'name': c.title}),
         lines: [
           challengeLength(context, c.days, end),
+          if (c.dayNow > 1)
+            'challenges.day_of'.tr(
+              namedArgs: {'day': '${c.dayNow}', 'total': '${c.days}'},
+            ),
           'challenges.tick_parts'.tr(),
         ],
         body: [
@@ -781,8 +809,31 @@ class _Box extends StatelessWidget {
 
 /// Home: each running challenge with its day, the run of kept days and
 /// one tap for today; a finished one with how it went, until put away.
-class ChallengesCard extends StatelessWidget {
+class ChallengesCard extends StatefulWidget {
   const ChallengesCard({super.key});
+
+  @override
+  State<ChallengesCard> createState() => _ChallengesCardState();
+}
+
+class _ChallengesCardState extends State<ChallengesCard> {
+  HealthRepository? _health;
+
+  @override
+  void initState() {
+    super.initState();
+    _fillInSoon();
+    // New workouts from the watch.
+    if (getIt.isRegistered<HealthRepository>()) {
+      _health = getIt<HealthRepository>()..updates.addListener(_fillInSoon);
+    }
+  }
+
+  @override
+  void dispose() {
+    _health?.updates.removeListener(_fillInSoon);
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -976,17 +1027,22 @@ class _Progress extends StatelessWidget {
   }
 }
 
+/// "goal 90 min · from your exercise", "from your entries".
 String? _goal(BuildContext context, Tracker t) {
   final goal = t.target;
-  if (goal == null || t.kind == TrackerKind.yesNo) return null;
-  return 'challenges.goal_short'.tr(
-    namedArgs: {
-      'goal': [
-        TrackerSummary.number(goal, context.locale.toString()),
-        if (t.unit.isNotEmpty) t.unit,
-      ].join(' '),
-    },
-  );
+  final parts = [
+    if (goal != null && t.kind != TrackerKind.yesNo)
+      'challenges.goal_short'.tr(
+        namedArgs: {
+          'goal': [
+            TrackerSummary.number(goal, context.locale.toString()),
+            if (t.unit.isNotEmpty) t.unit,
+          ].join(' '),
+        },
+      ),
+    if (t.auto case final a?) 'challenges.from_${a.name}'.tr(),
+  ];
+  return parts.isEmpty ? null : parts.join(' · ');
 }
 
 /// A named challenge on Home: its title and day, one tap per part for

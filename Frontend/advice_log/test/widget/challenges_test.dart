@@ -313,7 +313,7 @@ void main() {
     final boxes = tester.widgetList<Checkbox>(find.byType(Checkbox)).toList();
     expect(
       [for (final b in boxes) b.value],
-      [true, true, true, true, true, false],
+      [true, true, true, true, true, false, false],
     );
 
     // Leave out the outdoor workout; change the water to 3 L.

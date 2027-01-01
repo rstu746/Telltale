@@ -12,6 +12,10 @@ class TrackerRepository {
   static const String trackersKey = 'trackers';
   static const String valuesKey = 'trackerValues';
 
+  /// What the app filled in itself, as "tracker|day": value, so a value
+  /// the user changed by hand is told apart and left alone.
+  static const String autoKey = 'trackerAuto';
+
   /// The highest count a day can have: a slip of the thumb, not a record.
   static const int maxCount = 99;
 
@@ -102,6 +106,43 @@ class TrackerRepository {
   Future<void> _saveValues(List<TrackerValue> list) async {
     await Database.setSetting(valuesKey, [for (final v in list) v.toJson()]);
     _changed();
+  }
+
+  /// Fills in what the app knows: [found] per tracker id and day key, null
+  /// for nothing. A day the user set or cleared by hand stays as it is.
+  /// Returns whether anything changed.
+  Future<bool> fillIn(Map<String, Map<String, double?>> found) async {
+    final auto = <String, double>{
+      for (final e in (Database.getSetting<Map>(autoKey) ?? const {}).entries)
+        if (e.value is num) '${e.key}': (e.value as num).toDouble(),
+    };
+    final now = {for (final v in values()) '${v.trackerId}|${v.day}': v};
+    var changed = false;
+    for (final MapEntry(key: id, value: days) in found.entries) {
+      for (final MapEntry(key: day, :value) in days.entries) {
+        final key = '$id|$day';
+        final current = now[key]?.value;
+        if (current != auto[key] || current == value) continue;
+        changed = true;
+        if (value == null) {
+          now.remove(key);
+          auto.remove(key);
+        } else {
+          now[key] = TrackerValue(trackerId: id, day: day, value: value);
+          auto[key] = value;
+        }
+      }
+    }
+    if (!changed) return false;
+    final ids = {for (final t in all()) t.id};
+    await Future.wait([
+      Database.setSetting(autoKey, {
+        for (final e in auto.entries)
+          if (ids.contains(e.key.split('|').first)) e.key: e.value,
+      }),
+      _saveValues(now.values.toList()),
+    ]);
+    return true;
   }
 
   /// Notes [value] for [trackerId] on [day] (today); null clears the day.

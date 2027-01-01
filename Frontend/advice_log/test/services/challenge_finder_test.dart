@@ -291,11 +291,12 @@ void main() {
           'Pages read',
           'No alcohol',
           'Kept to my eating plan',
+          'Diary entry',
         ],
       );
       expect(
         [for (final p in c.parts) p.on],
-        [true, true, true, true, true, false],
+        [true, true, true, true, true, false, false],
       );
       final water = c.parts[2].idea;
       expect(
@@ -317,7 +318,13 @@ void main() {
       expect(c.title, '75 Soft');
       expect(
         [for (final p in c.parts) p.idea.name],
-        ['Training 45 min', 'Water', 'Bladzijden gelezen', 'Goed gegeten'],
+        [
+          'Training 45 min',
+          'Water',
+          'Bladzijden gelezen',
+          'Goed gegeten',
+          'Dagboek geschreven',
+        ],
       );
       expect(c.parts[1].idea.target, 3);
       expect(ChallengeFinder.signal('Starting 75 hard'), isTrue);

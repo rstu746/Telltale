@@ -34,6 +34,12 @@ import leaves the device unless you share it.
   (title, severity, symptoms, summary). Replies stream in as they are written.
 - **Safety**: emergency and crisis wording (EN/NL) shows an urgent-help banner
   and a fixed text that points to the local emergency number or a crisis line.
+- **Challenges**: write that you start one ("modified 75 Hard: 90 minutes
+  exercise, 3L water, 10 pages, diary every day") and your own list becomes
+  its parts. Later entries get a question per part they talk about; the
+  diary entry and exercise minutes fill in by themselves
+  (`services/challenges/`). It counts, it doesn't advise: nothing about
+  medicines, fasting, weight loss or calories.
 - **Journal**: search (titles, labels and message text), filter by category,
   grouped by month, swipe to delete.
 - **Insights**: 7/30/90 days: averages, mood & energy chart, logs by category,

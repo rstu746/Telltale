@@ -43,6 +43,8 @@ number.
 - Counts days, severity, readings and medicines, as you wrote them
 - Shows possible links in your notes, with the numbers behind them, and never
   as a cause
+- Keeps track of a challenge you set yourself, such as your own version of
+  75 Hard, from what you write and your synced exercise
 - Makes a report you can share as a PDF
 
 ## Why is it paid in the App Store?

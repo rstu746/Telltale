@@ -1076,6 +1076,7 @@ class _ChatPageState extends State<ChatPage> {
                 entryId: chat.id,
                 text: getIt<ChatRepository>().userWords(chat),
                 day: receipt.at,
+                urgent: getIt<ChatRepository>().isAlarm(chat),
               ),
             ],
           );

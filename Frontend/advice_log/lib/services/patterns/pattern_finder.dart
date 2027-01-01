@@ -230,8 +230,13 @@ class PatternFinder {
           ? getIt<ExerciseRepository>().allSessions()
           : const [],
       metrics: _metrics(health, from, now),
+      // Not the ones the app fills in: writing an entry is no cause, and
+      // exercise is in the sessions already.
       trackers: getIt.isRegistered<TrackerRepository>()
-          ? getIt<TrackerRepository>().all()
+          ? [
+              for (final t in getIt<TrackerRepository>().all())
+                if (t.auto == null) t,
+            ]
           : const [],
       trackerValues: getIt.isRegistered<TrackerRepository>()
           ? getIt<TrackerRepository>().values()

@@ -120,6 +120,7 @@ class BackupService {
     // Own trackers and saved focus reports.
     'trackers',
     'trackerValues',
+    'trackerAuto',
     'reportFocuses',
     // The user's own words.
     'userWords',

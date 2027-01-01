@@ -17,6 +17,7 @@ import 'package:advice_log/services/app_lock_service.dart';
 import 'package:advice_log/services/assistant_service.dart';
 import 'package:advice_log/services/auto_backup_service.dart';
 import 'package:advice_log/services/backup_service.dart';
+import 'package:advice_log/services/challenges/challenge_autofill.dart';
 import 'package:advice_log/services/database.dart';
 import 'package:advice_log/services/journal_exercise.dart';
 import 'package:advice_log/services/health/health_plugin_source.dart';
@@ -82,6 +83,7 @@ void registerServices() {
           alarmed: chats.isAlarm,
         );
       },
+      onChanged: () => unawaited(getIt<ChallengeAutofill>().refresh()),
     ),
   );
   // Programmes: week-by-week plans on the Exercise tab (Plus).
@@ -104,6 +106,14 @@ void registerServices() {
   );
   getIt.registerLazySingleton<MedicineRepository>(() => MedicineRepository());
   getIt.registerLazySingleton<TrackerRepository>(() => TrackerRepository());
+  // The challenge parts the app knows by itself: a diary entry, exercise.
+  getIt.registerLazySingleton<ChallengeAutofill>(
+    () => ChallengeAutofill(
+      getIt<TrackerRepository>(),
+      entries: Database.getAllChats,
+      sessions: () => getIt<ExerciseRepository>().allSessions(),
+    ),
+  );
   getIt.registerLazySingleton<ReminderService>(
     () => ReminderService(getIt<NotificationGateway>()),
   );
@@ -178,8 +188,12 @@ void registerServices() {
         // What the model reads in the entry and across the entries comes
         // later, in the background: saving never waits for it.
         PatternWork.entryLogged(chat, getIt<ChatRepository>().userWords(chat));
+        unawaited(getIt<ChallengeAutofill>().refresh());
       },
-      onEntryDeleted: (id) => getIt<ReminderService>().cancelFollowUp(id),
+      onEntryDeleted: (id) async {
+        await getIt<ReminderService>().cancelFollowUp(id);
+        await getIt<ChallengeAutofill>().refresh();
+      },
     ),
   );
 }

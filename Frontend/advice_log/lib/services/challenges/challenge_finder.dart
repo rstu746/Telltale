@@ -4,6 +4,7 @@ import 'package:advice_log/models/check_in.dart';
 import 'package:advice_log/models/tracker.dart';
 import 'package:advice_log/repositories/tracker_repository.dart';
 import 'package:advice_log/services/days.dart';
+import 'package:advice_log/services/journal_exercise.dart';
 import 'package:advice_log/services/llm/llm_engine.dart';
 
 /// A challenge the user wrote they are starting ("no sugar for 30 days"),
@@ -18,6 +19,7 @@ class ChallengeIdea {
     this.target,
     this.unit = '',
     this.words = const [],
+    this.auto,
   });
 
   /// "No sugar", "Steps", "Glasses of water".
@@ -36,6 +38,9 @@ class ChallengeIdea {
 
   /// Lower-case words that point at it in a later entry.
   final List<String> words;
+
+  /// Filled in by the app: a diary entry, minutes of exercise.
+  final TrackerAuto? auto;
 
   static const int minDays = 3, maxDays = 100;
 
@@ -56,6 +61,7 @@ class ChallengeIdea {
     target: kind == TrackerKind.yesNo ? null : target,
     words: words,
     group: group,
+    auto: auto,
   );
 
   Map<String, dynamic> toJson() => {
@@ -66,6 +72,7 @@ class ChallengeIdea {
     'target': ?target,
     if (unit.isNotEmpty) 'unit': unit,
     if (words.isNotEmpty) 'words': words,
+    'auto': ?auto?.name,
   };
 
   static ChallengeIdea? fromJson(Object? json) {
@@ -83,6 +90,7 @@ class ChallengeIdea {
         for (final w in json['words'] as List? ?? const [])
           if (w is String) w,
       ],
+      auto: TrackerAuto.fromId(json['auto']),
     );
   }
 
@@ -655,7 +663,7 @@ class ChallengeFinder {
     if (blocked(text)) return null;
     final nl = languageCode == 'nl';
     for (final c in NamedChallenge.all(nl: nl)) {
-      if (c.pattern.hasMatch(text)) return c;
+      if (c.pattern.hasMatch(text)) return c.asWritten(text, nl: nl);
     }
     return null;
   }
@@ -827,15 +835,87 @@ class ChallengeFinder {
   static Tracker? mentioned(Iterable<Tracker> challenges, String text) {
     final lower = text.toLowerCase();
     for (final t in challenges) {
-      final words = t.words.isEmpty ? wordsOf(t.name) : t.words;
-      for (final w in words) {
-        if (w.length >= 3 && RegExp('\\b${RegExp.escape(w)}').hasMatch(lower)) {
-          return t;
-        }
-      }
+      if (_talksAbout(t, lower)) return t;
     }
     return null;
   }
+
+  /// Every one of [challenges] that [text] talks about: "read my book and
+  /// drank lots of water" is two parts of 75 Hard.
+  static List<Tracker> allMentioned(Iterable<Tracker> challenges, String text) {
+    final lower = text.toLowerCase();
+    return [
+      for (final t in challenges)
+        if (_talksAbout(t, lower)) t,
+    ];
+  }
+
+  static List<String> _wordsFor(Tracker t) =>
+      t.words.isEmpty ? wordsOf(t.name) : t.words;
+
+  static bool _isWater(Tracker t) => _wordsFor(t).contains('water');
+  static bool _isPages(Tracker t) => _wordsFor(t).contains('page');
+  static bool _isWorkout(Tracker t) =>
+      t.auto == TrackerAuto.exercise || _wordsFor(t).contains('workout');
+  static bool _isEating(Tracker t) => _wordsFor(t).contains('eating plan');
+
+  /// Having drunk something, not "a water infection" or a hot water bottle.
+  static final RegExp _drank = RegExp(
+    r'\b(?:drank|drunk|drink(?:ing|s)?|sipp(?:ed|ing)|gedronken|dronk)\b'
+    r'[^.!?\n]{0,40}\b(?:water|tea|thee|squash|fluids?)\b|'
+    r'\b(?:water|thee|tea)\b[^.!?\n]{0,20}\b(?:gedronken|drunk)\b|'
+    r'\d\s*(?:l|ml|litres?|liters?|glass(?:es)?|cups?|bottles?|glazen|glas|'
+    r'bekers|flessen)\s+(?:of\s+|van\s+)?(?:water|tea|thee)\b|'
+    r'\bwater\b[^.!?\n]{0,10}\d|\b(?:lots|plenty|enough) of (?:water|fluids)|'
+    r'\b(?:veel|genoeg) (?:water|thee)\b|\bhydrated\b|\bwater intake\b',
+  );
+
+  static final RegExp _readBook = RegExp(
+    r'\b\d+ (?:pages?|bladzijden?|pagina)|\bpages\b|'
+    r'\bread(?:ing)?\b[^.!?\n]{0,30}\b(?:book|novel|chapters?)\b|'
+    r'\b(?:book|novel)\b[^.!?\n]{0,20}\bread(?:ing)?\b|\bmy book\b|'
+    r'\bread (?:for|a bit|a little|some)\b|\bdid (?:some|my) reading\b|'
+    r'\bboek\b[^.!?\n]{0,30}\b(?:gelezen|lezen)\b|\bin mijn boek\b|'
+    r'\b(?:gelezen|lezen)\b[^.!?\n]{0,30}\bboek\b|\bhoofdstuk',
+  );
+
+  static final RegExp _ateToPlan = RegExp(
+    r'\b(?:my|the|this) diet\b|\bdiet (?:went|was|is)\b|\beating plan\b|'
+    r'\bate (?:well|healthy|healthily|clean)\b|\bate to plan\b|'
+    r'\beetplan|\bdieet\b|\bgezond gegeten\b|\bgoed gegeten\b',
+  );
+
+  static bool _talksAbout(Tracker t, String lower) {
+    if (t.auto == TrackerAuto.entry) return false;
+    if (_isWater(t)) return _drank.hasMatch(lower);
+    if (_isPages(t)) return _readBook.hasMatch(lower);
+    if (_isEating(t)) return _ateToPlan.hasMatch(lower);
+    if (_isWorkout(t) && JournalExercise.find(lower).isNotEmpty) return true;
+    for (final w in _wordsFor(t)) {
+      if (w.length >= 3 && RegExp('\\b${RegExp.escape(w)}').hasMatch(lower)) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  /// How a question about [t] is put.
+  static ChallengeAsk askFor(Tracker t) {
+    if (t.kind == TrackerKind.yesNo) {
+      return _isEating(t) ? ChallengeAsk.eating : ChallengeAsk.kept;
+    }
+    if (t.auto == TrackerAuto.exercise) return ChallengeAsk.minutes;
+    if (_isWater(t) && t.unit.toLowerCase() == 'l') return ChallengeAsk.litres;
+    if (t.target == null) return ChallengeAsk.amount;
+    return _isPages(t) ? ChallengeAsk.pages : ChallengeAsk.goal;
+  }
+
+  static final RegExp _volume = RegExp(
+    r'(\d+(?:[.,]\d+)?)\s*(ml|cl|l|litres?|liters?)\b(?:\s+[a-zà-ÿ]+){0,3}?'
+    r'\s+(?:water|tea|thee|fluids?)\b|'
+    r'\bwater\b[^.!?\d\n]{0,10}(\d+(?:[.,]\d+)?)\s*(ml|cl|l|litres?|liters?)\b',
+    caseSensitive: false,
+  );
 
   /// The amount [text] gives for count or number challenge [t] ("12,000
   /// steps", "drank 6 glasses of water"), or null.
@@ -843,7 +923,19 @@ class ChallengeFinder {
     if (t.kind != TrackerKind.count && t.kind != TrackerKind.number) {
       return null;
     }
-    final words = t.words.isEmpty ? wordsOf(t.name) : t.words;
+    // Litres only from litres: "2 glasses of water" is not 2 L.
+    if (_isWater(t) && t.unit.toLowerCase() == 'l') {
+      final m = _volume.firstMatch(text);
+      if (m == null) return null;
+      final n = parseNumber(m.group(1) ?? m.group(3)!);
+      final litres = switch ((m.group(2) ?? m.group(4)!).toLowerCase()) {
+        'ml' => n == null ? null : n / 1000,
+        'cl' => n == null ? null : n / 100,
+        _ => n,
+      };
+      return litres != null && litres > 0 && litres <= 20 ? litres : null;
+    }
+    final words = _wordsFor(t);
     for (final w in words) {
       final e = RegExp.escape(w);
       final m = RegExp(
@@ -859,6 +951,10 @@ class ChallengeFinder {
     return null;
   }
 }
+
+/// How the question about a challenge part is put: kept it or not, how
+/// many litres, reached the goal, how many minutes, or how much.
+enum ChallengeAsk { kept, eating, litres, pages, goal, minutes, amount }
 
 /// A part of a [NamedChallenge], ticked to start with it or not.
 class NamedPart {
@@ -880,6 +976,7 @@ class NamedChallenge {
     required this.days,
     required this.pattern,
     required this.parts,
+    this.dayNow = 1,
   });
 
   /// "75 Hard": also the [Tracker.group] of its parts.
@@ -887,6 +984,29 @@ class NamedChallenge {
   final int days;
   final RegExp pattern;
   final List<NamedPart> parts;
+
+  /// The day of the challenge the entry says it is ("day 5 of 75 Hard").
+  final int dayNow;
+
+  static final RegExp _day = RegExp(
+    r'\b(?:day|dag)\s*(\d{1,2})\b',
+    caseSensitive: false,
+  );
+
+  /// This challenge the way [text] gives it: the user's own parts when two
+  /// or more are written ("modified 75 Hard: 90 minutes exercise, 3L water,
+  /// 10 pages"), and the day they are on.
+  NamedChallenge asWritten(String text, {bool nl = false}) {
+    final own = OwnParts.of(text, days: days, nl: nl);
+    final day = int.tryParse(_day.firstMatch(text)?.group(1) ?? '') ?? 1;
+    return NamedChallenge(
+      title: title,
+      days: days,
+      pattern: pattern,
+      parts: own.length >= 2 ? [for (final p in own) NamedPart(p)] : parts,
+      dayNow: day >= 1 && day <= days ? day : 1,
+    );
+  }
 
   static List<NamedChallenge> all({bool nl = false}) {
     ChallengeIdea part(
@@ -961,6 +1081,7 @@ class NamedChallenge {
             ),
             on: false,
           ),
+          NamedPart(OwnParts.diary(days: 75, nl: nl), on: false),
         ],
       ),
       NamedChallenge(
@@ -978,8 +1099,152 @@ class NamedChallenge {
             ]),
             on: false,
           ),
+          NamedPart(OwnParts.diary(days: 75, nl: nl), on: false),
         ],
       ),
+    ];
+  }
+}
+
+/// The daily parts of a challenge as the user wrote them out: "90 minutes
+/// exercise, 3L water, 10 pages of a book, follow a diet, diary every day".
+class OwnParts {
+  OwnParts._();
+
+  static final RegExp _exercise = RegExp(
+    r'(?:(\d)\s*[x×]\s*)?(\d+(?:[.,]\d+)?)\s*'
+    r'(min(?:s|utes?|uten|uut)?|h(?:ou)?rs?|hours?|uur)\s+'
+    r'(?:(?:of|a day of|per dag)\s+)?(?:daily\s+)?'
+    r'(?:exercis\w*|work\s?outs?|training|movement|bewegen|beweging|sporten?)\b|'
+    r'\b(?:exercise|work\s?out|train|bewegen|sporten)\s+(?:for\s+)?'
+    r'(\d+)\s*min',
+    caseSensitive: false,
+  );
+  static final RegExp _water = RegExp(
+    r'(\d+(?:[.,]\d+)?)\s*(?:l|litres?|liters?)\b'
+    r'(?:\s+(?:of\s+)?(?:water|fluids?|drinken))?',
+    caseSensitive: false,
+  );
+  static final RegExp _pages = RegExp(
+    r"(\d+)\s*(?:pages?|bladzijden?|pagina(?:'?s)?)\b",
+    caseSensitive: false,
+  );
+  static final RegExp _eating = RegExp(
+    r'\bdiet\b|\bdieet\b|\beating plan\b|\beetplan\b|'
+    r'\bhealthy eating\b|\beat (?:healthy|healthily|well|clean)\b|'
+    r'\bgezond eten\b',
+    caseSensitive: false,
+  );
+  static final RegExp _diary = RegExp(
+    r'\bdiary\b|\bjournal(?:l?ing)?\b|\bdagboek',
+    caseSensitive: false,
+  );
+  static final RegExp _noAlcohol = RegExp(
+    r'\b(?:no|geen|zero|without|zonder) (?:alcohol|booze|drank)\b|'
+    r'\balcohol.?(?:free|vrij)\b',
+    caseSensitive: false,
+  );
+
+  static ChallengeIdea diary({required int days, bool nl = false}) =>
+      ChallengeIdea(
+        name: nl ? 'Dagboek geschreven' : 'Diary entry',
+        kind: TrackerKind.yesNo,
+        days: days,
+        words: const ['diary', 'dagboek'],
+        auto: TrackerAuto.entry,
+      );
+
+  static List<ChallengeIdea> of(
+    String text, {
+    required int days,
+    bool nl = false,
+  }) {
+    double? exercise;
+    if (_exercise.firstMatch(text) case final m?) {
+      final n = ChallengeFinder.parseNumber(m.group(2) ?? m.group(4)!);
+      final hours = RegExp(
+        r'^[hu]',
+        caseSensitive: false,
+      ).hasMatch(m.group(3) ?? '');
+      final times = int.tryParse(m.group(1) ?? '') ?? 1;
+      if (n != null) exercise = n * times * (hours ? 60 : 1);
+    }
+    final water = ChallengeFinder.parseNumber(
+      _water.firstMatch(text)?.group(1) ?? '',
+    );
+    final glasses = double.tryParse(
+      ChallengeFinder._glasses.firstMatch(text)?.group(1) ?? '',
+    );
+    final pages = double.tryParse(_pages.firstMatch(text)?.group(1) ?? '');
+    final steps = ChallengeFinder.parseNumber(
+      ChallengeFinder._steps.firstMatch(text)?.group(1) ?? '',
+    );
+    return [
+      if (exercise != null && exercise >= 5 && exercise <= 600)
+        ChallengeIdea(
+          name: nl ? 'Beweging' : 'Exercise',
+          kind: TrackerKind.number,
+          days: days,
+          icon: 'heart',
+          target: exercise,
+          unit: 'min',
+          words: const ['exercise', 'workout', 'training', 'gym', 'beweg'],
+          auto: TrackerAuto.exercise,
+        ),
+      if (steps != null && steps >= 1000 && steps <= 100000)
+        ChallengeIdea(
+          name: nl ? 'Stappen' : 'Steps',
+          kind: TrackerKind.number,
+          days: days,
+          icon: 'walk',
+          target: steps,
+          unit: nl ? 'stappen' : 'steps',
+          words: [nl ? 'stap' : 'step'],
+        ),
+      if (water != null && water > 0 && water <= 10)
+        ChallengeIdea(
+          name: 'Water',
+          kind: TrackerKind.number,
+          days: days,
+          icon: 'glass',
+          target: water,
+          unit: 'L',
+          words: const ['water'],
+        )
+      else if (glasses != null && glasses > 0 && glasses <= 40)
+        ChallengeIdea(
+          name: nl ? 'Glazen water' : 'Glasses of water',
+          kind: TrackerKind.count,
+          days: days,
+          icon: 'glass',
+          target: glasses,
+          words: const ['water'],
+        ),
+      if (pages != null && pages > 0 && pages <= 99)
+        ChallengeIdea(
+          name: nl ? 'Bladzijden gelezen' : 'Pages read',
+          kind: TrackerKind.count,
+          days: days,
+          target: pages,
+          words: const ['page', 'pagina', 'bladzijde'],
+        ),
+      if (_noAlcohol.hasMatch(text))
+        ChallengeIdea(
+          name: nl ? 'Geen alcohol' : 'No alcohol',
+          kind: TrackerKind.yesNo,
+          days: days,
+          icon: 'glass',
+          words: const ['alcohol', 'booze', 'sober'],
+        ),
+      if (_eating.hasMatch(text))
+        ChallengeIdea(
+          name: nl ? 'Volgens mijn eetplan' : 'Kept to my eating plan',
+          kind: TrackerKind.yesNo,
+          days: days,
+          icon: 'food',
+          words: const ['eating plan', 'eetplan'],
+        ),
+      if (_diary.hasMatch(text)) diary(days: days, nl: nl),
     ];
   }
 }

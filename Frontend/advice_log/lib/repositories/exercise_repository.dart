@@ -55,6 +55,7 @@ class ExerciseRepository {
   ExerciseRepository({
     List<DailyMetrics> Function()? healthDays,
     List<ExerciseSession> Function()? journalSessions,
+    this.onChanged,
   }) : _healthDays = healthDays ?? (() => const []),
        _journal = journalSessions ?? (() => const []);
 
@@ -62,6 +63,9 @@ class ExerciseRepository {
 
   /// Exercise the user wrote about in the journal ([JournalExercise]).
   final List<ExerciseSession> Function() _journal;
+
+  /// Called after a session is logged, deleted or put back.
+  final void Function()? onChanged;
 
   static const String _sessionsKey = 'exerciseSessions';
   static const String _planKey = 'trainingPlan';
@@ -145,29 +149,37 @@ class ExerciseRepository {
     await Database.setSetting(_sessionsKey, [
       for (final s in [session, ...loggedSessions]) s.toJson(),
     ]);
+    onChanged?.call();
     return session;
   }
 
   /// Puts a deleted session back (undo).
-  Future<void> restore(ExerciseSession session) => session.fromJournal
-      ? Database.setSetting(_hiddenKey, [
-          for (final id in _hidden)
-            if (id != session.id) id,
-        ])
-      : Database.setSetting(_sessionsKey, [
-          for (final s in [session, ...loggedSessions]) s.toJson(),
-        ]);
+  Future<void> restore(ExerciseSession session) async {
+    if (session.fromJournal) {
+      await Database.setSetting(_hiddenKey, [
+        for (final id in _hidden)
+          if (id != session.id) id,
+      ]);
+    } else {
+      await Database.setSetting(_sessionsKey, [
+        for (final s in [session, ...loggedSessions]) s.toJson(),
+      ]);
+    }
+    onChanged?.call();
+  }
 
-  Future<void> deleteSession(String id) {
+  Future<void> deleteSession(String id) async {
     // Exercise read from the journal is hidden, not deleted: the entry
     // stays as written.
     if (id.startsWith('journal-')) {
-      return Database.setSetting(_hiddenKey, [..._hidden, id]);
+      await Database.setSetting(_hiddenKey, [..._hidden, id]);
+    } else {
+      await Database.setSetting(_sessionsKey, [
+        for (final s in loggedSessions)
+          if (s.id != id) s.toJson(),
+      ]);
     }
-    return Database.setSetting(_sessionsKey, [
-      for (final s in loggedSessions)
-        if (s.id != id) s.toJson(),
-    ]);
+    onChanged?.call();
   }
 
   static const String _hiddenKey = 'exerciseJournalHidden';

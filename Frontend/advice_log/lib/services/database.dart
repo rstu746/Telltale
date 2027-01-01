@@ -698,6 +698,7 @@ class Database {
       // Own trackers and saved focus reports.
       'trackers',
       'trackerValues',
+      'trackerAuto',
       'reportFocuses',
       // Challenges offered from entries (ChallengeOffers).
       'challengeOffers',
